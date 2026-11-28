@@ -1,18 +1,13 @@
-filename = 'dirigo-neoforge-1.21.1-1.3.0.jar'
-name = 'Dirigo'
+name = "Dirigo"
+filename = "dirigo-neoforge-1.21.1-1.3.0.jar"
 side = "both"
-x-prismlauncher-dependencies = []
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'Dirigo 1.21.1-1.3.0 (NeoForge)'
 
 [download]
-hash = 'ed0f01335ca595e025e5f0c535226bf8d8ceefd9'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash-format = "sha1"
+hash = "ed0f01335ca595e025e5f0c535226bf8d8ceefd9"
+mode = "metadata:curseforge"
 
+[update]
 [update.curseforge]
 file-id = 8128480
 project-id = 1516300
