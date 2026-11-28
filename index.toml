@@ -612,7 +612,7 @@ metafile = true
 
 [[files]]
 file = "mods/chunky-pregenerator-forge.pw.toml"
-hash = "6f3b2586044baf55d5b1cb07752c9def847208270480bf9d893c803277493c1f"
+hash = "5b07a09165560c99e447b3a355aabf9c7a6b0a9713b874b61fa599b796cf1a36"
 metafile = true
 
 [[files]]
@@ -775,7 +775,7 @@ metafile = true
 
 [[files]]
 file = "mods/emi.pw.toml"
-hash = "4603c93edafe22ced6578fd08ca44f8c7e4c7f4e0a59c853e7552c6b8dc99388"
+hash = "e1c5c80dacbbb218af03ad9cd76b2430e0e85763b6a7c867ee500630c998ce8e"
 metafile = true
 
 [[files]]
@@ -1291,7 +1291,7 @@ metafile = true
 
 [[files]]
 file = "mods/pick-up-notifier.pw.toml"
-hash = "7021445d41682a36f1e8702d713a7ad004792e486d35b63487c2c91c203e7c6a"
+hash = "c001f2b7d563878f8b304b9978ad1ebd6818f02ab222432b694f193f851ec593"
 metafile = true
 
 [[files]]
