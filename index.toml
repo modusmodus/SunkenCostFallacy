@@ -734,6 +734,11 @@ hash = "b25c015f0712b7c4dc6f9ed486e277633e00e0f53bc23fed3aa17860d9d726ac"
 metafile = true
 
 [[files]]
+file = "mods/dirigo.pw.toml"
+hash = "71071f404b289960c23d95e11604b7478f01eea0823d2ecf61d6512fcdd15848"
+metafile = true
+
+[[files]]
 file = "mods/disconnect-packet-fix.pw.toml"
 hash = "70badf39e96140d99e37b03dd65b999e19106f24e10352758e5d043668500cd5"
 metafile = true
@@ -1207,6 +1212,16 @@ hash = "97417196cf6f5e1cf73e50155ba98a380e164f4e8e6dd58b4ceb0d7e42d06e6b"
 metafile = true
 
 [[files]]
+file = "mods/mowzies-cataclysm.pw.toml"
+hash = "80aab4178e6e3bc20b230280894a5808ea8905e5a481483798b3fda01c08a5a1"
+metafile = true
+
+[[files]]
+file = "mods/mowzies-mobs.pw.toml"
+hash = "68c108c6809a12c66708b0a161638d59ccab70d8c2d86b100ee19dd8114e362a"
+metafile = true
+
+[[files]]
 file = "mods/mss-moogs-soaring-structures.pw.toml"
 hash = "4f77015c44bbe02d09caf350032a62b576af103edc0efa56bee2868fc2639eb4"
 metafile = true
@@ -1219,6 +1234,11 @@ metafile = true
 [[files]]
 file = "mods/namecolors-2.0.1-neoforge.jar"
 hash = "5b4225f819852bbdf86bcf89e31f2cc32e7c084b375a77f9366b24a62ed5a6fa"
+
+[[files]]
+file = "mods/naturalist.pw.toml"
+hash = "fcf8e593f59e1b5817b32acd30fadec790bddae904d1c9ce361bf2459f0dd3a3"
+metafile = true
 
 [[files]]
 file = "mods/natures-compass.pw.toml"
@@ -1395,6 +1415,11 @@ hash = "ee0200fb345d843a7074fccd4f29566ad99d0dccef2a367df7ed323d7a6e8b5d"
 metafile = true
 
 [[files]]
+file = "mods/repurposed-structures-farmers-delight-compat.pw.toml"
+hash = "31e5d9854ecae78e0d426b7b7d6f89f4255cd509dacf42ccd499a0a2e5b1b061"
+metafile = true
+
+[[files]]
 file = "mods/repurposed-structures.pw.toml"
 hash = "00e909b9e0ad9c7284a5f3c4b41add9211e1e89b35bfc6dcb514dd832d8a7ce8"
 metafile = true
@@ -1425,6 +1450,11 @@ hash = "909e61e9dcf8c5d4a414d624f6a7a7bf04d61350c831b9386bb4a196f33aee8e"
 metafile = true
 
 [[files]]
+file = "mods/rotten-flesh-to-leather-by-tia.pw.toml"
+hash = "317384ff3cce848e5d26672a7fa55d9db89e6793a9df3e3b52749a980b7d87bf"
+metafile = true
+
+[[files]]
 file = "mods/searchables.pw.toml"
 hash = "b210b54498abff891f524a0ce32b7b81bfc88043604065bd4ece9e71c36427f4"
 metafile = true
@@ -1447,6 +1477,11 @@ metafile = true
 [[files]]
 file = "mods/shatterbyte-lib.pw.toml"
 hash = "8f6cfad3e81dd742e0e8a633f3d272c414c422be16f03dc8edea8e210b962d68"
+metafile = true
+
+[[files]]
+file = "mods/shedding-bones.pw.toml"
+hash = "80eb6b9763af3e699b97a50518c7c0b2028dcb8eb95ae3dd542a651212b2ab80"
 metafile = true
 
 [[files]]
@@ -1487,6 +1522,11 @@ metafile = true
 [[files]]
 file = "mods/simplymore.pw.toml"
 hash = "5ac1c21b88d19ae5b2f021a9aeaaf8f2761e5aac9f1f7a6b6fa59059b65a5e52"
+metafile = true
+
+[[files]]
+file = "mods/smart-feeding-troughs.pw.toml"
+hash = "d0b9fb44bb31517d971820dd43c885b024e351e0ecceef58372da1d2c8cece48"
 metafile = true
 
 [[files]]
@@ -1572,6 +1612,11 @@ hash = "04bf0c80070fdcafd4dfc2f8a259d32ec7abc7c31b7667e00d01d67e77d5c7f0"
 [[files]]
 file = "mods/tesseract.pw.toml"
 hash = "cfab72c551fe5f89852c383013b509fda0afc8958c0c63b4f01c86b426093ad7"
+metafile = true
+
+[[files]]
+file = "mods/the-bumblezone.pw.toml"
+hash = "3deed888cf26a81cae292ff4c54af7968f7414705414c18df171035faf42137b"
 metafile = true
 
 [[files]]

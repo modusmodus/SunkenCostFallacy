@@ -1,0 +1,21 @@
+filename = 'smartfeedingtroughs-neoforge-1.21.1-1.2.0.jar'
+name = 'Smart Feeding Troughs'
+side = "both"
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Smart Feeding Troughs 1.21.1-1.2.0 (NeoForge)'
+
+[download]
+hash = 'a25f93d95eee911617085d209e434f7a37b69f91'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8161814
+project-id = 1542551
+
+[[x-prismlauncher-dependencies]]
+addonId = '1516300'
+type = 'REQUIRED'
