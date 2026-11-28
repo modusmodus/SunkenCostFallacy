@@ -22,7 +22,7 @@ hash = "69f2c697aaee7dd1857af2537b485109d1758597b13ee47dfc975a64f6ff4975"
 
 [[files]]
 file = "config/brutalbosses.json"
-hash = "4a52c5735669a89fe37aee4846eb9e40e5d94763639ef97d4fc0eccc8326bed5"
+hash = "80677a3d7ff0f2979c968d6bf85ae1401062b3bf1ab3ddcb9f74adc8d1ada9d6"
 
 [[files]]
 file = "config/cataclysm-common.toml"
@@ -63,6 +63,10 @@ hash = "9213ebd5d10ed0d428e0466299f57aa7fe09470d5770d4b99be1eebe61294ab5"
 [[files]]
 file = "config/lootr-common.toml"
 hash = "4fa249b66311dc80df8d14cfee3dcf60401fb04099067c806d18f376d5038dc8"
+
+[[files]]
+file = "config/naturalist-server.toml"
+hash = "9a0416d1d8e4ae094c012190273a6c5e581f32490d948828031b40c1bfca6084"
 
 [[files]]
 file = "config/obscuria/aquamirae-common.toml"
