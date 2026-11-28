@@ -735,7 +735,7 @@ metafile = true
 
 [[files]]
 file = "mods/dirigo.pw.toml"
-hash = "fd665903a0d070907bf4606f4d2a82c9fa7926d15ca768319fd356e26bd7b753"
+hash = "3b7d1c116ded559e7d206c757f9a82318fa51480b13c9d15e98e54cbca3b99dd"
 metafile = true
 
 [[files]]
@@ -1526,7 +1526,7 @@ metafile = true
 
 [[files]]
 file = "mods/smart-feeding-troughs.pw.toml"
-hash = "3cd4e45f953cd329b6ea05a4d7c1ff0a312ad39366f01eff6c1e6f3c8f49e3af"
+hash = "992fdf2cf77d4a588d77ead4baf9c2b2ae1b470556bc96c12050d533f2c53ae1"
 metafile = true
 
 [[files]]
