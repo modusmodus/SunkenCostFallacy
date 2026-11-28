@@ -349,7 +349,7 @@ metafile = true
 
 [[files]]
 file = "mods/apotheosis-addon-compat.pw.toml"
-hash = "0e52077b365b77204c07be0a52539f9e178e0d4ee897c1717df3af47c72529ed"
+hash = "5d104dbf4137eb22a083d55d18f2337f7e9922787c4c045de90ea1957fa939bb"
 metafile = true
 
 [[files]]
@@ -399,7 +399,7 @@ metafile = true
 
 [[files]]
 file = "mods/appleskin.pw.toml"
-hash = "d7059efc26b419ddfc43aeef8a3ceddf098edafe0cfbcde611f30bf3e2973de8"
+hash = "808ece20b2094c8ce0178e38661cc4d66b78d81bfe16f160ce3d95003031c6cd"
 metafile = true
 
 [[files]]
@@ -1025,17 +1025,13 @@ metafile = true
 
 [[files]]
 file = "mods/jade-addons.pw.toml"
-hash = "8796b1c2ec4883a4a4766075f418f09b26e1955648440b8a45856d404acc465b"
+hash = "b2d67ddca0093f1a3ab26e6f11d0d4bb07824733386ceeea0c50bdc0f89693c4"
 metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "f151e1d891b27c5abb08d3ec703397a9eb05eb7d9b951262234c37f808464031"
+hash = "6ef2674d6f390fcc1ecf8414743a3b456a808576226472c0cc2e0ebbba63c326"
 metafile = true
-
-[[files]]
-file = "mods/jei-1.21.1-neoforge-19.71.0.475.jar"
-hash = "4a9a18873d6201184a5b2e879db03e1e0dd427894f9b968461a13e7ac184300f"
 
 [[files]]
 file = "mods/jei.pw.toml"
@@ -1044,7 +1040,7 @@ metafile = true
 
 [[files]]
 file = "mods/jump-over-fences-forge.pw.toml"
-hash = "75631c603e37f8a2be5aaf51843a3485fad26b2d0f92ae8b5e850c714231f973"
+hash = "3687e047a979249533dcddb2db42d4b8bca029e93b786b4ad0e9694d53a1f233"
 metafile = true
 
 [[files]]

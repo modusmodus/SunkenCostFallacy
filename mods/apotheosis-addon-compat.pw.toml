@@ -1,6 +1,6 @@
 name = "Apotheosis Addon Compat"
 filename = "apotheosis-addon-compat-1.1.jar"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/wmUAkM5L/versions/R4X2x7qI/apotheosis-addon-compat-1.1.jar"
