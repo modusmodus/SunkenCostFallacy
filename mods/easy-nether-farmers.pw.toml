@@ -1,0 +1,13 @@
+name = "Easy Nether Farmers"
+filename = "easy-nether-farmers-1.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3136cf6eef1d7240622318956a4237be22fc4ded"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9694015
+project-id = 1783795
