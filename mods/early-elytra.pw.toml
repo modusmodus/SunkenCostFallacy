@@ -1,0 +1,18 @@
+filename = 'early-elytra-1.0.0.jar'
+name = 'Early Elytra'
+side = "both"
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0+mod'
+
+[download]
+hash = '1ad9687849d43d9e1d33e0ab0cd1c13ff85179f98343b1fd8c3caa4fe59b578a3f98f5df3002aaf866cf31c4984d794caf5a0d4ed2833d7667380eaea79125c5'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/sVgW22C3/versions/gRLWoydT/early-elytra-1.0.0.jar'
+
+[update.modrinth]
+mod-id = 'sVgW22C3'
+version = 'gRLWoydT'
