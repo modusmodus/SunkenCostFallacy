@@ -1695,12 +1695,12 @@ metafile = true
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
-hash = "5604013bfdf61b3554756f274e2b055d9d1783594d4a342c0daa710b4b777afd"
+hash = "85434ab0414bd688d33f024c2cd680c2a0dee77b6d731406115831c9f8a40dbd"
 metafile = true
 
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
-hash = "ea108934fe2cc5e7d58763ca5949459052ce368a153822eec42d53273f93a58e"
+hash = "1baea79df8098041149d03227433d5dc1055a2f16ba7ff53be9b167f8110b208"
 metafile = true
 
 [[files]]
