@@ -182,7 +182,7 @@ hash = "140c4163b9397e00a6eac090a173e53b05f0d551a317f982476865391649e4c6"
 
 [[files]]
 file = "config/respawningstructures.json"
-hash = "6eee1f247b7e13d4584e3c3230c7943fb0c52a6dc8192d1bb850417e42c06635"
+hash = "aa932c358f77fcc1970b9314fdc65358463639d401965a5b6e223d0647904e22"
 
 [[files]]
 file = "config/serilum/collective.json"
@@ -207,6 +207,10 @@ hash = "fb2d555e8d8b3a1dd745100183409a18e2396828386c98527e433acd490e85fc"
 [[files]]
 file = "config/stonezone-hazardous.toml"
 hash = "ac76e44be82a4ffd903f97287c036b568a43bf1d4ad0bf43a202039514e718f2"
+
+[[files]]
+file = "config/the_bumblezone/dimension.toml"
+hash = "575eea46f8999fb228a68ab82415e8d5b08051be83445cc2882be68372cf12c5"
 
 [[files]]
 file = "config/vanillabackport-common.toml"

@@ -28,7 +28,7 @@
   "playerRespawnDist": {
     // Sets the minimum distance from player respawn position(bed e.g.) to allow structure respawning, 0 to disable this. 
     // Default: 200 blocks
-    "playerRespawnDist": 200
+    "playerRespawnDist": 300
   },
 
   "playerNearbyTime": {
@@ -51,13 +51,38 @@
 
   "blacklistedStructures": {
     // List of blacklisted structures(or tags of structures), those won't respawn ever: e.g. minecraft:mansion   Seperate multiple entries by ,
-    "blacklistedStructures": []
+    "blacklistedStructures": [
+      "cataclysm:soul_black_smith",
+      "cataclysm:burning_arena",
+      "cataclysm:ruined_citadel",
+      "cataclysm:sunken_city",
+      "cataclysm:cursed_pyramid",
+      "cataclysm:ancient_factory",
+      "cataclysm:frosted_prison",
+      "cataclysm:acropolis",
+      "mowziesmobs:wrought_chamber",
+      "mowziesmobs:frostmaw_spawn",
+      "mowziesmobs:umvuthana_grove",
+      "mowziesmobs:monastery",
+      "bosses_of_mass_destruction:lich_tower",
+      "bosses_of_mass_destruction:obsidilith_arena",
+      "bosses_of_mass_destruction:gauntlet_arena",
+      "bosses_of_mass_destruction:void_blossom",
+      "the_bumblezone:sempiternal_sanctum_blue",
+      "the_bumblezone:sempiternal_sanctum_green",
+      "the_bumblezone:sempiternal_sanctum_purple",
+      "the_bumblezone:sempiternal_sanctum_red",
+      "the_bumblezone:sempiternal_sanctum_white",
+      "the_bumblezone:sempiternal_sanctum_yellow",
+      "aquamirae:ship",
+      "aquamirae:shelter"
+    ]
   },
 
   "whitelist": {
     // Changes the structure blacklist to a whitelist, 
     // Default: false
-    "whitelist": false
+    "whitelist": true
   },
 
   "logRespawns": {
