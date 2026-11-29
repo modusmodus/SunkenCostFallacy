@@ -18,7 +18,7 @@ hash = "f824a7030b4ee227a9a733452f35d8936ba274d2fd587715ea6eba894a4b628f"
 
 [[files]]
 file = "config/borninconfiguration-general.toml"
-hash = "69f2c697aaee7dd1857af2537b485109d1758597b13ee47dfc975a64f6ff4975"
+hash = "31046bccfb87c3a351cdabd4e2a5fe3d50b2b106bc9c374c42e8f7d5d255bbc0"
 
 [[files]]
 file = "config/brutalbosses.json"
@@ -109,8 +109,16 @@ file = "config/ftbquests/quests/chapters/food_and_farming.snbt"
 hash = "b5ff0b9b4764da89bb250c6c0a78c9c8024b8bb62e1dae7d4e103b95f0825af6"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/genetics_apiculture.snbt"
+hash = "bee483c606505a0ddef6fc374588aa0204c0d8488e5a7305a832d154ddd89098"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/industrial_foregoing.snbt"
 hash = "e51b524e05a7ff3b1bd492dd03d4d74e7736877310c969c11f4e1d8d5135a007"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/laser_psi.snbt"
+hash = "442ba889775169f179d94eb4b76b51a84594a757f885a62d7bd83dfb271c137e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/modular_router.snbt"
@@ -119,6 +127,10 @@ hash = "b139ec2c106582ea9fb3a62aa5baa8c3e086c099d7af0a9698edf603cbbb95f1"
 [[files]]
 file = "config/ftbquests/quests/chapters/monster_mayhem.snbt"
 hash = "dc72a1c18f3f24bbf2a9de5a7621c44cb8c401578924b15b296de19d680de89d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mowzie.snbt"
+hash = "6d31c35a4dcab52b4b6d2886c7a64b9175633b8ca6632b1a05de4bff33bcff55"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/powah.snbt"
