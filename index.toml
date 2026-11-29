@@ -161,11 +161,11 @@ file = "config/ftbquests/quests/lang/en_us.snbt"
 hash = "20b22f8d8f39e5b0a8bad0e9e4562338437865b26b1ce1b8e5314b159aecc38c"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapter.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapter.snbt"
 hash = "630a35fed0d22e5b4d367ed20b47fc5886dbe5e6e890aad22c5ea320ceddbd2a"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapter_group.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapter_group.snbt"
 hash = "ebcb21f28d539548b230846d12c5c0f142f6ee6922c0ee94ec972d0a9879f19b"
 
 [[files]]
@@ -173,27 +173,27 @@ file = "config/ftbquests/quests/lang/en_us/chapters/apotheosis.snbt"
 hash = "e44c96a44a223512c6ebde35a8f5261114b4628a80b3f16695efa9b0e54cc3e3"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/apotheosis_2.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/apotheosis_2.snbt"
 hash = "9c63002f08c0b84d6ad079f8c9d6bd86a22c32b1cd41aaf0e50d90063d34bd66"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/apotheosis_gear.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/apotheosis_gear.snbt"
 hash = "4e035d99684f4d8a6633f8aa10adbbff2f1b5d6d41028f997e46e96a79fcb468"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/apothic_enchanting.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/apothic_enchanting.snbt"
 hash = "c2bfc987fcf5488d5b00b8f834db970eb75eec184904b5bd2c4a04892c480af7"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/applied_energistics_2.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/applied_energistics_2.snbt"
 hash = "3d065ace89dbbb337c8b67cc46b8b7d4104e2acfa3d987b062904cedb951a001"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/artifacts.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/artifacts.snbt"
 hash = "c8d5509f1f9e70a0a872e7fe4f67b5f42b1b6c988f2a2eb22abe1e9de863aa5e"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/basic_logistics.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/basic_logistics.snbt"
 hash = "3eaf466ac30d1cc9ae1830a6d6581338337cf868c358bd43861039b29b5a7273"
 
 [[files]]
@@ -201,39 +201,39 @@ file = "config/ftbquests/quests/lang/en_us/chapters/bosses.snbt"
 hash = "a3661fa87f66ff49e6e81f2d04e86d95aee2c6e3a4dd1f28cfcd1e9cd85b3930"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/bounty_board.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/bounty_board.snbt"
 hash = "1d554332734e610aaf951090eb1f2f33d956aaa6f21fc6725d50509b72990827"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/building_tips.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/building_tips.snbt"
 hash = "29e12c23a4ea29ffd2e0191f1e3c309ccc0aefccc86899d8855bd44be5c26e87"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/bumblezone.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/bumblezone.snbt"
 hash = "154017840077a294df5509ad46a689dd3ba898d8e59515d3610d17c9f419e026"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/cataclysm.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/cataclysm.snbt"
 hash = "a429e7249a99fb20b65e6efa489afe073595d17f563bf0e3e180f691a285dcca"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/deeper_and_darker.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/deeper_and_darker.snbt"
 hash = "3d73f404634ecece6ba03a89dd4b1aea378aed8d16074da7232bb8e0a96fcecd"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/extended__advanced_ae.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/extended__advanced_ae.snbt"
 hash = "7d37df42a027bf68649fb3f93ce8ce86ab4f10432bbea3b9113bbf0bb8a3351f"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/food_and_farming.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/food_and_farming.snbt"
 hash = "7a863652b4de69a57a504357381370d0b0f3bb39d57cdd9d66de100bbd8bd9e2"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/industrial_foregoing.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/industrial_foregoing.snbt"
 hash = "ecfcfee546395bcd42893e53c9e41202aeec22e56f923700bcb5cb08e4a07f2f"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/modular_router.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/modular_router.snbt"
 hash = "df4a9f0baf04fb1fb76ac0e04842ded2121461f353a09fef13a5c441e48c0b94"
 
 [[files]]
@@ -241,7 +241,7 @@ file = "config/ftbquests/quests/lang/en_us/chapters/monster_mayhem.snbt"
 hash = "cc020f8f441d2af6743add8786ae4509cf1cf8dd33076da452fe0ef1e63eabd8"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/powah.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/powah.snbt"
 hash = "32fc56c4497f50211ff011104e2ffc22e4bc519cecb8b3526514e1158c0bad2c"
 
 [[files]]
@@ -249,31 +249,31 @@ file = "config/ftbquests/quests/lang/en_us/chapters/powahx.snbt"
 hash = "5030db5860877e9bc033c7c6bd89af77dcddf8203ab2ef0e1b65f8c4ae6356e9"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/productive_trees.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/productive_trees.snbt"
 hash = "078374ae05c5b6bd9c5e9787830802d5024b61e2f0722d07d624b5192ccb4a26"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/relics.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/relics.snbt"
 hash = "e98f622cb646f7c615a3384507246c84d4f61cb3710184b757f810ee3f44e94f"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/storage.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/storage.snbt"
 hash = "71f946af709035a223eab0be147edb41723e39d45ed925500f95571ce5ea90d8"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/tips_and_tricks.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/tips_and_tricks.snbt"
 hash = "1862894135561f47b0324c4dfe8b8b93c5a07018605af147f08bd2bc77959f25"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/welcome.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/chapters/welcome.snbt"
 hash = "71ef8ef8e9c7ede8208bad3b37c666077e5656a267299670d2a5312b7465e1ee"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/file.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/file.snbt"
 hash = "45f6e2392554dee375c09f7941b4be99765cf2a931e317f920ab8be2d59fd85e"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/reward_table.snbt_merged"
+file = "config/ftbquests/quests/lang/en_us/reward_table.snbt"
 hash = "c11b5957a58c40077bf0d3d88a0618487d6406e8d63fee4cd2a59d045400eb82"
 
 [[files]]
