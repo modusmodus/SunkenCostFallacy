@@ -1,0 +1,157 @@
+# FTB Essentials config file
+# Survival-centric configuration for Sunken Cost Fallacy
+
+{
+	register_alias_as_well_as_namespace: false
+	register_to_namespace: false
+	
+	admin: {
+		extinguish: {
+			enabled: true
+		}
+		feed: {
+			enabled: true
+		}
+		fly: {
+			enabled: true
+		}
+		god: {
+			enabled: true
+		}
+		heal: {
+			enabled: true
+		}
+		invsee: {
+			enabled: true
+		}
+		kit: {
+			enabled: true
+		}
+		mute: {
+			enabled: true
+		}
+		speed: {
+			enabled: true
+		}
+		tp_offline: {
+			enabled: true
+		}
+	}
+	
+	integration: {
+		team_bases_spawn_override: true
+	}
+	
+	misc: {
+		anvil: {
+			enabled: false
+		}
+		crafting: {
+			enabled: false
+		}
+		enderchest: {
+			enabled: false
+		}
+		hat: {
+			enabled: true
+		}
+		kickme: {
+			enabled: true
+		}
+		leaderboard: {
+			enabled: true
+		}
+		near: {
+			enabled: true
+		}
+		nick: {
+			enabled: true
+		}
+		rec: {
+			enabled: true
+		}
+		smithing: {
+			enabled: false
+		}
+		stonecutter: {
+			enabled: false
+		}
+		trashcan: {
+			enabled: false
+		}
+	}
+	
+	teleportation: {
+		admins_exempt_dimension_blacklists: true
+		
+		back: {
+			cooldown: 300
+			enabled: true
+			max: 1
+			only_on_death: true
+			warmup: 5
+		}
+		
+		blacklists: {
+			from: [ ]
+			to: [ ]
+		}
+		
+		home: {
+			cooldown: 300
+			enabled: true
+			home_min_y: -2147483648
+			max: 1
+			warmup: 5
+		}
+		
+		jump: {
+			enabled: true
+		}
+		
+		playerspawn: {
+			cooldown: 300
+			enabled: true
+			warmup: 5
+		}
+		
+		rtp: {
+			allow_custom_max_distance: false
+			allow_custom_min_max_distance: false
+			cooldown: 3600
+			dimension_blacklist: ["minecraft:the_end", "the_bumblezone:the_bumblezone"]
+			dimension_whitelist: [ ]
+			enabled: false
+			max_distance: 5000
+			max_tries: 100
+			min_distance: 500
+			warmup: 5
+		}
+		
+		spawn: {
+			cooldown: 300
+			enabled: true
+			warmup: 5
+		}
+		
+		tpa: {
+			cooldown: 60
+			enabled: true
+			warmup: 5
+		}
+		
+		tpl: {
+			enabled: true
+		}
+		
+		tpx: {
+			enabled: true
+		}
+		
+		warp: {
+			cooldown: 60
+			enabled: true
+			warmup: 5
+		}
+	}
+}

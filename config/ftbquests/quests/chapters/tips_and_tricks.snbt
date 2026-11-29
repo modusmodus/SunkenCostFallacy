@@ -1,0 +1,304 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "tips_and_tricks"
+	group: "07A79347BA55DCA4"
+	icon: {
+		id: "minecraft:recovery_compass"
+	}
+	id: "1BE666F01EFFC00D"
+	images: [ ]
+	order_index: 4
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "722978AC0C1B2649"
+			rewards: [
+				{
+					id: "145F9B3A17676EAA"
+					item: {
+						components: {
+							"ftbquests:missing_item": "pipez:fluid_pipe"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "1159FE6CDF262C46"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "6855AE257D62AA37"
+				item: { count: 1, id: "cookingforblockheads:sink" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			id: "378C95C18798D413"
+			rewards: [
+				{
+					count: 2
+					id: "40BCE4D56FE98018"
+					item: {
+						count: 1
+						id: "toolbelt:pouch"
+					}
+					type: "item"
+				}
+				{
+					id: "4E495FC797AED7A4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "7FD9A02EA29669F6"
+				item: { count: 1, id: "toolbelt:belt" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"722978AC0C1B2649"
+				"378C95C18798D413"
+				"47043AF7D1FABC43"
+				"01EC5DB1A4A25B0B"
+				"70B6C9409AE69284"
+				"7A514E27E1A7FE32"
+				"219AA017149C36E2"
+				"030DCC13171C3E16"
+			]
+			hide_dependency_lines: true
+			id: "0F8F37D7E12078F5"
+			rewards: [{
+				id: "4B75B944FD221D3F"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 1.25d
+			tasks: [{
+				id: "42DA8E971B27ACED"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "0C856BBB1679A7DD"
+			rewards: [{
+				id: "5FA6EA3609ABF6BE"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "3DC008A578A93CCF"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "70B6C9409AE69284"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "262AC9191FD415A3"
+					type: "random"
+				}
+				{
+					id: "727954DC34582543"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "58E3131A3EA2661E"
+				item: { components: { "ftbquests:missing_item": "ftbfiltersystem:smart_filter" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			id: "28E60192912BEBAD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7CCFFBC576CC4D3E"
+					type: "loot"
+				}
+				{
+					id: "00E8AD05DE1012D8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "157C28027F8EEFFE"
+				item: { components: { "easy_villagers:villager": { } }, count: 1, id: "easy_villagers:villager" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "7A514E27E1A7FE32"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6D44B1DE7B009082"
+					type: "loot"
+				}
+				{
+					id: "44FE2E9B40EF0EE1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "47A1F59A538E3C4B"
+				item: { components: { "ftbquests:missing_item": "ftbfiltersystem:smart_filter" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			id: "0152938EE5651409"
+			invisible: true
+			optional: true
+			shape: "circle"
+			tags: ["arr"]
+			tasks: [
+				{
+					id: "4AEB792F6A939B3A"
+					type: "checkmark"
+				}
+				{
+					id: "6A965CD027BF762F"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "utilitarian:white_trapped_soliciting_carpet"
+			}
+			id: "219AA017149C36E2"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "127E7D75FED16CC1"
+					type: "random"
+				}
+				{
+					id: "5D49D26FB7E63F55"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "0D5203048B6E068C"
+				item: { components: { "ftbquests:missing_item": "ftbfiltersystem:smart_filter" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			id: "47043AF7D1FABC43"
+			rewards: [
+				{
+					count: 3
+					id: "680C6093F4B4E150"
+					item: {
+						count: 1
+						id: "minecraft:book"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5D6D1881953027DC"
+					type: "random"
+				}
+				{
+					id: "5BA3AF7836CA9E14"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "279AB1DAAFD60C52"
+				item: { components: { "ftbquests:missing_item": "ftbfiltersystem:smart_filter" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			id: "01EC5DB1A4A25B0B"
+			rewards: [
+				{
+					id: "521785B7BFC658D2"
+					item: {
+						components: {
+							"gateways:gateway": "gateways:basic/enderman"
+						}
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "3C93E099D1A2D2FA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "4410E4942D7C15E9"
+				item: { components: { "ftbquests:missing_item": "ftbfiltersystem:smart_filter" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/gui/sprites/toast/movement_keys.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "030DCC13171C3E16"
+			rewards: [{
+				id: "76C648C872A99C5C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "19E660235EADB8AA"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+	]
+}

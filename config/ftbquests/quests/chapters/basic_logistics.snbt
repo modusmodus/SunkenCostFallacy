@@ -1,0 +1,495 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "basic_logistics"
+	group: "217844D20DCA968C"
+	icon: {
+		components: {
+			"ftbquests:missing_item": "pipez:wrench"
+		}
+		id: "ftbquests:missing_item"
+	}
+	id: "3DEB33F78398EAD6"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5F1218CF8EFC607B"
+			rewards: [{
+				count: 4
+				id: "7D27118147D79F00"
+				item: {
+					count: 1
+					id: "laserio:logic_chip"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "652F3AA1A8877897"
+				item: { count: 1, id: "laserio:logic_chip" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5F1218CF8EFC607B"]
+			id: "7BC8F50A89A3BE1A"
+			rewards: [{
+				id: "4665F92118ECF273"
+				item: {
+					count: 1
+					id: "laserio:laser_node"
+				}
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				id: "0D82B98F49ECDE84"
+				item: { count: 1, id: "laserio:laser_wrench" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5F1218CF8EFC607B"]
+			icon_scale: 2.0d
+			id: "5C0F6B1C93A52113"
+			rewards: [{
+				id: "1CDCDE301AFE1521"
+				item: {
+					count: 1
+					id: "laserio:laser_node"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "132F43079A756548"
+				item: { count: 1, id: "laserio:laser_node" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5F1218CF8EFC607B"]
+			icon_scale: 1.5d
+			id: "47A2BEFB11F4D581"
+			rewards: [{
+				count: 2
+				id: "1D06FA229ABEDA31"
+				item: {
+					count: 1
+					id: "laserio:logic_chip"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1D0BCF8F310F9F31"
+				item: { count: 1, id: "laserio:filter_basic" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5F1218CF8EFC607B"]
+			icon_scale: 1.5d
+			id: "4C41FD926F31180B"
+			rewards: [{
+				count: 2
+				id: "19AE8583E62E2168"
+				item: {
+					count: 1
+					id: "laserio:card_item"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3E4FC405FD55ED51"
+				item: { count: 1, id: "laserio:card_item" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5F1218CF8EFC607B"]
+			icon_scale: 1.5d
+			id: "1C70D739CE464E25"
+			rewards: [{
+				count: 2
+				id: "48537D0800E28E28"
+				item: {
+					count: 1
+					id: "laserio:card_fluid"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "65A892F50FB762AA"
+				item: { count: 1, id: "laserio:card_fluid" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5F1218CF8EFC607B"]
+			icon_scale: 1.5d
+			id: "52F85CED20C8B1E9"
+			rewards: [{
+				count: 2
+				id: "28B75342412D614B"
+				item: {
+					count: 1
+					id: "laserio:card_energy"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "346CFB97F9BFCFC2"
+				item: { count: 1, id: "laserio:card_energy" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5F1218CF8EFC607B"]
+			icon_scale: 1.5d
+			id: "47768B1FFD57D56E"
+			rewards: [{
+				count: 2
+				id: "778135590CF0FE97"
+				item: {
+					count: 1
+					id: "laserio:card_redstone"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "333634D36B6549F5"
+				item: { count: 1, id: "laserio:card_redstone" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5F1218CF8EFC607B"]
+			icon_scale: 1.5d
+			id: "6718043D0F2D1830"
+			rewards: [{
+				count: 2
+				id: "1544B9F2E4E4E378"
+				item: {
+					components: {
+						"ftbquests:missing_item": "laserio:card_chemical"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2AF56D68641E98D1"
+				item: { components: { "ftbquests:missing_item": "laserio:card_chemical" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5F1218CF8EFC607B"]
+			id: "617695A9CA45D88F"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "713279F21DD21446"
+				item: {
+					count: 1
+					id: "laserio:logic_chip"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "035E7A7567049C78"
+				item: { count: 1, id: "laserio:card_holder" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5F1218CF8EFC607B"]
+			id: "308935C85364B04D"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "71AB05CB39E60E9B"
+				item: {
+					count: 1
+					id: "laserio:logic_chip"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4637853BB5E04D77"
+				item: { count: 1, id: "laserio:card_cloner" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5C0F6B1C93A52113"]
+			icon_scale: 1.5d
+			id: "7EE27C3908008E20"
+			optional: true
+			rewards: [{
+				id: "4839A441EAD03919"
+				item: {
+					count: 1
+					id: "laserio:laser_connector"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "09AA5520AC0CCC24"
+				item: { count: 1, id: "laserio:laser_connector" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["47A2BEFB11F4D581"]
+			icon_scale: 1.5d
+			id: "06767BA0AFE8C1EE"
+			rewards: [{
+				count: 2
+				id: "7CD74A2417E9F801"
+				item: {
+					count: 1
+					id: "laserio:logic_chip"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "298C94E654593532"
+				item: { count: 1, id: "laserio:filter_count" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["47A2BEFB11F4D581"]
+			icon_scale: 1.5d
+			id: "3065EA195D0A36BA"
+			rewards: [{
+				count: 2
+				id: "018435A9D4B7DA05"
+				item: {
+					count: 1
+					id: "laserio:logic_chip"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0BF7D47F1BF18EA5"
+				item: { count: 1, id: "laserio:filter_tag" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["47A2BEFB11F4D581"]
+			icon_scale: 1.5d
+			id: "2A6900E87DE8BAE0"
+			rewards: [{
+				count: 2
+				id: "36921E4FDCF84830"
+				item: {
+					count: 1
+					id: "laserio:logic_chip"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1D8C41C20C557A21"
+				item: { count: 1, id: "laserio:filter_mod" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5F1218CF8EFC607B"]
+			id: "046C417B2ADF3AA7"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "28A66D357ACC9E3E"
+				item: {
+					count: 1
+					id: "laserio:overclocker_card"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5983560F1C762FAC"
+				item: { count: 1, id: "laserio:overclocker_card" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5F1218CF8EFC607B"]
+			id: "0BB562FB44B0AAA7"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "47DD8A893C7F9E35"
+				item: {
+					count: 1
+					id: "laserio:overclocker_node"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6EF656AC41CC4D7E"
+				item: { count: 1, id: "laserio:overclocker_node" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			id: "230582AAFC0A1632"
+			invisible: true
+			optional: true
+			shape: "circle"
+			tags: ["arr"]
+			tasks: [
+				{
+					id: "4CCB830CFDD43B5E"
+					type: "checkmark"
+				}
+				{
+					id: "5E4B74F97BDED243"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				id: "ultimatetransport:configurator"
+			}
+			id: "59A70142ACBE5566"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "5083AFDDF1938BB7"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 1.2000000000000002d
+		}
+		{
+			icon: {
+				id: "ultimatetransport:energy_cable"
+			}
+			id: "33C3D7ABF6EDE7C7"
+			tasks: [{
+				id: "17D5F45061A6B5E7"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			icon: {
+				components: {
+					"patchouli:book": "ultimatetransport:guide"
+				}
+				id: "patchouli:guide_book"
+			}
+			id: "5187D4881E1A7FCC"
+			tasks: [{
+				id: "5115FED3D4B43255"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "ultimatetransport:facade"
+			}
+			id: "55337BE8C95C2457"
+			tasks: [{
+				id: "2BE2CEF6BB633783"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			icon: {
+				id: "ultimatetransport:energy_cell_2"
+			}
+			id: "4B1FCE01FAF6ECE0"
+			tasks: [{
+				id: "044E8A8A94E8EBC9"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "ultimatetransport:fuel_generator"
+			}
+			id: "3254A015DC071B0C"
+			tasks: [{
+				id: "4FA56C6D80310AB4"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "ultimatetransport:tube_up"
+			}
+			id: "46E99480AE1C3993"
+			tasks: [{
+				id: "63D88EEF5E1B244D"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+	]
+}
