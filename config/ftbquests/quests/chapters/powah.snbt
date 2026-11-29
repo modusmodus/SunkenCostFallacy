@@ -16,24 +16,6 @@
 				id: "powah:energy_cell_creative"
 			}
 			id: "00897CCAC72E82C5"
-			rewards: [
-				{
-					id: "33958A76F9555956"
-					item: {
-						count: 1
-						id: "powah:book"
-					}
-					type: "item"
-				}
-				{
-					id: "414D58F018237F00"
-					item: {
-						count: 1
-						id: "powah:wrench"
-					}
-					type: "item"
-				}
-			]
 			size: 3.0d
 			tasks: [{
 				id: "7537E40C4FAB6D5C"
@@ -44,11 +26,6 @@
 		}
 		{
 			id: "292875386D7B9981"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "695907E4A9283F13"
-				type: "random"
-			}]
 			size: 1.0d
 			tasks: [{
 				count: 4L
@@ -62,11 +39,6 @@
 		{
 			dependencies: ["5663A6C559490A29"]
 			id: "119752DA7C1B29B6"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "1501461C7CE419DC"
-				type: "random"
-			}]
 			size: 1.0d
 			tasks: [
 				{
@@ -94,11 +66,6 @@
 				id: "powah:energy_cable_spirited"
 			}
 			id: "390323A83EB8009A"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "10DA5D1E3BA4349A"
-				type: "random"
-			}]
 			size: 1.5d
 			tasks: [
 				{
@@ -126,11 +93,6 @@
 				id: "powah:ender_gate_spirited"
 			}
 			id: "3311C5BAAAEA0823"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "52EF670BDBE21A1C"
-				type: "random"
-			}]
 			size: 1.5d
 			tasks: [
 				{
@@ -158,11 +120,6 @@
 				id: "powah:thermo_generator_spirited"
 			}
 			id: "6E28C25469FF7738"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "17EB0417DA77FAFB"
-				type: "random"
-			}]
 			size: 1.5d
 			tasks: [
 				{
@@ -194,11 +151,6 @@
 				id: "powah:energizing_orb"
 			}
 			id: "07EF829BFBBB4009"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "74B4AB0DEF1C3B54"
-				type: "random"
-			}]
 			size: 1.0d
 			tasks: [{
 				id: "771EAF531423D974"
@@ -213,11 +165,6 @@
 				id: "powah:reactor_spirited"
 			}
 			id: "02476BE69FBC0681"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "23C2717A1DFE69E1"
-				type: "random"
-			}]
 			size: 1.5d
 			tasks: [{
 				count: 36L
@@ -231,11 +178,6 @@
 		{
 			dependencies: ["07EF829BFBBB4009"]
 			id: "5663A6C559490A29"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "202859252FECE1F4"
-				type: "random"
-			}]
 			size: 1.0d
 			tasks: [{
 				id: "7A322269F1468DEC"
@@ -251,11 +193,6 @@
 				id: "minecraft:blue_ice"
 			}
 			id: "06DED76B2F4AFD02"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "3C6C6410FEBCA5A3"
-				type: "random"
-			}]
 			size: 1.0d
 			tasks: [{
 				count: 4L
@@ -269,11 +206,6 @@
 		{
 			dependencies: ["06DED76B2F4AFD02"]
 			id: "001579E45AFFB837"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "4B2276D750A6F47D"
-				type: "random"
-			}]
 			size: 1.0d
 			tasks: [{
 				id: "6A3E6B6893C95827"
@@ -285,11 +217,6 @@
 		}
 		{
 			id: "4E95AAAA75D6580D"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "40EAA6356F7CC3B9"
-				type: "random"
-			}]
 			tasks: [{
 				id: "41098F9E3C40944B"
 				item: { count: 1, id: "powah:crystal_blazing" }
@@ -301,11 +228,6 @@
 		{
 			dependencies: ["4E95AAAA75D6580D"]
 			id: "1145827C7C632640"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "2165394B76922433"
-				type: "random"
-			}]
 			tasks: [{
 				id: "224AD40FCFA08DF5"
 				item: { count: 1, id: "powah:crystal_niotic" }
@@ -317,11 +239,6 @@
 		{
 			dependencies: ["1145827C7C632640"]
 			id: "7934FE9F747233C8"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "341C9CDCB91826E6"
-				type: "random"
-			}]
 			tasks: [{
 				id: "336E6744804CB8EC"
 				item: { count: 1, id: "powah:crystal_spirited" }
@@ -333,11 +250,6 @@
 		{
 			dependencies: ["7934FE9F747233C8"]
 			id: "44E666039F7893C2"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "3C2C347672AD847A"
-				type: "random"
-			}]
 			tasks: [{
 				id: "4460D7781D48FFF2"
 				item: { count: 1, id: "powah:crystal_nitro" }

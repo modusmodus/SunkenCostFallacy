@@ -16,15 +16,6 @@
 				id: "minecraft:reinforced_deepslate"
 			}
 			id: "0B11EAB8D76529E0"
-			rewards: [{
-				count: 3
-				id: "6A6F29F26CF6D4D6"
-				item: {
-					count: 1
-					id: "minecraft:golden_apple"
-				}
-				type: "item"
-			}]
 			shape: "octagon"
 			tasks: [{
 				id: "0A7D66CA65D3EFD6"
@@ -43,26 +34,6 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "3D579A1F7EFEDD5C"
-			rewards: [
-				{
-					count: 2
-					id: "776894CDA8D29DD9"
-					item: {
-						count: 1
-						id: "minecraft:echo_shard"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "2041952666E40A74"
-					item: {
-						count: 1
-						id: "deeperdarker:warden_carapace"
-					}
-					type: "item"
-				}
-			]
 			shape: "circle"
 			size: 1.2d
 			tasks: [{
@@ -77,15 +48,6 @@
 		{
 			dependencies: ["3D579A1F7EFEDD5C"]
 			id: "6E38CF6E7360E9CA"
-			rewards: [{
-				count: 4
-				id: "4AC8BCEE625020F7"
-				item: {
-					count: 1
-					id: "minecraft:phantom_membrane"
-				}
-				type: "item"
-			}]
 			shape: "heart"
 			tasks: [{
 				id: "155AE69BDDF7E6CB"
@@ -102,34 +64,6 @@
 				id: "minecraft:sculk_vein"
 			}
 			id: "76F14C2B866B4EAD"
-			rewards: [
-				{
-					count: 5
-					id: "4581D977E170C107"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
-					type: "item"
-				}
-				{
-					count: 64
-					id: "20E8BFDC770762CC"
-					item: {
-						count: 1
-						id: "minecraft:cyan_wool"
-					}
-					type: "item"
-				}
-				{
-					id: "699A8356E0CD1D67"
-					item: {
-						count: 1
-						id: "minecraft:netherite_hoe"
-					}
-					type: "item"
-				}
-			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
@@ -149,11 +83,6 @@
 			}
 			icon_scale: 1.3d
 			id: "68446510A1B0D9B8"
-			rewards: [{
-				id: "157E9A914A034CE5"
-				type: "xp_levels"
-				xp_levels: 1
-			}]
 			shape: "rsquare"
 			size: 1.3d
 			tasks: [{
@@ -173,11 +102,6 @@
 			}
 			icon_scale: 1.3d
 			id: "0450060852F290CA"
-			rewards: [{
-				id: "12700971EA4C9E48"
-				type: "xp_levels"
-				xp_levels: 1
-			}]
 			shape: "rsquare"
 			size: 1.3d
 			tasks: [{
@@ -197,11 +121,6 @@
 			}
 			icon_scale: 1.3d
 			id: "59AF80E8EE17C769"
-			rewards: [{
-				id: "4ADA531A9F5FCAFA"
-				type: "xp_levels"
-				xp_levels: 1
-			}]
 			shape: "rsquare"
 			size: 1.3d
 			tasks: [{
@@ -221,11 +140,6 @@
 			}
 			icon_scale: 1.3d
 			id: "3CF2DFB7F0CE065B"
-			rewards: [{
-				id: "38AC2AC681EF8295"
-				type: "xp_levels"
-				xp_levels: 1
-			}]
 			shape: "rsquare"
 			size: 1.3d
 			tasks: [{
@@ -243,15 +157,6 @@
 			]
 			hide_dependent_lines: true
 			id: "5E287410EE969244"
-			rewards: [{
-				count: 3
-				id: "725098CC4A25CB34"
-				item: {
-					count: 1
-					id: "deeperdarker:sculk_bone"
-				}
-				type: "item"
-			}]
 			shape: "circle"
 			tasks: [{
 				entity: "deeperdarker:shattered"
@@ -268,15 +173,6 @@
 				"59AF80E8EE17C769"
 			]
 			id: "60721C9B94B36C24"
-			rewards: [{
-				count: 3
-				id: "33675C27929DA074"
-				item: {
-					count: 1
-					id: "minecraft:string"
-				}
-				type: "item"
-			}]
 			shape: "circle"
 			tasks: [{
 				entity: "deeperdarker:sculk_centipede"
@@ -294,15 +190,6 @@
 			]
 			hide_dependent_lines: true
 			id: "736F4A43EEBDD7B3"
-			rewards: [{
-				count: 2
-				id: "2387BBC5985E4AAC"
-				item: {
-					count: 1
-					id: "deeperdarker:soul_dust"
-				}
-				type: "item"
-			}]
 			shape: "circle"
 			tasks: [{
 				entity: "deeperdarker:sculk_snapper"
@@ -316,14 +203,6 @@
 		{
 			dependencies: ["68446510A1B0D9B8"]
 			id: "16A2CC83C99B1F86"
-			rewards: [{
-				id: "0D77573A56F49A75"
-				item: {
-					count: 1
-					id: "minecraft:water_bucket"
-				}
-				type: "item"
-			}]
 			shape: "circle"
 			tasks: [{
 				entity: "deeperdarker:angler_fish"
@@ -337,15 +216,6 @@
 		{
 			dependencies: ["68446510A1B0D9B8"]
 			id: "10E025288BB00657"
-			rewards: [{
-				count: 3
-				id: "0EE10597C32AECD8"
-				item: {
-					count: 1
-					id: "deeperdarker:resonarium"
-				}
-				type: "item"
-			}]
 			shape: "circle"
 			tasks: [{
 				entity: "deeperdarker:sludge"
@@ -359,11 +229,6 @@
 		{
 			dependencies: ["0450060852F290CA"]
 			id: "774D61FEFABEFD9A"
-			rewards: [{
-				id: "37FB05FDB3D760E6"
-				type: "xp_levels"
-				xp_levels: 5
-			}]
 			shape: "circle"
 			tasks: [{
 				entity: "deeperdarker:shriek_worm"
@@ -383,14 +248,6 @@
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
 			id: "196003E1486ABB31"
-			rewards: [{
-				id: "298CAFDC37B67E91"
-				item: {
-					count: 1
-					id: "deeperdarker:warden_upgrade_smithing_template"
-				}
-				type: "item"
-			}]
 			shape: "diamond"
 			tasks: [{
 				id: "0A540C96CCE078F2"
@@ -406,21 +263,6 @@
 				"45C9D975E3731DFE"
 			]
 			id: "7CBAA67204CC258C"
-			rewards: [{
-				id: "273BC3CA12F4E0F8"
-				item: {
-					components: {
-						"minecraft:stored_enchantments": {
-							levels: {
-								"minecraft:sharpness": 5
-							}
-						}
-					}
-					count: 1
-					id: "minecraft:enchanted_book"
-				}
-				type: "item"
-			}]
 			shape: "square"
 			tasks: [{
 				id: "14208C18D09A625E"
@@ -436,21 +278,6 @@
 				"45C9D975E3731DFE"
 			]
 			id: "726A627BD7654E0C"
-			rewards: [{
-				id: "4FBF34E4D9FA04C5"
-				item: {
-					components: {
-						"minecraft:stored_enchantments": {
-							levels: {
-								"minecraft:efficiency": 5
-							}
-						}
-					}
-					count: 1
-					id: "minecraft:enchanted_book"
-				}
-				type: "item"
-			}]
 			shape: "square"
 			tasks: [{
 				id: "2404B1F307BB631A"
@@ -467,34 +294,6 @@
 				id: "deeperdarker:sculk_stone_tiles"
 			}
 			id: "35629CB10DBDE340"
-			rewards: [
-				{
-					count: 16
-					id: "5320454C60EF8A98"
-					item: {
-						count: 1
-						id: "minecraft:cyan_wool"
-					}
-					type: "item"
-				}
-				{
-					count: 5
-					id: "3AABC0F4D415E030"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
-					type: "item"
-				}
-				{
-					id: "2A4CBC206C58A36F"
-					item: {
-						count: 1
-						id: "deeperdarker:heart_of_the_deep"
-					}
-					type: "item"
-				}
-			]
 			shape: "octagon"
 			tasks: [{
 				id: "724E1013C94FCE36"
@@ -507,21 +306,6 @@
 		{
 			dependencies: ["35629CB10DBDE340"]
 			id: "7FF3EA602FE7A546"
-			rewards: [
-				{
-					id: "3147F125E31B45A3"
-					item: {
-						count: 1
-						id: "minecraft:crafting_table"
-					}
-					type: "item"
-				}
-				{
-					id: "3968622E085CF16D"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-			]
 			shape: "square"
 			tasks: [{
 				id: "06B95C293D282038"
@@ -537,22 +321,6 @@
 				"45C9D975E3731DFE"
 			]
 			id: "6E901EF1CB411088"
-			rewards: [{
-				count: 4
-				id: "36AE779FB1EB1D9F"
-				item: {
-					components: {
-						"minecraft:stored_enchantments": {
-							levels: {
-								"minecraft:protection": 4
-							}
-						}
-					}
-					count: 1
-					id: "minecraft:enchanted_book"
-				}
-				type: "item"
-			}]
 			shape: "square"
 			tasks: [
 				{
@@ -586,21 +354,6 @@
 				"736F4A43EEBDD7B3"
 			]
 			id: "4A01C5F5DCF32C19"
-			rewards: [{
-				id: "2B9557AF128E187F"
-				item: {
-					components: {
-						"minecraft:stored_enchantments": {
-							levels: {
-								"minecraft:mending": 1
-							}
-						}
-					}
-					count: 1
-					id: "minecraft:enchanted_book"
-				}
-				type: "item"
-			}]
 			shape: "square"
 			tasks: [{
 				id: "453D4F29D23FC118"
@@ -613,15 +366,6 @@
 		{
 			dependencies: ["68446510A1B0D9B8"]
 			id: "183F6A790EC006B8"
-			rewards: [{
-				count: 10
-				id: "16772EBFE93C5462"
-				item: {
-					count: 1
-					id: "deeperdarker:blooming_stem"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "6766B01814BE6296"
 				item: { count: 1, id: "deeperdarker:blooming_stem" }
@@ -633,26 +377,6 @@
 		{
 			dependencies: ["59AF80E8EE17C769"]
 			id: "0B718FC37699B822"
-			rewards: [
-				{
-					count: 4
-					id: "404C7CE996A05300"
-					item: {
-						count: 1
-						id: "deeperdarker:echo_sapling"
-					}
-					type: "item"
-				}
-				{
-					count: 8
-					id: "75701808FDDDDEE9"
-					item: {
-						count: 1
-						id: "deeperdarker:echo_log"
-					}
-					type: "item"
-				}
-			]
 			tasks: [{
 				id: "3145BBDC2A9E7774"
 				item: { count: 1, id: "deeperdarker:echo_log" }
@@ -668,26 +392,6 @@
 				"68446510A1B0D9B8"
 			]
 			id: "6BB948F44B0950E8"
-			rewards: [
-				{
-					count: 12
-					id: "3F4F720A99397326"
-					item: {
-						count: 1
-						id: "deeperdarker:cobbled_sculk_stone"
-					}
-					type: "item"
-				}
-				{
-					count: 12
-					id: "1EFD67FAF8C6D7E8"
-					item: {
-						count: 1
-						id: "deeperdarker:sculk_stone"
-					}
-					type: "item"
-				}
-			]
 			tasks: [{
 				id: "5C838B001FB2AF7B"
 				item: { count: 1, id: "deeperdarker:cobbled_sculk_stone" }
@@ -699,26 +403,6 @@
 		{
 			dependencies: ["3CF2DFB7F0CE065B"]
 			id: "716FF64ACF896D50"
-			rewards: [
-				{
-					count: 12
-					id: "20958EF59713F128"
-					item: {
-						count: 1
-						id: "deeperdarker:gloomslate"
-					}
-					type: "item"
-				}
-				{
-					count: 12
-					id: "38081657884886C1"
-					item: {
-						count: 1
-						id: "deeperdarker:cobbled_gloomslate"
-					}
-					type: "item"
-				}
-			]
 			tasks: [{
 				id: "252FC5FF328914BF"
 				item: { count: 1, id: "deeperdarker:cobbled_gloomslate" }
@@ -730,15 +414,6 @@
 		{
 			dependencies: ["68446510A1B0D9B8"]
 			id: "5CCF573B67317591"
-			rewards: [{
-				count: 10
-				id: "2E144C8CD16B73CA"
-				item: {
-					count: 1
-					id: "deeperdarker:glowing_roots"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "1629F5F959005971"
 				item: { count: 1, id: "deeperdarker:glowing_roots" }
@@ -750,15 +425,6 @@
 		{
 			dependencies: ["68446510A1B0D9B8"]
 			id: "21398F45428CD1D1"
-			rewards: [{
-				count: 16
-				id: "4D7DE064EA8C6C1B"
-				item: {
-					count: 1
-					id: "deeperdarker:bloom_berries"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "5BF361D8D188DADD"
 				item: { count: 1, id: "deeperdarker:bloom_berries" }
@@ -773,15 +439,6 @@
 				"0450060852F290CA"
 			]
 			id: "72EC845C19645AFC"
-			rewards: [{
-				count: 8
-				id: "3E082D368E2F2A43"
-				item: {
-					count: 1
-					id: "deeperdarker:sculk_vines"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "67D74575D2974053"
 				item: { count: 1, id: "deeperdarker:sculk_vines" }
@@ -793,15 +450,6 @@
 		{
 			dependencies: ["68446510A1B0D9B8"]
 			id: "36149E69A8C264E4"
-			rewards: [{
-				count: 10
-				id: "01B581ABEB1B68C9"
-				item: {
-					count: 1
-					id: "deeperdarker:ice_lily"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "2ED9DE6BBECA9CDA"
 				item: { count: 1, id: "deeperdarker:ice_lily" }
@@ -813,15 +461,6 @@
 		{
 			dependencies: ["68446510A1B0D9B8"]
 			id: "44F9B8F285546B2C"
-			rewards: [{
-				count: 16
-				id: "470C1DACF1769DCD"
-				item: {
-					count: 1
-					id: "deeperdarker:blooming_moss_block"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "78D21547807C806C"
 				item: { count: 1, id: "deeperdarker:blooming_moss_block" }
@@ -833,15 +472,6 @@
 		{
 			dependencies: ["59AF80E8EE17C769"]
 			id: "1A2EA742FDED54FF"
-			rewards: [{
-				count: 12
-				id: "608E0BB027254CF7"
-				item: {
-					count: 1
-					id: "deeperdarker:echo_soil"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "4CD08B1B3A888A91"
 				item: { count: 1, id: "deeperdarker:echo_soil" }
@@ -853,15 +483,6 @@
 		{
 			dependencies: ["59AF80E8EE17C769"]
 			id: "1BFE6745F49B4AB0"
-			rewards: [{
-				count: 20
-				id: "7620B7F4774E65B7"
-				item: {
-					count: 1
-					id: "deeperdarker:sculk_gleam"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "07E4391152889001"
 				item: { count: 1, id: "deeperdarker:sculk_gleam" }
@@ -876,19 +497,6 @@
 				id: "deeperdarker:gloomy_geyser"
 			}
 			id: "39100B3867E9C01E"
-			rewards: [{
-				id: "13610484B7A1EC8A"
-				item: {
-					components: {
-						"minecraft:potion_contents": {
-							potion: "minecraft:slow_falling"
-						}
-					}
-					count: 1
-					id: "minecraft:potion"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "5F2E186A1A3C41EA"
 				observation_type: "block"
@@ -903,15 +511,6 @@
 		{
 			dependencies: ["3CF2DFB7F0CE065B"]
 			id: "201E3E41018F9521"
-			rewards: [{
-				count: 6
-				id: "0508F27C62F18B2A"
-				item: {
-					count: 1
-					id: "deeperdarker:gloomy_cactus"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "104E090D168D4CE0"
 				item: { count: 1, id: "deeperdarker:gloomy_cactus" }
@@ -923,15 +522,6 @@
 		{
 			dependencies: ["3CF2DFB7F0CE065B"]
 			id: "56D41A4605C42EB5"
-			rewards: [{
-				count: 12
-				id: "33B6DCD6ED508C53"
-				item: {
-					count: 1
-					id: "deeperdarker:crystallized_amber"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "1495CBC301805E29"
 				item: { count: 1, id: "deeperdarker:crystallized_amber" }
@@ -947,21 +537,6 @@
 				"736F4A43EEBDD7B3"
 			]
 			id: "13B338F377951032"
-			rewards: [{
-				id: "149CB5013C711CE8"
-				item: {
-					components: {
-						"minecraft:stored_enchantments": {
-							levels: {
-								"minecraft:unbreaking": 5
-							}
-						}
-					}
-					count: 1
-					id: "minecraft:enchanted_book"
-				}
-				type: "item"
-			}]
 			shape: "square"
 			tasks: [{
 				id: "732F7BD2686546F9"
@@ -974,15 +549,6 @@
 		{
 			dependencies: ["0450060852F290CA"]
 			id: "0850F88E2205623F"
-			rewards: [{
-				count: 8
-				id: "7822171456D926ED"
-				item: {
-					count: 1
-					id: "deeperdarker:sculk_tendrils"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "632FDFBFD89DD9F9"
 				item: { count: 1, id: "deeperdarker:sculk_tendrils" }
@@ -994,15 +560,6 @@
 		{
 			dependencies: ["736F4A43EEBDD7B3"]
 			id: "78BCED8699ADEDF4"
-			rewards: [{
-				count: 10
-				id: "4AE84DFE82B6C2E5"
-				item: {
-					count: 1
-					id: "deeperdarker:soundproof_glass"
-				}
-				type: "item"
-			}]
 			shape: "hexagon"
 			tasks: [{
 				id: "4655017104923660"
@@ -1018,15 +575,6 @@
 				id: "deeperdarker:sculk_jaw"
 			}
 			id: "67D38E8A57949B34"
-			rewards: [{
-				count: 8
-				id: "08544D820C3213DE"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "442E351384423777"
 				observation_type: "block"
@@ -1045,11 +593,6 @@
 				id: "deeperdarker:stalker_spawn_egg"
 			}
 			id: "4D57A07592AED307"
-			rewards: [{
-				id: "0943536DF4131FC5"
-				type: "xp_levels"
-				xp_levels: 10
-			}]
 			shape: "circle"
 			tasks: [{
 				id: "52747BC064FD3D7F"
@@ -1065,26 +608,6 @@
 		{
 			dependencies: ["0450060852F290CA"]
 			id: "39BED5DD9D24F98E"
-			rewards: [
-				{
-					count: 16
-					id: "521236086E845B78"
-					item: {
-						count: 1
-						id: "deeperdarker:grime_ball"
-					}
-					type: "item"
-				}
-				{
-					count: 8
-					id: "11921E5894F79ED8"
-					item: {
-						count: 1
-						id: "deeperdarker:grime_brick"
-					}
-					type: "item"
-				}
-			]
 			shape: "diamond"
 			tasks: [{
 				id: "25EF0FD904FA20FF"
@@ -1100,11 +623,6 @@
 				id: "minecraft:grass_block"
 			}
 			id: "5C983A41886A2B75"
-			rewards: [{
-				id: "21CCCCFAFE11D501"
-				type: "xp_levels"
-				xp_levels: 1
-			}]
 			shape: "gear"
 			tasks: [{
 				id: "2558DFB29F08FAEF"
@@ -1120,14 +638,6 @@
 		{
 			dependencies: ["35629CB10DBDE340"]
 			id: "5866438E5D19AB69"
-			rewards: [{
-				id: "73913D21239C5722"
-				item: {
-					count: 1
-					id: "deeperdarker:soul_dust"
-				}
-				type: "item"
-			}]
 			shape: "circle"
 			tasks: [{
 				entity: "deeperdarker:sculk_leech"
@@ -1147,14 +657,6 @@
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
 			id: "45C9D975E3731DFE"
-			rewards: [{
-				id: "689C06246F3E2BF1"
-				item: {
-					count: 1
-					id: "deeperdarker:reinforced_echo_shard"
-				}
-				type: "item"
-			}]
 			shape: "diamond"
 			tasks: [{
 				id: "1D876AD04C9038EF"

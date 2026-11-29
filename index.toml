@@ -53,20 +53,16 @@ file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "f6854ca1c77d1ecfa99cdf1bf955a8fc8e2ebcd12ea7a410349f685f74c09dcc"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/TomeBook.snbt"
-hash = "bd96b712e758a996d7ed2fa76721fb0a39b2da2554c50032a946f732057a4a5e"
-
-[[files]]
 file = "config/ftbquests/quests/chapters/apotheosis.snbt"
 hash = "3888cd11377cc47486df65d161b000b3e72cafdf89c061de2c4977bcd0f8eecb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apotheosis_gear.snbt"
-hash = "728fae0b176f4329081fb345b09a01bd69879dbfed5f5fd16230e7f0f4f7b8e3"
+hash = "2065f0108b607534e5aaa5a7952eb36bc67598c4e3bbd815d1d1f9afa44a5376"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apothic_enchanting.snbt"
-hash = "d6cb54d1dfafaef3d216fafd9bdad1a91ed889c4955cd411b5ae43c352633dad"
+hash = "38228a26b16676ef8182b94a4cb2b33bba053b4a053196717f24ad57eede3187"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/applied_energistics.snbt"
@@ -74,11 +70,11 @@ hash = "1c12e8aa5462840050d221f232e87d8af068c8da0d4271c5b2f9a3d31116747e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/applied_energistics_2.snbt"
-hash = "15c7b2a0847a2bda2314efd28e40947cc54d85c536d9cffabe440baf227a1151"
+hash = "c4332f4838b3d921e9afbb1b67cd2bc3645c6a3b07149790f2cd55b6b738f5ab"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/basic_logistics.snbt"
-hash = "29599afad22e7371b4bb4960b9339b3d093fada9a328ec82144ce035125ef430"
+hash = "9255a7beb13dd08b681629e2a4a4347838463b03541d47a8f957fc3b8d09b4e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bosses.snbt"
@@ -90,71 +86,67 @@ hash = "2683c1b2f160278510ffdd04af5f20cb2cc128a21405aeda7360eff2d2e0e751"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bumblezone.snbt"
-hash = "249689b31d96e04345bfe517b2822f8922474e3524ea8484374d72cfa51eb6d5"
+hash = "2cafa071059c10cd0caa269e16c697a7d318c95ed9060e851cf0e6a428c33e24"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cataclysm.snbt"
-hash = "3ca4773aa272dbf926dad0aa232cb523edd51e147233cc7a298827a85547eaa6"
+hash = "143e4b7341923f622ffb49d20e7660e94cf09901cd26600fe2e051c1230992af"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deeper_and_darker.snbt"
-hash = "b70ac4ae9c2095e71eeb2f7134671a20ee9eb99e593971b2bd346970317f2c9f"
+hash = "2a0feeb4b3f8af5099e7e887a860a8c06c40441af3845fc1b6a241a9e9a8b5f3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/extended__advanced_ae.snbt"
-hash = "001cf128bc4c884d604d006db2708b615c4442fd39240a474886ae4dce7196f7"
+hash = "9e6f2475a72d38a1fcbb2729c783f569f0f45ece123c16b582251baf037ada2f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/food_and_farming.snbt"
-hash = "b5ff0b9b4764da89bb250c6c0a78c9c8024b8bb62e1dae7d4e103b95f0825af6"
+hash = "48a19651de1b9151c5863dd0138b4366030fef615edab679af8ecca0ff4b5109"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/genetics_apiculture.snbt"
-hash = "bee483c606505a0ddef6fc374588aa0204c0d8488e5a7305a832d154ddd89098"
+file = "config/ftbquests/quests/chapters/genetics_and_apiculture.snbt"
+hash = "5272140b7cabdf4d739e798cbb1cd28340a18bcdbb973d0262c823082545cc78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_foregoing.snbt"
-hash = "e51b524e05a7ff3b1bd492dd03d4d74e7736877310c969c11f4e1d8d5135a007"
+hash = "dcf9ed431a729982653ba7f69483e60132ef6f96dd75ad2160475fd4e9fda022"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/laser_psi.snbt"
-hash = "442ba889775169f179d94eb4b76b51a84594a757f885a62d7bd83dfb271c137e"
+file = "config/ftbquests/quests/chapters/laserio_and_psi.snbt"
+hash = "ce93cd6569e7b4266e1fd800f6e503707587997663b19ba363c0b72533df96d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/modular_router.snbt"
-hash = "b139ec2c106582ea9fb3a62aa5baa8c3e086c099d7af0a9698edf603cbbb95f1"
+hash = "7099696865074e5764fd6b63c31aa597d953d55404a11bed167ccd895cea0d92"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/monster_mayhem.snbt"
 hash = "dc72a1c18f3f24bbf2a9de5a7621c44cb8c401578924b15b296de19d680de89d"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/mowzie.snbt"
-hash = "6d31c35a4dcab52b4b6d2886c7a64b9175633b8ca6632b1a05de4bff33bcff55"
+file = "config/ftbquests/quests/chapters/mowzies_mobs.snbt"
+hash = "f4ced0c5db9edb246ab798f2d85505f4cc5c848919dd55b47f5a96cdee5bce31"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/powah.snbt"
-hash = "22e652f5e9b3d127dd1f40e53706340cb46c5ff8cf56a63bb1a3eabc9307c907"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/powahx.snbt"
-hash = "c89366be68893bb6797ec3ed91a181238e2adfa2cb06acddb507ccad73820cc6"
+hash = "c5ccc5f5d4c7ca97fe92bc047f07c9291942dbbdab8397d98e7ff5fce02fbfff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/productive_trees.snbt"
-hash = "038d3e16367b336f71f2051247279dc4cfe43a4d7cfdfe11e487ac27cd1de7fd"
+hash = "28062ae290f68c3c03d4f6d60d629c6c97cf336840e534f4b8834ae21ea01872"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/relics_and_artifacts.snbt"
-hash = "3bbf867b58a14270b72bfe28bd7bc9bf93ff1681005404e3f843536337bd76ac"
+hash = "c0141ff260e759ee9ccdfc69806ced0e9e9a297e7fe08795c454e01867e5f35c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
-hash = "646edadf0c612a31c22c5bf8fa85c233e8a1f512313005fda823d10cc4a42621"
+hash = "4cd5af249c47bcaa82b4eb7c9b8e59de4e1544d0960ed24f6bda6dd2ef9e0dda"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tips_and_tricks.snbt"
-hash = "9632470af3bdc283bf4b9c55dc5c6271b47fd45abfa10e7f0a6229d55331c19c"
+hash = "6038b42fcdd709f2ea4f7a2fa30346447ecad997b1301d49ce9e23c19e02d800"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/utsystem.snbt"
@@ -170,7 +162,7 @@ hash = "29d47ae6d733546ee2443b53597cb260bc70327d34cc7ef8491e66d3cb5500e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "20b22f8d8f39e5b0a8bad0e9e4562338437865b26b1ce1b8e5314b159aecc38c"
+hash = "e344abf6b1b02fb63cb9151af4bc8632303cdeac55adde2ee034ba8bf90bc4aa"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter.snbt"
@@ -199,10 +191,6 @@ hash = "c2bfc987fcf5488d5b00b8f834db970eb75eec184904b5bd2c4a04892c480af7"
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/applied_energistics_2.snbt"
 hash = "3d065ace89dbbb337c8b67cc46b8b7d4104e2acfa3d987b062904cedb951a001"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/artifacts.snbt"
-hash = "c8d5509f1f9e70a0a872e7fe4f67b5f42b1b6c988f2a2eb22abe1e9de863aa5e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/basic_logistics.snbt"
@@ -257,16 +245,8 @@ file = "config/ftbquests/quests/lang/en_us/chapters/powah.snbt"
 hash = "32fc56c4497f50211ff011104e2ffc22e4bc519cecb8b3526514e1158c0bad2c"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/powahx.snbt"
-hash = "5030db5860877e9bc033c7c6bd89af77dcddf8203ab2ef0e1b65f8c4ae6356e9"
-
-[[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/productive_trees.snbt"
 hash = "078374ae05c5b6bd9c5e9787830802d5024b61e2f0722d07d624b5192ccb4a26"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/relics.snbt"
-hash = "e98f622cb646f7c615a3384507246c84d4f61cb3710184b757f810ee3f44e94f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/storage.snbt"

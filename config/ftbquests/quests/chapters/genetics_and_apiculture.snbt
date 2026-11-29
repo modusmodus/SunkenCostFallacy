@@ -1,0 +1,80 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "genetics_and_apiculture"
+	group: ""
+	icon: {
+		id: "minecraft:honeycomb"
+	}
+	id: "03450DCF3985BE65"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "778A20EF27F869BE"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "7DCB267CCC653EE2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "048F5E3DB8D4121E"
+			tasks: [{
+				id: "50EA572FACAB0C08"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			id: "28AF7A1050DA033A"
+			tasks: [{
+				id: "67637A6D86F3DAE7"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			id: "5017A2E63E7B6C72"
+			tasks: [{
+				id: "3EC6015E1071DF20"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			id: "34CC4F17393683F4"
+			tasks: [{
+				id: "6D8873C6CCA1B0D9"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			id: "47EE6FDCB1495317"
+			tasks: [{
+				id: "5DB716BEBE0FD2AB"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			id: "2117BFD793B15461"
+			tasks: [{
+				id: "48C09C75B82769D4"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+	]
+}

@@ -20,11 +20,6 @@
 				id: "ae2:quartz_cluster"
 			}
 			id: "2893F483C10293E6"
-			rewards: [{
-				id: "04731B877AA067A3"
-				type: "xp"
-				xp: 10
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
@@ -38,22 +33,6 @@
 		{
 			dependencies: ["2893F483C10293E6"]
 			id: "68B0B3DAF1145191"
-			rewards: [
-				{
-					count: 3
-					id: "34A7FCD259743CEC"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
-					type: "item"
-				}
-				{
-					id: "468D22E6BE674124"
-					type: "xp"
-					xp: 50
-				}
-			]
 			tasks: [
 				{
 					id: "29C4195E8366DBDD"
@@ -79,22 +58,6 @@
 				id: "ae2:meteorite_compass"
 			}
 			id: "51236544BFEF487B"
-			rewards: [
-				{
-					count: 4
-					id: "1745CCFAC5C46D28"
-					item: {
-						count: 1
-						id: "ae2:sky_stone_block"
-					}
-					type: "item"
-				}
-				{
-					id: "53D03CFF7586058B"
-					type: "xp"
-					xp: 100
-				}
-			]
 			tasks: [
 				{
 					id: "4D57E005D20BEDB9"
@@ -115,17 +78,6 @@
 		{
 			dependencies: ["79D2617E01481281"]
 			id: "00611844AFD5C31E"
-			rewards: [
-				{
-					id: "218200BE2C9DD409"
-					type: "random"
-				}
-				{
-					id: "08113CF8D66CAE85"
-					type: "xp"
-					xp: 50
-				}
-			]
 			tasks: [{
 				id: "5B4DDF66C36AF356"
 				item: { count: 1, id: "ae2:energy_acceptor" }
@@ -137,17 +89,6 @@
 		{
 			dependencies: ["00611844AFD5C31E"]
 			id: "037488EF1F3581CE"
-			rewards: [
-				{
-					id: "07AC6981E4FBB7B3"
-					type: "random"
-				}
-				{
-					id: "20DA7014A7644F65"
-					type: "xp"
-					xp: 100
-				}
-			]
 			tasks: [
 				{
 					id: "660FEBB8BF6EF1A1"
@@ -166,17 +107,6 @@
 		{
 			dependencies: ["037488EF1F3581CE"]
 			id: "6D54B45CDA70FEAB"
-			rewards: [
-				{
-					id: "4807A39C56865642"
-					type: "random"
-				}
-				{
-					id: "046857B51784747C"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "circle"
 			tasks: [{
 				id: "42C1EB9094F67B62"
@@ -189,17 +119,6 @@
 		{
 			dependencies: ["51236544BFEF487B"]
 			id: "15564C11744D6AA0"
-			rewards: [
-				{
-					id: "622636484932AB15"
-					type: "random"
-				}
-				{
-					id: "04F679A5A3F25F15"
-					type: "xp"
-					xp: 100
-				}
-			]
 			tasks: [
 				{
 					id: "2B6D34E0CD1999C9"
@@ -223,26 +142,6 @@
 		{
 			dependencies: ["79D2617E01481281"]
 			id: "4BF0BB763BFFACF0"
-			rewards: [
-				{
-					count: 4
-					id: "724ADD8BA4137929"
-					item: {
-						count: 1
-						id: "ae2:fluix_dust"
-					}
-					type: "item"
-				}
-				{
-					id: "6F34DE4A8A1E9829"
-					type: "random"
-				}
-				{
-					id: "5ED4D1A75E166C0E"
-					type: "xp"
-					xp: 100
-				}
-			]
 			tasks: [
 				{
 					id: "0FC1380E32E02533"
@@ -262,17 +161,6 @@
 			dependencies: ["4BF0BB763BFFACF0"]
 			id: "5C22E3103544B120"
 			min_width: 300
-			rewards: [
-				{
-					id: "23EF97F2F01671B6"
-					type: "random"
-				}
-				{
-					id: "023E2DEDD1B1E9E9"
-					type: "xp"
-					xp: 100
-				}
-			]
 			tasks: [
 				{
 					id: "40A7CC56DACC2623"
@@ -298,26 +186,6 @@
 		{
 			dependencies: ["5C22E3103544B120"]
 			id: "5233A447BAA4593C"
-			rewards: [
-				{
-					id: "7493EF469CDF6FB6"
-					type: "random"
-				}
-				{
-					count: 2
-					id: "5EBB888A8D38FAC8"
-					item: {
-						count: 1
-						id: "ae2:quartz_fiber"
-					}
-					type: "item"
-				}
-				{
-					id: "0AA677652B50CC72"
-					type: "xp"
-					xp: 50
-				}
-			]
 			shape: "diamond"
 			tasks: [
 				{
@@ -337,17 +205,6 @@
 		{
 			dependencies: ["15564C11744D6AA0"]
 			id: "22C4318523A43B49"
-			rewards: [
-				{
-					id: "6D1EBB1DBB711A5A"
-					type: "random"
-				}
-				{
-					id: "4B4D196036BDBB19"
-					type: "xp"
-					xp: 50
-				}
-			]
 			tasks: [
 				{
 					id: "6C7282A058006A21"
@@ -369,17 +226,6 @@
 				"2F16B6A173525277"
 			]
 			id: "4E8A05C3BFA80540"
-			rewards: [
-				{
-					id: "107B36337206758B"
-					type: "random"
-				}
-				{
-					id: "5D0CC7AC4BD78134"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "gear"
 			size: 1.5d
 			tasks: [
@@ -402,18 +248,6 @@
 			dependencies: ["5C22E3103544B120"]
 			hide_dependency_lines: true
 			id: "74FC0DDDB91DB172"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "7F413CC2F158BFC2"
-					type: "random"
-				}
-				{
-					id: "41C362CCCFEF2900"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{
@@ -428,18 +262,6 @@
 			dependencies: ["5C22E3103544B120"]
 			hide_dependency_lines: true
 			id: "51DE3157DE3E57B8"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "3ABF727A70056F19"
-					type: "random"
-				}
-				{
-					id: "6DD24AF31418C5C4"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "gear"
 			size: 1.5d
 			tasks: [
@@ -463,17 +285,6 @@
 				"5C22E3103544B120"
 			]
 			id: "2F16B6A173525277"
-			rewards: [
-				{
-					id: "345C7C78BABD07F6"
-					type: "random"
-				}
-				{
-					id: "6593BF772EE96538"
-					type: "xp"
-					xp: 100
-				}
-			]
 			tasks: [{
 				id: "6C80AA2FD67BD192"
 				item: { count: 1, id: "ae2:controller" }
@@ -485,11 +296,6 @@
 		{
 			dependencies: ["2893F483C10293E6"]
 			id: "1B686954D34A0F23"
-			rewards: [{
-				id: "3F733DD53ED27710"
-				type: "xp"
-				xp: 10
-			}]
 			shape: "circle"
 			tasks: [{
 				id: "1076BC82EECB73F5"
@@ -505,11 +311,6 @@
 				"1076BC82EECB73F5"
 			]
 			id: "6431A384DDFBF439"
-			rewards: [{
-				id: "5EFA652F0FFA1AB8"
-				type: "xp"
-				xp: 50
-			}]
 			tasks: [{
 				id: "7BDCDEB679A9969C"
 				item: { count: 1, id: "ae2:network_tool" }
@@ -521,17 +322,6 @@
 		{
 			dependencies: ["4E8A05C3BFA80540"]
 			id: "2FB231069D2E4E77"
-			rewards: [
-				{
-					id: "6E23A177701DE35C"
-					type: "random"
-				}
-				{
-					id: "49B9C3EECE2D1D2D"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "diamond"
 			tasks: [{
 				id: "64CCF1FB42AA41CE"
@@ -547,18 +337,6 @@
 				"2FB231069D2E4E77"
 			]
 			id: "3B42CCC19D23EC6D"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "7BDB07C9A407473B"
-					type: "random"
-				}
-				{
-					id: "2916903A866AE778"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "diamond"
 			tasks: [{
 				id: "066F1BBF3D0863C5"
@@ -574,18 +352,6 @@
 				"3B42CCC19D23EC6D"
 			]
 			id: "219932CB19258C16"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "7C534D2130B43333"
-					type: "random"
-				}
-				{
-					id: "669A6D0275490C75"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "diamond"
 			tasks: [{
 				id: "076237ECA6D5DE58"
@@ -601,18 +367,6 @@
 				"219932CB19258C16"
 			]
 			id: "523853C1C4E688BA"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "6CF58A28DA8927E4"
-					type: "random"
-				}
-				{
-					id: "7565EA061487F2DC"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "diamond"
 			tasks: [{
 				id: "32FFC36DEEA7792D"
@@ -628,18 +382,6 @@
 				"523853C1C4E688BA"
 			]
 			id: "5F56892CD904C40F"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "3CC48BB1776639F2"
-					type: "random"
-				}
-				{
-					id: "5B350C13999DBBE2"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "diamond"
 			tasks: [{
 				id: "2C4616CD2EBB58C6"
@@ -655,17 +397,6 @@
 				"5F56892CD904C40F"
 			]
 			id: "460A8F17F3ED6CAF"
-			rewards: [
-				{
-					id: "006EED7533375FD2"
-					type: "random"
-				}
-				{
-					id: "0CCA2A615FC13D4E"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{
@@ -679,17 +410,6 @@
 		{
 			dependencies: ["460A8F17F3ED6CAF"]
 			id: "25DBA00422301EDC"
-			rewards: [
-				{
-					id: "5696B9C3D424839F"
-					type: "random"
-				}
-				{
-					id: "6F4B977A5ABF8D9D"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "diamond"
 			tasks: [{
 				id: "40B37486AA9DD419"
@@ -702,17 +422,6 @@
 		{
 			dependencies: ["25DBA00422301EDC"]
 			id: "0E809747193ED3A9"
-			rewards: [
-				{
-					id: "2083392434D82627"
-					type: "random"
-				}
-				{
-					id: "379D919B4E2980AF"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "diamond"
 			tasks: [{
 				id: "6E2955EC62EA1E37"
@@ -725,17 +434,6 @@
 		{
 			dependencies: ["0E809747193ED3A9"]
 			id: "3CE3D9245F8EC005"
-			rewards: [
-				{
-					id: "4637E22B312275B1"
-					type: "random"
-				}
-				{
-					id: "31816695F102AA42"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "diamond"
 			tasks: [{
 				id: "12DED6DF890F4A1A"
@@ -748,17 +446,6 @@
 		{
 			dependencies: ["3CE3D9245F8EC005"]
 			id: "51A57E142C686C8F"
-			rewards: [
-				{
-					id: "3F61E69AB87C08FF"
-					type: "random"
-				}
-				{
-					id: "2C476542501AA8F8"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "diamond"
 			tasks: [{
 				id: "13AA316EA6E8CA30"
@@ -771,25 +458,6 @@
 		{
 			dependencies: ["2FB231069D2E4E77"]
 			id: "361CCBD353D6FF34"
-			rewards: [
-				{
-					id: "402B607EA6D67580"
-					type: "random"
-				}
-				{
-					id: "06150B632CA535D8"
-					item: {
-						count: 1
-						id: "ae2:item_cell_housing"
-					}
-					type: "item"
-				}
-				{
-					id: "05F89394A04290D6"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "52521FCD58B2FEF0"
@@ -802,17 +470,6 @@
 		{
 			dependencies: ["361CCBD353D6FF34"]
 			id: "5E24012A3D9B72A1"
-			rewards: [
-				{
-					id: "1AB0AE41CCA6C48E"
-					type: "random"
-				}
-				{
-					id: "3BC85233A2876A98"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "61D93B13D496547D"
@@ -825,17 +482,6 @@
 		{
 			dependencies: ["4E8A05C3BFA80540"]
 			id: "2F556E7919582D2D"
-			rewards: [
-				{
-					id: "60C2464FFC06FB37"
-					type: "random"
-				}
-				{
-					id: "23A5A908C5F0787D"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "19F84B1451F7D602"
@@ -848,17 +494,6 @@
 		{
 			dependencies: ["4E8A05C3BFA80540"]
 			id: "7B7D1F0CB326B28F"
-			rewards: [
-				{
-					id: "32864F0FE8996DE8"
-					type: "random"
-				}
-				{
-					id: "025E4FE78256AFFE"
-					type: "xp"
-					xp: 50
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "23261340EF9D48AF"
@@ -871,18 +506,6 @@
 		{
 			dependencies: ["74FC0DDDB91DB172"]
 			id: "5E7E35CCAF1C88EE"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "5FF6BEE6579CFBC3"
-					type: "random"
-				}
-				{
-					id: "411F2AE5B1777307"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "060BD30C77262BDA"
@@ -895,18 +518,6 @@
 		{
 			dependencies: ["74FC0DDDB91DB172"]
 			id: "083D458032F0325C"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "353797E2FE494D29"
-					type: "random"
-				}
-				{
-					id: "7EA579E265E06067"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "6D6E070CB7998FA1"
@@ -919,18 +530,6 @@
 		{
 			dependencies: ["5E7E35CCAF1C88EE"]
 			id: "140DE53DC0FCD9F4"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "5FCB419A1B8B9183"
-					type: "random"
-				}
-				{
-					id: "4F0BD16B65C1DC18"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "3F715007AD9C0D58"
@@ -943,18 +542,6 @@
 		{
 			dependencies: ["083D458032F0325C"]
 			id: "525F25F4ADE45B50"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "2657D48404463862"
-					type: "random"
-				}
-				{
-					id: "7F01E629CAF9B218"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "0BEBC087F970093E"
@@ -967,18 +554,6 @@
 		{
 			dependencies: ["74FC0DDDB91DB172"]
 			id: "1710B3D05215A71E"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "071685B339B6FFDF"
-					type: "random"
-				}
-				{
-					id: "7FA5F943931A70CA"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "36A7C775D94798EE"
@@ -991,18 +566,6 @@
 		{
 			dependencies: ["74FC0DDDB91DB172"]
 			id: "7EFBAF3E281D2EBE"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "04FC583981A52594"
-					type: "random"
-				}
-				{
-					id: "56E273327C191D71"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "294FA6663BE38B7C"
@@ -1015,18 +578,6 @@
 		{
 			dependencies: ["1710B3D05215A71E"]
 			id: "55186B8602689B66"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "2F9B75E7843FC5B6"
-					type: "random"
-				}
-				{
-					id: "62E8CB058F7D446D"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "circle"
 			tasks: [{
 				id: "2D19A4EF2E4B7A55"
@@ -1039,17 +590,6 @@
 		{
 			dependencies: ["2F556E7919582D2D"]
 			id: "3195A7AA874163CD"
-			rewards: [
-				{
-					id: "70C47DA0DCEA52BB"
-					type: "random"
-				}
-				{
-					id: "46CEB6108CA6F0F3"
-					type: "xp"
-					xp: 50
-				}
-			]
 			shape: "circle"
 			tasks: [{
 				id: "5E1E2F6E86A3E0F3"
@@ -1062,17 +602,6 @@
 		{
 			dependencies: ["2F556E7919582D2D"]
 			id: "33ADE41526C39AFD"
-			rewards: [
-				{
-					id: "7FDED9CF7F39532F"
-					type: "random"
-				}
-				{
-					id: "710DF9649E217786"
-					type: "xp"
-					xp: 50
-				}
-			]
 			shape: "circle"
 			tasks: [{
 				id: "2D72E699C4D506CE"
@@ -1085,17 +614,6 @@
 		{
 			dependencies: ["361CCBD353D6FF34"]
 			id: "77C9EE701F72586D"
-			rewards: [
-				{
-					id: "6A5F5E6ABCD405F1"
-					type: "random"
-				}
-				{
-					id: "65696918AE5CF3FA"
-					type: "xp"
-					xp: 100
-				}
-			]
 			tasks: [{
 				id: "65C439FD14C5EEB9"
 				item: { components: { "ftbquests:missing_item": "ftbfiltersystem:smart_filter" }, count: 1, id: "ftbquests:missing_item" }
@@ -1107,18 +625,6 @@
 		{
 			dependencies: ["7EFBAF3E281D2EBE"]
 			id: "371A382CF1DDF2B2"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "547B235F0918CFF2"
-					type: "random"
-				}
-				{
-					id: "6F74EC6A358DAB5A"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "circle"
 			tasks: [{
 				id: "6DC55B5EA1534444"
@@ -1131,17 +637,6 @@
 		{
 			dependencies: ["74FC0DDDB91DB172"]
 			id: "2077D64428E9C067"
-			rewards: [
-				{
-					id: "165710BE640551ED"
-					type: "random"
-				}
-				{
-					id: "3337CC6EF03730C7"
-					type: "xp"
-					xp: 10
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "05A8DD006B623032"
@@ -1154,18 +649,6 @@
 		{
 			dependencies: ["51DE3157DE3E57B8"]
 			id: "2C04B3BA507D5673"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "35833EFFFF140D4F"
-					type: "random"
-				}
-				{
-					id: "16A58C8BEC623834"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [
 				{
@@ -1185,18 +668,6 @@
 		{
 			dependencies: ["2C04B3BA507D5673"]
 			id: "4597D3B3BDC2BED5"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "3B117FA0EBFFE9E2"
-					type: "random"
-				}
-				{
-					id: "4D744AB605B11574"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "5639418C0364E5A1"
@@ -1209,18 +680,6 @@
 		{
 			dependencies: ["51DE3157DE3E57B8"]
 			id: "3DDB0DDA7571B2C1"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "31E1DF2E7DC666B4"
-					type: "random"
-				}
-				{
-					id: "1B183D10C76EE733"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "3E4BDC8D3B7F727C"
@@ -1233,18 +692,6 @@
 		{
 			dependencies: ["3DDB0DDA7571B2C1"]
 			id: "1AAF0B31B47AF23D"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "146AF749E02F3C59"
-					type: "random"
-				}
-				{
-					id: "21BCF542DE411294"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "circle"
 			tasks: [
 				{
@@ -1264,18 +711,6 @@
 		{
 			dependencies: ["1AAF0B31B47AF23D"]
 			id: "5E6585F7627247E3"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "3AA4422A2FB0A8D8"
-					type: "random"
-				}
-				{
-					id: "239F43D28F253248"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "circle"
 			tasks: [{
 				id: "356C06E894DC659B"
@@ -1288,18 +723,6 @@
 		{
 			dependencies: ["51DE3157DE3E57B8"]
 			id: "5AA3E5DFECB4AC4D"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "1D1F6812A2846E82"
-					type: "random"
-				}
-				{
-					id: "679C3844EFDF6FDE"
-					type: "xp"
-					xp: 100
-				}
-			]
 			tasks: [{
 				id: "3837D36BE3CC29A6"
 				item: { count: 1, id: "ae2:growth_accelerator" }
@@ -1311,18 +734,6 @@
 		{
 			dependencies: ["4597D3B3BDC2BED5"]
 			id: "1F7DFA5AA65F2812"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "3D0858411163F290"
-					type: "random"
-				}
-				{
-					id: "48294E744AD0F9A6"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "circle"
 			tasks: [{
 				id: "495253F1301A8070"
@@ -1335,17 +746,6 @@
 		{
 			dependencies: ["40A7CC56DACC2623"]
 			id: "01F3F0C25BA72BDA"
-			rewards: [
-				{
-					id: "2AB07DF6AB7560BF"
-					type: "random"
-				}
-				{
-					id: "16C2AF5868F5DC9E"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{
@@ -1359,17 +759,6 @@
 		{
 			dependencies: ["01F3F0C25BA72BDA"]
 			id: "18DFB25DC48D8BF7"
-			rewards: [
-				{
-					id: "664A4B1C34FC382C"
-					type: "random"
-				}
-				{
-					id: "660B41B22584E142"
-					type: "xp"
-					xp: 100
-				}
-			]
 			tasks: [{
 				id: "4E0C5E3A98293C08"
 				item: { count: 1, id: "ae2:spatial_pylon" }
@@ -1382,17 +771,6 @@
 			dependencies: ["18DFB25DC48D8BF7"]
 			id: "2897FA291E5A38D8"
 			optional: true
-			rewards: [
-				{
-					id: "1560015D5E8AFFEA"
-					type: "random"
-				}
-				{
-					id: "0EFC422D024D31D7"
-					type: "xp"
-					xp: 100
-				}
-			]
 			tasks: [{
 				id: "68A36AB341CC016D"
 				item: { count: 1, id: "ae2:spatial_anchor" }
@@ -1404,17 +782,6 @@
 		{
 			dependencies: ["18DFB25DC48D8BF7"]
 			id: "6F3D0A248B5A9CA2"
-			rewards: [
-				{
-					id: "40FB6290F9B4CF05"
-					type: "random"
-				}
-				{
-					id: "4AB7B5F5C1CB7917"
-					type: "xp"
-					xp: 100
-				}
-			]
 			tasks: [{
 				id: "75924053D6F5B242"
 				item: { components: { "ftbquests:missing_item": "ftbfiltersystem:smart_filter" }, count: 1, id: "ftbquests:missing_item" }
@@ -1426,18 +793,6 @@
 		{
 			dependencies: ["51DE3157DE3E57B8"]
 			id: "30E853CE699E669B"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "4DBEB5952AC48136"
-					type: "random"
-				}
-				{
-					id: "17B07363E1C41A4A"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "08DA73B1AC17E5F5"
@@ -1450,18 +805,6 @@
 		{
 			dependencies: ["30E853CE699E669B"]
 			id: "69B7DE2283B4EE6C"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "0447356E6B5463CA"
-					type: "random"
-				}
-				{
-					id: "329EFC0963A077CB"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "39BC572CE6FCFE92"
@@ -1474,18 +817,6 @@
 		{
 			dependencies: ["69B7DE2283B4EE6C"]
 			id: "1348995F64A94396"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "2679A1257CFE66B1"
-					type: "random"
-				}
-				{
-					id: "5C987CE0E8595D97"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [{
 				id: "1C9C2FAD7CD16C9D"
@@ -1499,17 +830,6 @@
 			dependencies: ["5C22E3103544B120"]
 			id: "6144202A97C6CD1C"
 			min_width: 300
-			rewards: [
-				{
-					id: "4330FAC592266D62"
-					type: "random"
-				}
-				{
-					id: "65D98C17C269C604"
-					type: "xp"
-					xp: 50
-				}
-			]
 			shape: "diamond"
 			tasks: [
 				{
@@ -1537,17 +857,6 @@
 				"5C22E3103544B120"
 			]
 			id: "03E6FA4DCB71162E"
-			rewards: [
-				{
-					id: "72469A8B94967668"
-					type: "random"
-				}
-				{
-					id: "2AD4CA497DAF5DDE"
-					type: "xp"
-					xp: 50
-				}
-			]
 			shape: "diamond"
 			tasks: [{
 				id: "6691176371563341"
@@ -1560,17 +869,6 @@
 		{
 			dependencies: ["2FB231069D2E4E77"]
 			id: "5CD8D169181C7339"
-			rewards: [
-				{
-					id: "653C5DBC5B2DFB83"
-					type: "random"
-				}
-				{
-					id: "79695D39F0DA9907"
-					type: "xp"
-					xp: 10
-				}
-			]
 			shape: "square"
 			tasks: [
 				{
@@ -1596,17 +894,6 @@
 			dependencies: ["2F16B6A173525277"]
 			hide_dependency_lines: true
 			id: "2B31E6C1707D8195"
-			rewards: [
-				{
-					id: "72CFEEE18B84AC11"
-					type: "random"
-				}
-				{
-					id: "7FCD7F85B945D771"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [
 				{
@@ -1627,17 +914,6 @@
 			dependencies: ["2FB231069D2E4E77"]
 			hide_dependency_lines: true
 			id: "5BB887411B8B38FA"
-			rewards: [
-				{
-					id: "3AF0C07815901F6E"
-					type: "random"
-				}
-				{
-					id: "0F9CCE69ADAF459C"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [
 				{
@@ -1657,17 +933,6 @@
 		{
 			dependencies: ["2B31E6C1707D8195"]
 			id: "16299B9AE87257DC"
-			rewards: [
-				{
-					id: "7C69F2A048685089"
-					type: "random"
-				}
-				{
-					id: "46DA7322409D4424"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [
 				{
@@ -1687,17 +952,6 @@
 		{
 			dependencies: ["16299B9AE87257DC"]
 			id: "234DC1702333EB18"
-			rewards: [
-				{
-					id: "166910739B51C0F9"
-					type: "random"
-				}
-				{
-					id: "07DB142BDC279690"
-					type: "xp"
-					xp: 100
-				}
-			]
 			tasks: [
 				{
 					id: "745C92ED1392EE1A"
@@ -1719,17 +973,6 @@
 				id: "ae2:singularity"
 			}
 			id: "3E3DF8E967D95DB0"
-			rewards: [
-				{
-					id: "545E8CF0C43F9B5B"
-					type: "random"
-				}
-				{
-					id: "4AF0D7A6271229AE"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [
 				{
@@ -1754,18 +997,6 @@
 		{
 			dependencies: ["371A382CF1DDF2B2"]
 			id: "6E15447FC3D678E0"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "1AE532B04D3A00CC"
-					type: "random"
-				}
-				{
-					id: "277B3278011A4D7A"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "circle"
 			tasks: [
 				{
@@ -1785,17 +1016,6 @@
 		{
 			dependencies: ["3E3DF8E967D95DB0"]
 			id: "0B218DD73FE8D985"
-			rewards: [
-				{
-					id: "202B598DA89EB6EA"
-					type: "random"
-				}
-				{
-					id: "25C4692C8D47D950"
-					type: "xp"
-					xp: 100
-				}
-			]
 			shape: "rsquare"
 			tasks: [
 				{
@@ -1823,11 +1043,6 @@
 		{
 			dependencies: ["5C22E3103544B120"]
 			id: "78311531069807DE"
-			rewards: [{
-				id: "0608B89F87FECB34"
-				type: "xp"
-				xp: 10
-			}]
 			shape: "rsquare"
 			tasks: [{
 				id: "7E0D9E6342295AB0"
@@ -1839,18 +1054,6 @@
 		{
 			dependencies: ["361CCBD353D6FF34"]
 			id: "0F03E75CF79BADD7"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "02FA8EBB8F66537E"
-					type: "random"
-				}
-				{
-					id: "2910ADE44D5A59C3"
-					type: "xp"
-					xp: 100
-				}
-			]
 			tasks: [{
 				id: "700381466CC95F2F"
 				item: { count: 1, id: "megacells:bulk_item_cell" }
@@ -1865,18 +1068,6 @@
 				"16299B9AE87257DC"
 			]
 			id: "4B76FE0348DB0E45"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "508B4F1CC25D53AE"
-					type: "random"
-				}
-				{
-					id: "349F311077FBB30B"
-					type: "xp"
-					xp: 250
-				}
-			]
 			tasks: [{
 				id: "16E78B6C132910B5"
 				item: { count: 1, id: "ae2wtlib:quantum_bridge_card" }
@@ -1907,18 +1098,6 @@
 		{
 			dependencies: ["51236544BFEF487B"]
 			id: "79D2617E01481281"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "50DCD8EFE7378736"
-					type: "random"
-				}
-				{
-					id: "4E6A6BD49ED7040D"
-					type: "xp"
-					xp: 100
-				}
-			]
 			tasks: [
 				{
 					id: "5997F25FCA778A49"
@@ -1950,11 +1129,6 @@
 			dependencies: ["68B0B3DAF1145191"]
 			id: "332A3C7BA261DBFC"
 			optional: true
-			rewards: [{
-				id: "2F1CED83E9D95AE2"
-				type: "xp"
-				xp: 100
-			}]
 			tasks: [{
 				id: "76B9732500E6930B"
 				item: { components: { "ftbquests:missing_item": "ars_nouveau:dowsing_rod" }, count: 1, id: "ftbquests:missing_item" }
