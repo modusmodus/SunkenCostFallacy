@@ -16,7 +16,8 @@
 
     // --- When Dungeons Arise & Seven Seas (1.0x when paired with DungeonsAriseVillageBuffer.zip spacing: 24 / separation: 16) ---
     { "structure": "dungeons_arise:major_structures", "factor": 2.3 },
-    { "structure": "dungeons_arise:minor_structures", "factor": 2.5 },
+	{ "structure": "dungeons_arise:heavenly_airships", "factor": 3.2 },	
+	{ "structure": "dungeons_arise:minor_structures", "factor": 2.5 },
     { "structure": "dungeons_arise_seven_seas:minor_structures", "factor": 2.3 },
 
     // --- Born in Chaos (Dark Towers only - 1.5x so Supreme Bonescaller towers don't crowd the skyline) ---

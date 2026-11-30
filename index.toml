@@ -377,6 +377,18 @@ file = "config/paxi/datapacks/wandering trader announcements v1.0.8 (MC 1.21-1.2
 hash = "39c21a6e179173f7e66af1614f41f65f04264f8615d7d60fc4ac9124c47a38e3"
 
 [[files]]
+file = "config/paxi/datapacks/wda_airship_balance/data/dungeons_arise/worldgen/structure_set/heavenly_airships.json"
+hash = "2d9b724586bf03d3f580c995743f92531e96a776d461dd514c5e51699d2a67b6"
+
+[[files]]
+file = "config/paxi/datapacks/wda_airship_balance/data/dungeons_arise/worldgen/structure_set/major_structures.json"
+hash = "7dc173b7134a43c2096980c6170c204981facccfa14e63f98426de0794bb9c7e"
+
+[[files]]
+file = "config/paxi/datapacks/wda_airship_balance/pack.mcmeta"
+hash = "510f457c31eb22181b4f7768d55f25d6427c7abdee5da2ac4d3ed698cf9c90b5"
+
+[[files]]
 file = "config/paxi/resourcepack_load_order.json"
 hash = "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293"
 
@@ -426,7 +438,7 @@ hash = "0655c4034f7e6517bf2866f14ba0b580402b53360bf8e11baccad4adf80587f2"
 
 [[files]]
 file = "config/sparsestructures.json5"
-hash = "fb2d555e8d8b3a1dd745100183409a18e2396828386c98527e433acd490e85fc"
+hash = "bedc8a641aea5fe665865dbc46ab8cb5f168f31e513e8d3925a916c96adb27a7"
 
 [[files]]
 file = "config/stonezone-hazardous.toml"
