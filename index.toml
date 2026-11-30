@@ -309,10 +309,6 @@ file = "config/paxi/datapack_load_order.json"
 hash = "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293"
 
 [[files]]
-file = "config/paxi/datapacks/Atrophy Edit.zip"
-hash = "c13563d9f52279d31b0a2c83ae160f7d0d34b01cb298994fdb62202642ea9f61"
-
-[[files]]
 file = "config/paxi/datapacks/CompactMachines_basic_templates.zip"
 hash = "f9e31017f22b22f2e03c6b0aa57576bcb34cf207ac865ca5bffbd0eee8a8914f"
 
@@ -321,32 +317,1792 @@ file = "config/paxi/datapacks/CompactMachines_room_upgrades.zip"
 hash = "cbd80e14ff33e1789f4ec0d0b71dbe0f2f4556bd66be52139c6234e13e9d1c40"
 
 [[files]]
-file = "config/paxi/datapacks/CraftableImprovedGenetics.zip"
-hash = "364602b16db448401973ef1449b509807774763af7d41e8543f7aac5098c2421"
-
-[[files]]
-file = "config/paxi/datapacks/DungeonsAriseVillageBuffer.zip"
-hash = "cefaa1f812827a5a63ec2856bbcce4333691ba7b76a5bbdc6f037d3888c69195"
-
-[[files]]
 file = "config/paxi/datapacks/Farmer's Delight Cutting Compat 1.0.zip"
 hash = "e7444cde0a4df808545b1b89daab457516ff6d879ee969a98957c00c5f1923a3"
-
-[[files]]
-file = "config/paxi/datapacks/NerfGeneticsResequenced.zip"
-hash = "22868682e534f7267764512a57ccfdfafca7a086e5adb268102f480833187410"
 
 [[files]]
 file = "config/paxi/datapacks/PK_Items_Filter_V.3.1.1_MC_1.21.zip"
 hash = "1b5ef23f92a099e58ed695b42817ff6d0be59d0fe071a0c3914f12ebd1e38dbd"
 
 [[files]]
-file = "config/paxi/datapacks/RemoveApotheosisTowers - 1.21.1.zip"
-hash = "e4998290b30a78797e1cc8fa7136b59b26a4822fe490245bc1377f63e5a5800e"
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/lang/en_us.json"
+hash = "7decc5600be82af27e39e5b4cb1a4d758dad1078de23a9fa2a1486edadfcfbca"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/models/item/gems/core/bedrock_core.json"
+hash = "d2892756993e7ca570ffcc03e4a022e57051f45d2621fe97ccb74b6cf4663331"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/models/item/gems/core/lucky_clover.json"
+hash = "daddb761fe73b58d07aa2f4916d7bb05c2b49d60cd5aa2ca21ea4a5f491ef1ee"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/models/item/gems/core/nowhere.json"
+hash = "9593b007a128e2d52c2cf640e61927eec7a44d098376210b9b762a87ae12fcd3"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/models/item/gems/core/shinobi.json"
+hash = "1569997fd7388e2a272256b90fc962604b60854178bf5300e5c77d67b92c8167"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/models/item/gems/overworld/ancient_sword_fragment.json"
+hash = "cd4c96bbdb62ead6854690dedf918d7e3fdc05a86a0fc1e4b98742fc9676fa07"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/models/item/gems/overworld/mini_sea_heart.json"
+hash = "5de683440b3650cf8f1686486f6193cc54defcc36632cdc62a039669ed3e35b6"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/models/item/gems/precasia/precarion_bone.json"
+hash = "584b8f91b54b1589111ecbc33ee206e862a091a64e80dbc9ca2d00d8e3cf9b81"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/models/item/gems/the_end/dragon_wing.json"
+hash = "001dd26ab937382423eb4b01b6b5f3280fc2367253058e80d0ee6d97e00a1766"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/models/item/gems/the_end/glacial_peaks.json"
+hash = "f02c1fac9b87c4fa9840acddabedbd05186d04f42d6a469b3b6242444920f275"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/models/item/gems/the_nether/bloodbound_eye.json"
+hash = "0555efbc7dbc592549ea4eeb7fa918cfe13dc7ba76cdb7fd6911959b05284517"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/textures/items/gems/ancient_sword_fragment.png"
+hash = "3c67c9ef0c64d5c103c158f744990937b3a48b07c77037fe74ff5af9fcb30a44"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/textures/items/gems/bedrock_core.png"
+hash = "60ac745a5d8d988acd3ad6a0f59c7e6062433c8dc6aaa442205b9e12e4e0f0d5"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/textures/items/gems/bloodbound_eye.png"
+hash = "d3e640e43f177b74aa0527744f57d91bb123b729ccd8cc665f84e69edeb130d4"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/textures/items/gems/dragon_wing.png"
+hash = "1d41c2ea1f7b30b86a6cbe6e27143be8f327ac617c0e3a9db2b6b6b4ab39efa2"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/textures/items/gems/glacial_peaks.png"
+hash = "316660cc12c8e7c035b768a370a840c63907b1755c8ddbff443fc1e0c37d2114"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/textures/items/gems/glacial_peaks.png.mcmeta"
+hash = "ea26242912cdc77d4ea4dabd7e18760ab8b275fbc3125288922c3ef789727040"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/textures/items/gems/glass_eye.png"
+hash = "66d91cc07c78969ba2c1fb3fc2254a3bcfd969603b089b40bce89927ae58bfd6"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/textures/items/gems/lucky_clover.png"
+hash = "8b532a3f1b0a4aa22a22f96f3919ea469ca16d1333a27ccf73a69585dbd362aa"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/textures/items/gems/mini_sea_heart.png"
+hash = "35ee56eac4037ac2a04b1c90fa0ecd49c8baed2460642d7b6d3ab45df7044c3e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/textures/items/gems/nowhere.png"
+hash = "ace698e18f75ce807998363ebf06fc02c63f8e4996a6390ef05027381e9e0cf0"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/textures/items/gems/precarion_bone.png"
+hash = "c8a7d9f0562058b2935ddae0d7e141116223fd65496dc9b4540c0d1300583682"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apotheosis/textures/items/gems/shinobi.png"
+hash = "c74298e257fb6ce74aa936c67e0d2a9faee5a8fa49cdd55966f51e45167c879d"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/apothic_attributes/lang/en_us.json"
+hash = "8248a0e26eb13fa0d083b1fb921e23e1a0513b42cd14d3f15c0885383ece7e11"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/atrophy/lang/en_us.json"
+hash = "84dba4807405f96a7b0d9ac16ad414ad5fe3c08ed07d13268a01aaaa7c815adc"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/assets/minecraft/lang/en_us.json"
+hash = "d4c31b1f37543e45ee2c5cce16ae7627270987ed158f5527423aeba2c4e3a530"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/changelog_v1.3.4.1.1.json"
+hash = "9ea38d72ce7b473d5279638c861c1d28f7dcd13872bbc08514a8838a9863213a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affix_loot_entries/dragon_axe.json"
+hash = "95d938cf8a9969da476a68c32d2648ecb311b4eb8342b8c75f445223ef1f985b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affix_loot_entries/dragon_boots.json"
+hash = "4f349e8c504a10076f3cffddbaf4c7a4438af78c83a6d44fb63f74cb7ad7d46c"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affix_loot_entries/dragon_bow.json"
+hash = "52988c685ed8e265904de8a66cbd238a7bf4e53c281bee3b849f003b17bb7487"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affix_loot_entries/dragon_chestplate.json"
+hash = "9405b998fb8ed7e69454d3c097cc915d0c7466f5e12c339e420875d4de1a7871"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affix_loot_entries/dragon_crossbow.json"
+hash = "a6f55650ea16ef1de6b1151945342faba14394615fd0714613ff753c8a9e35f3"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affix_loot_entries/dragon_helmet.json"
+hash = "cf7298b2fa7929c21d23b212e85f5506cffb01390976426caaca80008d61fce7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affix_loot_entries/dragon_leggings.json"
+hash = "31e8d1c769142ced9637e7f5e855c7d6bf01e022028668f4d7da38144031887f"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affix_loot_entries/dragon_pickaxe.json"
+hash = "3ad24401cce03b9444d1e8f8d98ea5180d233c9b2d08687d27570c4cbb2064de"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affix_loot_entries/dragon_shovel.json"
+hash = "d2311051472bc3a3896cb07aad2818daa47d61281a040335450570d86190d4cf"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affix_loot_entries/dragon_sword.json"
+hash = "8a5e01ee5f27fbf1389af8da530fc236a9efe68b22b6710da8d77a66d5dc7eaf"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affix_loot_entries/dragon_upgraded_chestplate.json"
+hash = "d7f0059bb6d4b9f3f51944f5aeb752b34acf8a2727d704096aad4beb449840d4"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/affix_changes.json"
+hash = "14ebf8dfd0f65099bddb0737f17d8ba47d3b954150339fb95403b279911e15a4"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/adamantine.json"
+hash = "0ef06a7c4300b074042fbb0cd52c32eca5b24da5ecb2063cecbdd2b7b9d5b750"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/aquatic.json"
+hash = "dfc8cacf1f0c11bf6cf3fe88902f2e39eece79f501006795e89348fe9eb6fb3f"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/blessed.json"
+hash = "9e6cb7717894b7ed89f93003f90d14c7f3171422aec54b8a4bfe5c1e86680c20"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/blessed_light.json"
+hash = "91d8683e8f3b8b3f54ef2dbe6b2c7abc4adf10e497f5a57962aff02a02db93d7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/bounding.json"
+hash = "e7792d805c3db7f2887af5f00ede4a214a0983def6161db427ab17c3044fd4ec"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/cunning.json"
+hash = "6d8176b9742f70ede6fb6fd35892b06afa9c7707031bd2988d5acbb90a02044f"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/elastic.json"
+hash = "98652d55e468d1758a8b4da9243670d37cd324b75b5844bbf3e99fcb7287a287"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/feathered.json"
+hash = "c8fecb38ce4de96bdb084aaa80ed54278db07bb744a0e871230db64a315d5607"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/honed.json"
+hash = "adfc85afadf8ce0428fb15c205341f658b9ec341a803c1ff49e0c9b82b1373b9"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/ironforged.json"
+hash = "35c0a190aeffe64039a229eaf67e92a51f951188e2aa20318646fb612b29177f"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/ironforged_light.json"
+hash = "d7f996cf4de9c7492bf9bd8deb21d06f9d574d00c5a30ce651e5c05412679cea"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/leaping.json"
+hash = "5550039cdf41f0f5be888dfcbfed10ddc69a2d4b236d3395a22b3e670372cb44"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/nimblehanded.json"
+hash = "dd519ac62f738e1e505416ac9f85116e3c37b1d4a047d7ef64b9795e67acc30e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/oxygenated.json"
+hash = "ec3256aa3c481811b49817f4178078547de6c97a0569c3c386b8bef86aace001"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/reserved.json"
+hash = "063f14f3d3a3b998f40352f5f50f22bb7aab6d2ec89eb6168bab1c2938498dd4"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/ruinous.json"
+hash = "1873ffb3091f31da7297aeafe80802846c5b70c53b640ee32a767a3d85a5a864"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/sighted.json"
+hash = "e8edfe2b580ee0f8465c6c199adb4b8be551b9cfa084e8200a5b2558107b4ef7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/spiritual.json"
+hash = "22b9c051ae3256f4eb2dc29577a0cf5e6130628e4b2235d441b8b09c6f582a10"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/stalwart.json"
+hash = "350c7984f8fe62b62e47523f039f55cd7c51832d1446d766c58d36a45156ecc0"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/steel_touched.json"
+hash = "07e9440da6c0f63b06a25ea83b6dfb3bf778b815df06160764a77feee0875c34"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/unbound.json"
+hash = "8eb95bcbc154530931e15fc418c8b1fe991095671409552099ea1aa596999ede"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/windswept.json"
+hash = "95f40d0ec3ca6358f412d8502a5f455560b78ddec002e8fb466fbbf15106e9c9"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/attribute/winged.json"
+hash = "8eb95bcbc154530931e15fc418c8b1fe991095671409552099ea1aa596999ede"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/dmg_reduction/blast_forged.json"
+hash = "4310313cf134a5f265d76dcffaaff12a2fa63c236ae943a4bc44bd3325b2c6a2"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/dmg_reduction/blockading.json"
+hash = "49e6416bc9ca03faf4a5ccdb0562e25f8eba59f5758c0281462275ba5dab4091"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/dmg_reduction/deflective.json"
+hash = "235deac53f3d2011b71e0ef5b6127bb69c9cd1be1dd9e2afb2a7bb750bb153a1"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/dmg_reduction/feathery.json"
+hash = "8eb95bcbc154530931e15fc418c8b1fe991095671409552099ea1aa596999ede"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/dmg_reduction/grounded.json"
+hash = "2bba6b2ee358126c6ef4bf749a9686388867b0ec1f053ee35361f698c3e0b690"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/dmg_reduction/runed.json"
+hash = "0d43e5196eccf121288a4f42c27fd0d0a27427a6250fb80eea16578f2796b94b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/mob_effect/bolstering.json"
+hash = "0d0d18a9b26eac1011e8cec7e04f223c79a5680ebcfae5ebdd79e25d7db3eb3c"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/mob_effect/bursting.json"
+hash = "45292c66f95bb475ecad2d0929a85d66ab215b2c1d667a2c9fad3a58d1f5b08c"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/mob_effect/exhilarating.json"
+hash = "d658e2165ec607fc8ebb8099e6318e382e3184d798a3c51aabb2400c7a9a75a5"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/mob_effect/necrotic.json"
+hash = "dc34118e6cc2b6119eedfd08822833a2dad499f17606eb3cc08fb4424571b1c6"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/mob_effect/nimble.json"
+hash = "bb229330d1bdc11c6135015e937a2a9a77a256bab033dfd3778a567075e70d23"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/mob_effect/resilient.json"
+hash = "1e4a7f461185c40fa1e5bdf281f6d52fe435d0291dfe20355de3957fa6c848c9"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/mob_effect/revitalizing.json"
+hash = "4d9fcf05205725157a1dea06fc684b3d7c2646e8772b684b9dfcbf9432419bef"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/armor/mob_effect/stalking.json"
+hash = "4735553a1e7860e69aaaefe8b2a26b8186511d4c74f9f6555cd1ae90636c31e8"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/breaker/attribute/destructive.json"
+hash = "372e98f87d0b0fd82c5eff0bf77049895e1edecd39ebf9e7f02c5cfe3455b04a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/breaker/attribute/lengthy.json"
+hash = "659a9d07e00a9232c3717827d859ac1743c0c559a35b488ed0f8a85fa033d9f6"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/breaker/enchantment/archeological.json"
+hash = "2b722ff90686729c7ad7bce8f5207a5e08a22cbcc21b0d7c9339f21ba166eb00"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/breaker/enchantment/prosperous.json"
+hash = "2410528345b0eff76686dacef212e0ed9c85de7973e9e4b7d60f3b8a91baa8c2"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/breaker/mob_effect/cozy.json"
+hash = "aefca6362f76b9d5b55978cb0bc55f651ef4c6035a23d8aaed7ff417f5112cf2"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/breaker/mob_effect/cultivated.json"
+hash = "c799ff51088930ae98bdba783e73a569fcf6b123115b82d65d572fcffbff68bd"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/curios/arctic.json"
+hash = "f5fa0d63b15030cc5c38222af2ea3f230c16dd0550d088bcadb7114baa135036"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/curios/armored.json"
+hash = "0211959804e25bccc937b0e81767ad723dcd43b64baa77a1756957b5ad5075c9"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/curios/dauntless.json"
+hash = "c7775d3de5234c9e24527c5cb6c2bd708b72b9eecb9a9c8bd5549cdb89ea7ac6"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/curios/invigorating.json"
+hash = "65bae93f9013d8831bf727eb2289ea4f2b32fe1457d12dc5869e6ce83c760684"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/curios/kindling.json"
+hash = "cce22d1c777e2e311603f34eebc6d6f99f093b1bebfebade00117bdb7d9a36d5"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/curios/loaded.json"
+hash = "49156de9a88015bb6f52a2519318600b3d6929796bb66dcad5377fd0ae8e3743"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/curios/lucky.json"
+hash = "85e5abec3b3ce47510bb34aa448fd858794bf4fac44bf413d4c276c492535038"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/curios/menacing.json"
+hash = "c886b54268f07f59e72626e9fa6f212d18a0defb637f0cc35d7d66f2098c3736"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/curios/violent.json"
+hash = "6846f32879cfd91662767963185bf119b285b3a52da8d97bef083403594a97da"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/curios/warding.json"
+hash = "51b873f15f88a496e39056cde8a9b1778eb7f6dc53a04f2268e556e30350045e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/generic/attribute/lucky.json"
+hash = "bce9cc61cedfa3f5c48ac5884028cf9e3f7d65e0e0c8e4f87b279139ab2cae98"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/attribute/berserking.json"
+hash = "39ed5632a82cec2050ef4f1920e0b8a7e3cb5d5dd863c4c33520c05243fdb742"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/attribute/cryogenic.json"
+hash = "db7e5bf35a4530deaef246a670fc922d93f1d8497e0b41d7e0dae758f9852336"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/attribute/fueling.json"
+hash = "d36895c179dd346d50b3c168f1b8690dd210c6e2caf2668e53d2e40c482e6ca3"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/attribute/giant_slaying.json"
+hash = "800705a17ce31d5721312570b9f3f59288b7baf2be8f9db79f4b1d7008934b5e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/attribute/glacial.json"
+hash = "268c66ee818d40cac7a1100b04c5a786c9af5c6165b53d2ed626963818e3015b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/attribute/graceful.json"
+hash = "6cf34d12bf6d4cbd86d66f0c58f91f11d466ca62c64b3e5f2844a8624fb0aec1"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/attribute/infernal.json"
+hash = "f954733708f6a0ae3271086583e2d453d5b22568f8bfe1ccf76066112d56f305"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/attribute/intricate.json"
+hash = "e09336bcee2d15f2f10e80d4e9dc3367eb70ffd5ed01721ccf6305e806c81ab4"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/attribute/lacerating.json"
+hash = "d1ef9834f01d7c66cd9117181d02895b37a41df142e3edaa4c706dd96e5364b5"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/attribute/lengthy.json"
+hash = "8dda3d5b0fb741d2da8461a907e9d6b6e3e9bd7ca75b4b9a36ae4744e336f7ab"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/attribute/murderous.json"
+hash = "e98690a3550d53244fb8a940e4de1124f906778b21617d0a266626cb9dc1bfb3"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/attribute/vampiric.json"
+hash = "cadb1ef09c87b8df25db406b19eaf4c1cbacdd65ea43a59f184299251643c590"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/attribute/violent.json"
+hash = "8488e103164a095da06cd30955e8181c9e47520e60fd546860147198ac44fb43"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/enchantment/traitorous.json"
+hash = "152860bec482061f1ef749b40a2c39caf9d20abb0f10689ee60ccb7495ed87fd"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/enchantment/yeeting.json"
+hash = "48ae27db7aa250762b9172c4bfd9abf8ec9ebb5e543e64ebcbdee79b5c4333a5"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/mob_effect/caustic.json"
+hash = "863a7f0a0fa0ea3c8f50062c4eb8102c5642aac3c321a4fb1202034155561263"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/mob_effect/devouring.json"
+hash = "97d06132c1f9380a58773055e912a27dadea5ff5a93d5921fe12e56bc299580b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/melee/mob_effect/shimmering.json"
+hash = "a3afbec57aa41df4118f17d225288447a5c1081eb362d1d4ab9d2adf62ddca48"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/ranged/attribute/agile.json"
+hash = "ae09f07154352a8549830497a3c845da77be13f4c307d94e9145a39da9e70d94"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/ranged/enchantment/prosperous.json"
+hash = "45f213e422ba62a978de20f9500202d52173a544b003f5b0b9ae8a155e811cf7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/ranged/magical.json"
+hash = "a1b108941127abbc0b9509177127534f5eb6fbc1324cae41bd60f0ed6400e366"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/ranged/mob_effect/acidic.json"
+hash = "ebbfc0e08d018fc3f1fe47e081c5c4ccc7b060c8d84530748d19cf63b9e1fec4"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/ranged/mob_effect/blighted.json"
+hash = "e3f42d72551e981ebfb0610c64f17ada3611982d3b8115098e8918b84d6e4980"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/ranged/mob_effect/deathbound.json"
+hash = "e68851d279ca07142000a192526dd8a2cbea5ac527c07dfc52140a11fcff6714"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/ranged/mob_effect/ensnaring.json"
+hash = "0fb6f6a479a91ee0b78c1da313eca9ea164895a1245f12ce3540e87e5b2dfba4"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/ranged/mob_effect/fleeting.json"
+hash = "cc06fc948d5e4f59720d0b3b8e4a2a2e165f97554fad74fac42dc184dba74671"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/ranged/mob_effect/grievous.json"
+hash = "bad38b615fb837573088ef6c94e9c2c44a49af2346dbae208dce14fe9a2c85d7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/ranged/mob_effect/ivy_laced.json"
+hash = "8848bb07d39a1029f82de54ff02ae4daf366c92a7ca13be66cfbaf1424181d17"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/ranged/mob_effect/shulkers.json"
+hash = "e73e15780609fa88d39b5d62a2842e370a2522fe01e78d333d46be6f951018a8"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/ranged/spectral.json"
+hash = "bfc47963f47796f23e83bc1e85ce742c5fb4e9af718efc042617192d245f81d5"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/shield/attribute/dauntless.json"
+hash = "5536a747e089ff9fc46689edd7057a5bb6342bec3b5036555fdf6b662d0fa627"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/shield/attribute/invigorating.json"
+hash = "9ca5988cb5e37fd1a4e54d52bb956181c108ca11e3aa7e365f94dd1405399c77"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/shield/attribute/ironforged.json"
+hash = "cf7943fffe7d31358001b566945068d8afb662c4cc42afd2e08eaaef4a796a0d"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/shield/attribute/steel_touched.json"
+hash = "1510b6c74b2594bbeae70d9e1d22acc05d8ff737bb9693563155c98958c74d8a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/affixes/weapon/attribute/shredding.json"
+hash = "324f3584529d16caa0944e90f033168b5370e10dc3d7d46f314e228e2880a042"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/apothic_invaders/the_nether/ignited_berserker.json"
+hash = "03ce7cfbafe891a35689bd00868300b963fd13a42314b70ec99907d4f6224e49"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/apothic_invaders/the_nether/ignited_revenant.json"
+hash = "7fae9c033a176d0b6000ce7bcc5f99775fb2aa6f577f2436e7ea8475892d916a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/data_maps/item/loot_category_overrides.json"
+hash = "2489fc930e31c54f29570d292ca457e65405960557a05950f12ab3015f5847f8"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/apotheosis/ranged/enchanted_netherite.json"
+hash = "0f413ba66279f541474871c9a775314d6bf436bfd874e6bee74c7114ad22a054"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/ascent/enchanted_silver.json"
+hash = "1764fbebf7fd627ff22cd4b0998d7df8d3d820959e881c4b13ec85c4b34e5496"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/ascent/ranged/enchanted_silver.json"
+hash = "b26e98a9bff5a06a9606af87a9aeed86bfe35d459f5a33a585347c25902277fa"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/frontier/enchanted_silver.json"
+hash = "505abaea6c1bb6ca48d6c94c2c24f6246968adaf7000c808d0e08f8c87735d09"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/frontier/ranged/enchanted_silver.json"
+hash = "6e205121edaca6df752ab9791c660acae37b81cf277348ca9de4a44fda326db4"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/pinnacle/enchanted_dragon_scale.json"
+hash = "600a48d2b67e0e148528fae6b7bacf6c56a6bbc409091a16915d3b1ff0c687aa"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/pinnacle/enchanted_netherite.json"
+hash = "9f38fc4df2cab9ccff6cf064557ec2c8f7ca67a6343fa90e4aefeeae88bff346"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/pinnacle/enchanted_yeti.json"
+hash = "6ee4bfe8d64b2ddfd2677d1d7768eafb93a9b8002b150801e91ae5fdc6a85b0b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/pinnacle/ranged/enchanted_dragon_scale.json"
+hash = "c2c0b1661039b6a9ee14822764006a88238e2b82ccd1e25645265ebaf8a7040b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/pinnacle/ranged/enchanted_netherite.json"
+hash = "5c905173fc096f2a970c6dd3f1982511362bb36fee1faa7de4ecec5ea10a477c"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/summit/enchanted_diamond.json"
+hash = "fb1a73e92efa51404614167f8135afd01691a11d8b0146a985c8dcc25caf634e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/summit/enchanted_iron.json"
+hash = "59105d2b9dc9fa5ce4bac4930d76237ea8737367c335bffbb227e0578f7c39e2"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/summit/ranged/enchanted_diamond.json"
+hash = "6ae00de317735fb0265206bfa8a6e768139dded04c7332a4ec821a2ec3614459"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/summit/ranged/twilight/enchanted_arctic.json"
+hash = "670eceb89901fae797f956019a0d6c2034a99bdb5cec03a2b3202666e986d02c"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/summit/ranged/twilight/enchanted_fiery.json"
+hash = "255d252e685792e5df840f7c2a24e9857465020fc8237f3f15c150151a36bedc"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/summit/twilight/enchanted_arctic.json"
+hash = "1d56e666cc9bb5d0fcc311611659e2f9812fa1e8f55e3456131ba19de1caeba9"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gear_sets/summit/twilight/enchanted_fiery.json"
+hash = "b6bedfa6dac979fbb0b823188e8e930033784494ddf79a2f313f8e2fc373516a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/ballast.json"
+hash = "4b22a0bd8e963bbd43fde261b9a2a467d39df844d61873bfa4432b5242869a2f"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/bedrock_core.json"
+hash = "226d242dac94973b1845240ffe465178b329fce0a3ba89459ecfef05840fdc05"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/brawlers.json"
+hash = "5291f729f435f7a29e4fa735deaabc1ee45db13e6dfe9a73ae4e46aa1b6c45c1"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/breach.json"
+hash = "d6cd05e3ed4f42c849cf4f1e4ec1b8e5311ac9510580bb16063b8ec7d9249e8d"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/combatant.json"
+hash = "4cd6301367087d39d7ab971ce851644b45eba48fb93d3e81ead57c7d81c56972"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/guardian.json"
+hash = "876a7ec2882162569b693b826a540f62c5a6b958f3e4cb0326b0d119fb302f6f"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/lightning.json"
+hash = "743c11ad1e78060457c1eb264595f823a5194f0fef16e51155605ad126418ac3"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/lucky_clover.json"
+hash = "2f0d4deb54130f783b00d47ac5629c70844ed3669a34477a1130c45bb590b01b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/lunar.json"
+hash = "f0363b0241ac4cb2ebfd97f5ca3204283b16826449b815f9516dd493955f7232"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/nowhere.json"
+hash = "eebc4ef395a5403b269fe6f27f91e4d9f3c7e969b7e8bab6b1c2dedc3394bada"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/samurai.json"
+hash = "512df8c761837c529dd10b8ace887f739ada8dd7829ca41645ec81a1418c2e62"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/shinobi.json"
+hash = "80812ce1d9e2b55a0c7bea93b730f20b85a7ddd43d96f24fb30b7e8eef56e2b0"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/slipstream.json"
+hash = "36a969099e4248816989bb9c8b0891d972cd0541ccf6faa071dedcdeee864915"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/solar.json"
+hash = "7a54d4e08d4e3fcfcddff20ef09adaf257b658483b2d2015c73af25b54205af8"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/splendor.json"
+hash = "a1d0fffe45a9bad9c3e5db7406dc75dd1e2cfdb9115e132642ac48a9cfeab173"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/tyrannical.json"
+hash = "6ebef325a025dfc3878333cc6b06f8a6d667b8d79ba8159ff55ada397b784a2e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/core/warlord.json"
+hash = "8b0bb3db279ce1324c4d3c03e5a0ae4851140c6284e006da3365cdb9168e6327"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/overworld/ancient_sword_fragment.json"
+hash = "1274064a8962bae615c1796428e2944a2b498fedbbce11e91b156232e50015bb"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/overworld/earth.json"
+hash = "aefd9af7339a53926da85bf332b010b17e282107578b242669a7cc704fed40fb"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/overworld/mini_sea_heart.json"
+hash = "381e989244e8063797ea126622596c2f1e3cd933c8470fbbef9ab99f086e3de5"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/overworld/royalty.json"
+hash = "ccd347f3484f5de7a42639b6218e890d3f784824ed3730244f63c94d09f8733a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/overworld/verdant_ruin.json"
+hash = "694ceb3a49a135fcd98fb43b8892c9f85853f2789ad1da30fdc29db663dc6c4f"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/precasia/precarion_bone.json"
+hash = "a7ca2b17b59c1bd0a35573aa3846085d0a43a6ead68442fd0547b90b5cafdcdd"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/the_end/dragon_wing.json"
+hash = "a30697d552b140acc4abaf86d79e1336c1a091c1b706a4fa48617f45201c0476"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/the_end/glacial_peaks.json"
+hash = "5ab6e390d10ea903f9a4f0089b58795a50b3e9debd0b2c44964927ceb79ed927"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/the_end/mageslayer.json"
+hash = "426db5ad9aea4bac18422a1c82213cb6c5de3f1da8e212047dc41050d5212bed"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/the_nether/blood_lord.json"
+hash = "33d0f97df8f8b581f59e5cfc7085f3678f91f26e6ca51807228ee8463ec014e6"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/the_nether/bloodbound_eye.json.disabled"
+hash = "3797007b1e4f42f2dc940013701f05a35824b968376d06115defa10a046e01c9"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/the_nether/inferno.json"
+hash = "60b57f4888a63d98b84666368fd8be314126355771f38a9a54af5262d2651c7b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/gems/the_nether/molten_breach.json"
+hash = "31d4b419144a7b93ea7a68c9d6b59f46eff53e82ab91ef151747efca8d295186"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/loot_table/chests/chest_valuable.json"
+hash = "77f69e91436f40754b93631bd07be0d991fb83539315024374f39a92c99e891e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/loot_table/entity/boss_drops.json"
+hash = "1c8c39f3b90ff239f07fc0d7a6a9e368777cf8573b26402d3a7b8ed3690c9c39"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/loot_table/entity/rare_boss_drops.json"
+hash = "5f759fe832c8d26033ab4c39a30737d3fce812bee5a6dc78893ad8c10237b9e6"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/loot_table/entity/treasure_goblin.json"
+hash = "ba4d5772f001384ec69e68ba317d4f2d9e951ee8d3e61ccae6a7261a164d56c7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/rarity_override/apotheosis/mob_head.json"
+hash = "db04c3696462ad1365101ed17593c4c6ad130f8e10d5b913865bf887903ab5bf"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/rarity_override/apotheosis/totem_of_undying.json"
+hash = "822e24922f26222815f80301ce2e696bb7014d4f361b209cc56dfaa51e7e8ac6"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/tags/potion/potion_charm_blacklist.json"
+hash = "f55bf07e70bcf0e5685af8f7a52bcf5b2a0ce959cc96455d933315ee635b10c9"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/beacon.json"
+hash = "461a3ff99934e797533594fc633ff1a96908ecbd549cf7f7024b958c51114ca8"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/custom_gear/assassins_dagger.json"
+hash = "efbcd0e561ab028f75be8108ad23c47013b932ecc950c6f5089aa643c9b8268a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/custom_gear/dryads_bokken.json"
+hash = "e27e99d2138ecc4b7114132ebbf62c183d239c4c558cbfb93f617777dd6d54af"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/custom_gear/dryads_brush_hook.json"
+hash = "7d18b0c4c70537a765dd585ef26bf586d2fc28392f478af35c35754f34613ef6"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/custom_gear/dryads_conclave.json"
+hash = "97474ad3f5a52fb00bd2c0440fcf8137726ea59bfa9d11ce1238df3cd28bb4b7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/custom_gear/dryads_cultivator.json"
+hash = "b5a8f55873949ad0b00445e131a089b3ac02493b54ceb16e7c1269173870735b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/custom_gear/dryads_dredge.json"
+hash = "abbb4ced617874e25df5b251032a2b3034a438e3b5390655e337819884ac9aae"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/custom_gear/dryads_mattock.json"
+hash = "bd15a98b2b9fcdfb89dc7f920cf4ad1cafd9d9d452a299b0813c3c0b443c47a8"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/enchanted_golden_apple.json"
+hash = "4eff66a0bafceaf7e659cea69f4294365627221fea12017e318f55bc2696e47e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/rare_gear/arachnids_fear.json"
+hash = "7af89d42fb899bcf087bb98d9f0385e39a4fe7de4b5deb4b61ced603cc1cefc8"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/rare_gear/bonesplitter.json"
+hash = "761e72b95f779d5f060f876944f37e79630b12f54abbe9d62b9fe2ac199bb682"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/rare_gear/captive_dreams.json"
+hash = "2f2efe23e36c62d6d70413f821c7de23ccc1b5ac4dc444dabc2f3c532759dfcf"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/rare_gear/eternal_vigilance.json"
+hash = "c27cd7434252f2026d12ed68d4f40ded5cd28489ca008d1b6541767653fc9d09"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/rare_gear/greatplate_of_eternity.json"
+hash = "54075d4771bcacf41098525436ea5928fe004abe7891306bcd9cb7a46fd1d44a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/rare_gear/rune_forged_greaves.json"
+hash = "d19809560a6284ca9c2e523b65caff5d1d31cf74647a6a6491c997899f8cb1e7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/rare_gear/stonebreaker.json"
+hash = "28979cfc67a8c2bee35fbdced770854d4e459491d72eea5e9a6e5ee5a7b618be"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/rare_gear/thunder_forged_legguards.json"
+hash = "488dda47cb9d3fb3991fb31d3983d899a728ccbb2489fc61f4965b0054bc5cc0"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/rare_gear/timeworn_visage.json"
+hash = "a62556fefe4cc2421f2ee07ecc750cf842902faba33237ba491eee238d0266bf"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/rare_gear/treecapitator.json"
+hash = "b896901e4f1f99c58550c4ed7504b896591b06e1d2e1949c9f6a9d9dd0189ee5"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/skeleton_skull.json"
+hash = "ecc8bb745d3db5ae29eaa6bb721a54d3b3ccab00697b8a4edeeb87a99692b01b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/totem_of_undying.json"
+hash = "8791a1acec363e56bf293e5643865f34e10d187278e046cd74559e75222f54b5"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/wither_skeleton_skull.json"
+hash = "3d2677a17bca3e17714a8b52b77bfef47430300c40e77cac223aae7638342e26"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apotheosis/wanderer_trades/zombie_head.json"
+hash = "02546f0954146f577564fac860e850ee1db7c174da31399f61279918b6e24d49"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_attributes/brewing_mixes/flying_from_levitation.json"
+hash = "829cc3171a229bc4c1f4c0e7c9cb49357b468afebf00b77c9da0d5846492aac3"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/amethyst_bud_large.json"
+hash = "2a9defc22e3858c7a88b74955cb57d229b4c214600c7a1c953c1a2555f52e31a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/amethyst_bud_medium.json"
+hash = "2951736c2d1dcfa6e7a5b102acb08a831ec64e12ccac16553a5a5fc30e908cae"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/amethyst_bud_small.json"
+hash = "178ae6a661d4030959dd0753b980b8e899d1514bbb0cd6dc0354b38d960e4b2c"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/born_in_chaos/lifestealer_skull.json"
+hash = "4e2b1d2ff7c68b6ad688fe75b2435a9093e26f485ac59daa32dcfbf97842bd4a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/born_in_chaos/nightmare_stalker_skull.json"
+hash = "ddf8738b03e808a2f37d9d730e7354f17b75f8225c262da19b911b5eaa3828da"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/cataclysm/aptrgangr_head.json"
+hash = "fd043dcc17fee609b3fc6d0926ba04cdc323b0aa60b429e2cbc49af8df76c117"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/cataclysm/azure_murals.json"
+hash = "fef45b26f296fe87dafe67ee2cca579d6e07efa7df3241f950dc837e2029e163"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/cataclysm/draugr_head.json"
+hash = "e4164d9bcf6ca91dc845b868cdd9d6bf06690a67d9622d827d0f187e7ed67b45"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/cataclysm/goddess_statue.json.disabled"
+hash = "b1f6b57518b7b76cfb1930215f347551afe255492c96551b02f33395902dbca2"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/cataclysm/kobolediator_skull.json"
+hash = "1e3a9bc1f87a8f1126d5064a90212d41c51c2a03ec1272fabc68541419dc3f85"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/conduit.json"
+hash = "b0e36faf1bc23a1fed06645731ac34559e95aa4c615878cfe6b82563de62acb5"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/eidolon/brazier.json"
+hash = "14163ea4b2ccde22e88dbf9fca1d0e96b0835d18f29273b602cffab560b1f77c"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/eidolon/candle.json"
+hash = "0bb376048a51ea2c48e1fe8d213e2c3bae1b82e758ab57ef0c5424367b71d8fa"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/eidolon/candlestick.json"
+hash = "20c6acc5d636c3483ea07a7b9c852c269a7242c20634452b6b54cefa7b6484d6"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/eidolon/censer.json"
+hash = "0097544b8604013f0327fa6439df7f4034a4cd36ae7d0e60e4bdc618e51f1989"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/eidolon/elder_statue.json"
+hash = "4790c21bf7d8035afcc61f739014c21cb136335255398cd9756ead33e2c3eafe"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/eidolon/goblet.json"
+hash = "afaa1c8cb27039918b7f1a6547a0b3fe7a5bce6753fb2b4246a90297904f7b9a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/eidolon/magic_candle.json"
+hash = "55e4e4116cb40f452bb80a82fc53600f1eb59d2cfdc92fa8b6f2bdfa73823ddf"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/eidolon/magic_candlestick.json"
+hash = "d7457ddaaccc69c934c6e77394a337fa231677ce14d640949c742c65d414735b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/eidolon/necrotic_focus.json"
+hash = "d6931b0ebeaab2e0adf3834679b27ab9e06ea3b5bbdc118853c87378ba2a1581"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/eidolon/obelisk.json"
+hash = "9e62138ec4a48d17f1defe75b7343385d6a2f374ce7bc8691b8079c27d6bb2fc"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/eidolon/scriptorium.json"
+hash = "5a2bd827799dbd4f267ad206d233df06b37f12398074ab91243af32ae10172f7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/end_rod.json"
+hash = "294e10947e7b5a10eb70f6cf113d27fbd92263450c76c307b08e505891bed359"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/lecturn.json"
+hash = "2a919b6bdceae97b3e677daa48d4081ac0af0ce6de42cf01307221af33a35fc2"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/piglin_head.json"
+hash = "61439527f6c79f1a2ceb46d7d1a2fc0533a4aea3dcbc101ed7de0bdbbc1bbba9"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/quark/ashen_bookshelf.json"
+hash = "8ec035bc436704aebb3948aea444b34692e4a7aa005eb2c9d2e6527ad597e431"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/quark/corundum_clusters.json"
+hash = "00bd76739bf459116b126c1651116324209bbd2a772900628237cabd29b2c104"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/quark/crimson_bookshelf.json"
+hash = "ea1cf7467cc5efeb0f1ed07ec15242cbed3daa2b95c9c11b2ac8bcc18edd3e8e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/quark/glow_shroom.json"
+hash = "bbd9a5d884730360eb0d36d6485f48b15e380de8d39303cd6ab6aea885a5a7ba"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/quark/paper_lantern.json"
+hash = "1e1dbcad25b4c10b5e04b0ec05003970ab884ae3d181f65c3027742619f9e451"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/quark/paper_lantern_decorated.json"
+hash = "81b453ddc738b5431ea1d9f0622cde06be2508c17e603e541ff2af2ef9e06f3b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/quark/warped_bookshelf.json"
+hash = "8ad41dff0e8c82738f3ac65edfcaf15ad4dfbc1696c229f72d0012e051079b37"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/torchflower.json"
+hash = "014b884a6dff4cc34e7674e2138328a14baaa10d67a40d63ee7c377580fe4b73"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/upgrade_aquatic/elder_eye.json"
+hash = "f1428c0f5cd39c9859f648971c63bfd3f5359c3820f3855984328265f9723baf"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchanting_stats/yeeted_bookshelf_stats.json"
+hash = "7830e3b35807a7c4615c07f8689e4be401b458b4820d16db04ee0e1854c2b70e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/apothic_enchanting/enchantment/icy_thorns.json"
+hash = "394ec5c958885f7c7eafe73d5570c7b8dfd224ef406a4d2a86098e72e29e3100"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/advancement/adventure/eternal_gratitude.json"
+hash = "c939fce1bc6f60e38e89e042dc1dd6e0378f2c0dc22384561a907ec90c6870b1"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/advancement/adventure/obtain_affixed_head.json"
+hash = "1eb0f14caa6020bcba9ea551b2ff226d5bee379f56632f84671eecb77be6ef85"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/advancement/adventure/obtain_all_rarity_materials.json"
+hash = "89e7c750e3baafb23513cd58014b5e7bf6760fad5aa17892c9ba0931aeb63553"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/advancement/adventure/obtain_common_wooden_tool.json"
+hash = "c85fdd8b60ffe742f30e04ca0e215a1c241c359b55c0c537fb6135900876a493"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/advancement/adventure/obtain_four_socketed_tool.json"
+hash = "565e848da9f6018ed7779a60a6a3721811e1685071459e4a715d332f32ea793d"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/advancement/adventure/supreme_measure.json"
+hash = "36bf895769ddfcf2ddeebad526da12a5efc7a82af87fb095d05add3af0ce475e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/advancement/husbandry/mythic_leather_and_wood_gear.json"
+hash = "74c22b4e228f450887bb3f943c6399f1f602cb054ed46bb1376472fa52f98953"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/advancement/husbandry/obtain_mythic_netherite_hoe.json"
+hash = "81016b87c907a659b840baf08b486c5f2e43b6c359840b7882a829e28d98abe7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/advancement/nether/hephaestus_pride.json"
+hash = "01399d943fac9176751d2d4c834fefa7490c94230fd591649dca86d297d52f07"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/enchantment/agility.json"
+hash = "9eaf3636fe7232d854ba916177e6feb0ab300f641238f11b4b9930411c548fc9"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/enchantment/curse_of_atrophy.json"
+hash = "6ce74afed473fcb595727e84a18b9cbe106fe3194e89d9941c75fd369c1139f2"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/enchantment/curse_of_enfeeblement.json"
+hash = "28b48c6f3f7a697d22670b352f77f4f44d4c77a37cb29662780a80ff60c842f3"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/enchantment/curse_of_infestation.json"
+hash = "47f44824acd89ece3cd41578e0a0d4a5ff7242faad3698b69dd4976fe9a2a6bd"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/enchantment/curse_of_misinformation.json"
+hash = "d659085674768790efe59db7d24466ac01f763aaba07e720702b36b030b8d7b0"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/enchantment/fiery_thorns.json"
+hash = "5e28e6633a3a115b1dc896fc0f9ba1bb7e4addb0396a89648c9b2724feeacb57"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/enchantment/leaping.json"
+hash = "74801c7adece27c2e265163f4d9fd122a87f24f27f1cb0957dccb1f702241d16"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/enchantment/merciless.json"
+hash = "01d40418273352fdfab6dcd10f43d61c9182c444e713d8c64d6654f48fe3de62"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/enchantment/meticulous.json"
+hash = "9fff5be526cdee7fdeaeba3104fe8ae1403de6600302ca4f1ebf5b218922c090"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/enchantment/repulsion.json"
+hash = "1561eae9e623ee64ba6ed55fffa8578ce9e829a52c1eea08fcf6685c15b8257f"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/enchantment/shattering.json"
+hash = "5308155bdf71c0138ba582bc964b194378f53bf8e812ef66b4222eae224fd002"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/enchantment/swift_strike.json"
+hash = "426e12f0e0caf6a2cf72f4f9b5257733f8648e813d28bd732d224ee98e243fad"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/enchantment/vitality.json"
+hash = "7f32f8202fec748357b95effe7077d21b286cfc09703ccbe131450f23d9a2804"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/infusion/apple.json"
+hash = "d554f08095c09e3af2163df331cb0c1eca9c18e812b50c4f8eefb6dad861e06f"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/infusion/boiled_egg.json"
+hash = "823046d094f2569303df4593ca540f064683d45dcdca9120379dd22f6ebbf369"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/infusion/chain_boots.json"
+hash = "cdd45bcc8dfcbd86f5200855ebb04f593446927a0b424c7e682a58132170b7b1"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/infusion/chain_chestplate.json"
+hash = "13fcacc009fc45b4e481c8b027657612731c3d3eb081d620f3e4f805b0af74b4"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/infusion/chain_helmet.json"
+hash = "61071fb0e04a5d68e4574cd57a4aafcc0a865c315c3f018954d78849f2b5f255"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/infusion/chain_leggings.json"
+hash = "8dd16f768d4d78b3be3c7cbe8f021058380195068059930aa375a8ab863e0c3e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/infusion/chorus_plant.json"
+hash = "4f8a3f08407a824140f2234f1e88dc81fad93bc970ebcdb8d2ce5737ee8b93e0"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/infusion/dragon_fruit.json"
+hash = "c833182a08bad19bf172af122dc1842188f93a6ad1731736aa338fee87cfad07"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/infusion/nutrional_bar.json"
+hash = "202c8b123e6025fc8cacc451097c24e3f007083164bf86c4f3b9a45a3b89c347"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/infusion/passion_fruit.json"
+hash = "fbb6ba355bee38f0a22b16418e3e89c89be5fd440eaafd407579db8a61a0762e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/infusion/sculk_catalyst.json"
+hash = "d503c8bf4688869ecd0e6d6b0c4f127861e72a46b042a58aaf3a9546b911773e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/infusion/sculk_sensor.json"
+hash = "1ffa45347348a932af3b23fec31015dcb5ff56781c7b5dacdf5f6bb070322593"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/infusion/sculk_shrieker.json"
+hash = "1b632db7225c74179ca1ec53280edee216f7215283cc87098c939c2da2387cae"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/infusion/sculk_vein.json"
+hash = "edb03f70be33d60aaeed9dfff99ae12a044777b2e9e7c33106c7948298ad500a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/infusion/trial_spawner.json"
+hash = "30f1bc2540060bcd6574e77d8c30c4020e8ab592d8e82ef3f4daa2323c64dcce"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/aquaculture/diamond_aq_tools.json"
+hash = "00a0a4df45ebf9ae50b7952ba146762e665af1be89a1e5657116ae06819667a9"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/aquaculture/golden_aq_tools.json"
+hash = "d14d6e7954c53e7fe36554109d06f217c41f779db888deae81ab995e138fc4bd"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/aquaculture/iron_aq_tools.json"
+hash = "99ba34e8543ec84fce6c6870779c886ae6bdd659b185719bcfa6f15387bf698e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/aquaculture/neptunium_armor.json"
+hash = "cddd070781a7b28f965d324ccfeff0666c73631e34c1eeeb8db23009c8ab20b9"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/aquaculture/neptunium_tools.json"
+hash = "851cc80ff4e717d8ebd683451062d2643ed35df54b4824276cfd554cb13431ed"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/aquaculture/stone_aq_tools.json"
+hash = "ce46b4071f2d24e3131d4cffb9f310c49f2a01f78c3362e15a698eb4f8b68013"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/aquaculture/wooden_aq_tools.json"
+hash = "719e3460fdb7fa736a8fc45bc8141abf6f4dd72d984985047feadfc79efa011a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/atrophy/trim_templates.json"
+hash = "5cd4d0fc3b16a7e2e142fe37ccdc66383808bf746b09e1c5cbc6ea6067e21f39"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/born_in_chaos/darkmetal_armor.json"
+hash = "2b72d1bea06fc1d1df373c3d1b7053fc42aaf2b0a2a7ac83bf408ed7587bf150"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/born_in_chaos/darkmetal_block_tools.json"
+hash = "858e7e937c7a9cad004fe20f26dd8f95ce25acc1687b5ebb436a4038fc533f60"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/born_in_chaos/darkmetal_tools.json"
+hash = "f1294dfe28941abfac5f0b3a6bb0187dd65467354755f61d6b0bf09c1d9c0d67"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/born_in_chaos/spiny_shell_armor.json"
+hash = "9fa088c5ebab7a71513ebecaf629c99d273b5610e6f8536dfe88a2c334e6df63"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/ancient_metal_from_gear.json"
+hash = "467d65aa666a998162cbb6e091508a1c744a65420ce257dbb29327143fdced36"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/ancient_metal_from_knife.json"
+hash = "07299f997d75ae9239f15ff24f28fbcc6e0952bf496796bcede1e5586fa6b99e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/azure_shield.json"
+hash = "0c8cc9b6213479b29c5a768d9907f242caec7f2c5da262ed8f2526579ee60da3"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/black_steel_knife.json"
+hash = "1b451dd621b4e8241a873de6f4d2b611d172a4eefece9606a613b09d072adbcd"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/black_steel_tools.json"
+hash = "b48b7c458296176d6a07488e167e4a0dccc47b297faa4b39b55100522d5012ba"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/cursium_from_gear.json"
+hash = "86355ecded1ebcd6c981c09e95aa3d0401edcee398c66ff8949bffeb3171cd47"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/cursium_from_knife.json"
+hash = "5d21a18cb83f8165bedc515f1c08b5ed4785c62e8e010d308659b5bc5dae29ee"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/disc_ancient_remnant.json"
+hash = "8c12b1e0c3beb8d093d43be262f2a438d5e6fb176a984a24de290d178bec02af"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/disc_ignis.json"
+hash = "716ca7e94f8f215c86fe8434575af020fad2166de074351c3eb844dd5777ce63"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/disc_maledictus.json"
+hash = "ddda82a18410ae507331b512ab1c62745dc988627709ab6f8eb61192c7b547a7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/disc_netherite_monstrosity.json"
+hash = "c2b6dfe185a670261a35cae08c1b09f6005045f07b07f95f07acfe6e3bbf15b3"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/disc_scylla.json"
+hash = "7fef4014935bbb62ed45cf341d5b5550a6779fa659bfbec087cdcc77f399fc15"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/disc_the_harbinger.json"
+hash = "379c464974ff32109b0a4e8f0d01a04235cca52ce90027db2c3aa4cdd12d4838"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/ignitium_from_gear.json"
+hash = "cedf4f09815482c6502aec1125e996132611320179927645aed2478e12e90700"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/ignitium_from_knife.json"
+hash = "7358e2dfc39de0928c7001e173272c40118898c7453565aaa3d0c36574cdb4af"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/monstrous_horn.json"
+hash = "55fcc69c1c3ca3f5ac81bae53afff7a9b0c4bd2a1817a1f95b9d8c015e65086e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/scylla_gear.json"
+hash = "e00bcc7a6b6ce5b68004db80bed6168088e27d48e3b0a5e84c3d41f5d6785737"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/witherite_from_knife.json"
+hash = "838cdf21a070c757be1f322b6ab968a8058f93cdda148d0d930ee69408e686d0"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/cataclysm/witherite_from_weapons.json"
+hash = "c334bb9629b815594b9325abea65bd7a1c373a6e3c4bb03a43c80c638bc92778"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/dragon_loot/dragon_scale_armor.json"
+hash = "2e0e2e9be45b3ff9377f7dea7b6061ad8faa27ea152167e5d7a9e9015cb348c7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/dragon_loot/dragon_scale_tools.json"
+hash = "f494909db209f02a896c2eeccf2795b1687fcc15102705f0f9d12ff31eff88b7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/farmers_delight/diamond_knife.json"
+hash = "5c0b52cb5dbcdd76f1f6b6cd1f8e5e6819f23c81c883264f4d4c71b1e9ea3f77"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/farmers_delight/flint_knife.json"
+hash = "b580d879a632e281cbd1eb2aed444e714b9e261fa7c7b8c6eb2239aedffa8763"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/farmers_delight/golden_knife.json"
+hash = "588750a2fcb1b12d22443691fa24a1bd1fe9e8d0683cee802a65c46e557c02d3"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/farmers_delight/iron_knife.json"
+hash = "00e0ab0abcc06665d4a4a46fd612762d2634d10b9c65fb4cf06879a8abb0860a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/farmers_delight/netherite_knife.json"
+hash = "437dce3f317ea2662e1135c0ca498246af6e57f519c40f4e16ed4814c53b8727"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/minecraft/amethyst_block.json"
+hash = "23533e808d0bfb04e2842959cbf418d4a7d3e413906098544e8c29766d74eeb4"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/minecraft/amethyst_cluster.json"
+hash = "8ca94926b94e9ff39138339be85cff412215933ff07c672eb9109d89b69ff369"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/minecraft/anvil.json"
+hash = "a35bfbd18024041512fd6da30307836ef48411e6f2cd4bf31362737e715a4627"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/minecraft/chipped_anvil.json"
+hash = "e61a35af9504f529bea9243a1d87f12cde6e9b479f717468684b0e8f27257410"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/minecraft/damaged_anvil.json"
+hash = "b1d4923978e6f8937cab18044a58058ef252ae8b917c3a094d38907bed03e848"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/minecraft/enchanting_table.json"
+hash = "d12a34ff5db9da307880726dc3f5fdd3be119e88f7eaa3e4ac1fdf6e266257a5"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/minecraft/ender_chest.json"
+hash = "4f9cea2458e6d7106ca99294ffd1803c154c512105425036672658c7e3a7fbcd"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/quark/flamarang.json"
+hash = "8fb6329e818f8b096d86d23938637983c8192b40d745cfc702e5e6a9dad5a24b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/quark/forgotten_hat.json"
+hash = "5bb1b0e9ca58ee762da52811d0b217633ff37dc2ebb7548fce575ad038e9a209"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/quark/pickarang.json"
+hash = "a13f35a1ec6d28dd06dbd575ae72a53803907bc4f3732b7ea0aec8896dec5ce8"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/quark/trowel.json"
+hash = "c9cdd39aa577ac31490b0da2cbf67b7b63e17ff270627535b0bfab85f15a3242"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/simply_swords/diamond_weapons.json"
+hash = "556650b2e9efe3f2033474e76a15f1f8f7e3f61950c5d35ff089c25f6e5cdb6e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/simply_swords/golden_weapons.json"
+hash = "da829c796a301d65625d42cea41fbc3f8101bb9653dd2164d0455137909a886d"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/simply_swords/iron_weapons.json"
+hash = "075301645ba1103b514f8a594edadfa4aea0a3be1f8b77c0a5b27079c4ab8540"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/simply_swords/netherite_weapons.json"
+hash = "b145623f7f18cc65377757556c5fd0c36fe0384899fe36b078e17718ee5df436"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/simply_swords/runic_weapons.json"
+hash = "fa1e55eca2e0fd076c4383b82a9c53083bd97c0f5319fc7f70d610edc4ad2fc3"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/simply_swords/unique_weapons.json"
+hash = "150894e2971a92b9338ed2be3e485d1084a17f36bb93f36b9c172c48c52fe36d"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/upgrade_aquatic/disc_fragments_from_heart.json"
+hash = "d3a8887367ca985d46f5694dcebd483b270d39dd50e03c1771f2ec19b9d5c742"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/salvaging/upgrade_aquatic/teeth_from_trident.json"
+hash = "c9ff7e38658a35826bc3330b0b903239f0df7d9154b2faca4c1e4a5bb8467f54"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_golden_chakram_to_diamond.json"
+hash = "30ea5fc80cd58f8ce021a897c5ce48827453443b728a08b91cf144b6373eb10b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_golden_claymore_to_diamond.json"
+hash = "672ee7219a4b2502701de8464178574ed3fd21584f180e9c0317f5499612312b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_golden_cutlass_to_diamond.json"
+hash = "7a607f165c07e8ccbef453d18d92d68a7266c8f69383ca40e5f79f60fc768c8d"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_golden_glaive_to_diamond.json"
+hash = "3d925d1e73887f2d04d403e7f0c9ae770f425498bad18b9000891f12b74cc893"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_golden_greataxe_to_diamond.json"
+hash = "6326fc558edc478c76372c440fb2c52b826b90b4042430047df56ae4cf4d1a6a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_golden_greathammer_to_diamond.json"
+hash = "f160fe4671804fc30779508a47b251f4c32673870f55d1c2c2c316a5d64dce06"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_golden_halberd_to_diamond.json"
+hash = "dd39e87fc35a533e209532e4646fc9f5b0ee02a0fc35f3650a00507c5742161e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_golden_katana_to_diamond.json"
+hash = "a0554286837786f91a536e2f52d893d132357ab3fd2eccda1be4ed31c897cee7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_golden_longsword_to_diamond.json"
+hash = "e80b74f44b5849dccf24407e521c04054720607b918d5f6ae266334cefaa146c"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_golden_rapier_to_diamond.json"
+hash = "312368724e20919f6d8d662d826dde9f8a33af13c2f20075a8d211ef9c5e58f4"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_golden_sai_to_diamond.json"
+hash = "6560d13190a7aa4c05caa3ea63c87664a44b4e06cfca9b89d85cfcbd31c42c8f"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_golden_scythe_to_diamond.json"
+hash = "ad8502743297b0454ab1b5527904e3c7e6cba06985a9c01d7b9d77f1b203f025"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_golden_spear_to_diamond.json"
+hash = "a065c46b27b433eb1f46daf1760b9db1c190d2f0f80c6eb2f5747081938ea3e9"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_golden_twinblade_to_diamond.json"
+hash = "93e40484512860a1deeed8fea99e759dbb90461ba8987b412c3334f0da6044fb"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_golden_warglaive_to_diamond.json"
+hash = "b50a93f5d2ddd0c5e67dcc5044986c8306907dee42008bafa47974dfd85fb217"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_iron_chakram_to_golden.json"
+hash = "2f187e5e0da5a07afd25cc385055dc9a3d69a6b094662663cafe2466fca08a2d"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_iron_claymore_to_golden.json"
+hash = "9afb8e9143e1969ee6ca5848e067143cad4eb9b1cafaeee8cb6d68ea51680066"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_iron_cutlass_to_golden.json"
+hash = "3b2e0e9332aaf62f41dfa515e1117662f8bd9c16a667ed43b670cbaa83cd7adf"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_iron_glaive_to_golden.json"
+hash = "3792632ce1a160b42d5be64082f6140559892ea02a5b27c8b3a8d8d364ef4c0a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_iron_greataxe_to_golden.json"
+hash = "768e25670ec3de0b178a845ee29ea68a2c70e81d7ff935952469ceeb20b0065f"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_iron_greathammer_to_golden.json"
+hash = "e56d2ee2466fe50d656156428b813c0ceb4270396ac8e5af633af9a0d2f398c0"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_iron_halberd_to_golden.json"
+hash = "8508dd651ed95375b41b49a571de230cfc8bb4a14e46f2076654f98d4218f7bd"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_iron_katana_to_golden.json"
+hash = "fb6ff7f983f31ca427f61739eab8d0bdea4d91b3385ba0ff20072c897d279c6b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_iron_longsword_to_golden.json"
+hash = "992b94fcb5491162ae43f937c5387704579476eb5e3cb8b4420564ebac3cc1e2"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_iron_rapier_to_golden.json"
+hash = "a2665c9a08745e6aa3a7eb83f8e3d977683d7de5c5caf636f47bc2b45ecdcec7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_iron_sai_to_golden.json"
+hash = "f2dab694d5d80d022245fa0ebc4cfde0e28a00e6fb0ecdc43da894e192a8f7a1"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_iron_scythe_to_golden.json"
+hash = "61cb65eeefe6127b79d84b0406f8dc235b2c4fea3f8782fb0a307c232c01c1f7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_iron_spear_to_golden.json"
+hash = "a768c43b0e5b744b68898dd5e771cf5d79697bb36f9a8dd0abd6ddc2c5529362"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_iron_twinblade_to_golden.json"
+hash = "9b4a0fe1dc8ff80ed2be201268afbca11ac5850a20eb85b7d9bd29908b863d4d"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/recipe/smithing/simplyswords/upgrade_iron_warglaive_to_golden.json"
+hash = "87be62585932d6c458cec122a363bbfbafd19c12d8531ba28b4b194499b2e98f"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/tags/item/diamond_templates.json"
+hash = "1de9374fe398318d68f7c9cc4161c7ef339cca97f3f8bf0d16149da16f98a06c"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/tags/item/templates/atmospheric_diamond_templates.json"
+hash = "96196fbe8addb3330675654b3b13a0b6d9281bd03ddacaeb25ac8b919ab9a62f"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/tags/item/templates/minecraft_diamond_templates.json"
+hash = "1498c02d3454b6a9802e5b8bc7facfe9e05cf846853926437bba54c95142d556"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/atrophy/tags/item/templates/supplementaries_diamond_templates.json"
+hash = "b0c93c830c87d28a22a49f69faf080f41f7aa0c0888c2cb1dbeaf51a184a0d99"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/eidolon_repraised/affix_loot_entries/silver_axe.json"
+hash = "fb30f27ccd05042927fba9d03510bb89a3b8a24a30de28dc773f03057f5573a3"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/eidolon_repraised/affix_loot_entries/silver_boots.json"
+hash = "b53aa93ef4dc4a0fc20aa88870c5ffd637d594a0dfb0a7733992629586e61c25"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/eidolon_repraised/affix_loot_entries/silver_chestplate.json"
+hash = "d8317039bc493d5e66b20dc299840e4b98d3eed72522dcd6f24b952a87180fba"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/eidolon_repraised/affix_loot_entries/silver_helmet.json"
+hash = "f272eb468f161ec1c80905b6e733517b3db60c5dc39f8a0172cc4402e7205fe5"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/eidolon_repraised/affix_loot_entries/silver_leggings.json"
+hash = "a15424dc0c91ff64964d4684f6a77dab5ef1f4448f017d1a91720a692b9f7419"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/eidolon_repraised/affix_loot_entries/silver_pickaxe.json"
+hash = "fb633266681c13c8cd8d312dbdcecc6a771855c059cfc7ae83349aea43564180"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/eidolon_repraised/affix_loot_entries/silver_shovel.json"
+hash = "e543af1f2841f84e219eb2d54cb1d61c8546af8c478be34722d56157582bd615"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/eidolon_repraised/affix_loot_entries/silver_sword.json"
+hash = "688c5c659d30a17cf69f4dbd6cc65149ab2e27957c42488e6d22aa2652fff351"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/eidolon_repraised/affixes/attribute/magic_power.json"
+hash = "b548f981581d3acea13d639532d83b181cd771a4f429a5217bc31b6eee5ddf00"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/eidolon_repraised/recipe/salvaging/other/silver_armor.json"
+hash = "eb4e5f26454999b8848ecdf8f14775e8a9a2bc49577f9086beb49c6f1186832e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/eidolon_repraised/recipe/salvaging/other/silver_tools.json"
+hash = "fcae0712fe499fbcce9d46251688fa9788b38c26567ffb2786ea3485df7fd35c"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/bane_of_arthropods.json"
+hash = "1f0bb4e917c05f50f6a5ec01900f6ee938c1c5639f342072db230d31966f202a"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/breach.json"
+hash = "671ce96b09fbbb5a09bbacde756b0cf89bef59c914de1138c72363bc992bd736"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/feather_falling.json"
+hash = "92ba44c600ea46e8a13d59beb24a08ae196838670467f2d204ddfc149745f05d"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/fire_aspect.json"
+hash = "3d0bf89d6637a8648447eebc2320009658714c617c85f03a752dbf7cf38d7e90"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/fortune.json"
+hash = "fe7fce3b9df370dfda8fb188e7f1e04bddb94eb7fdf8bf9b194e24bc85ea1537"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/impaling.json"
+hash = "15f344aa8f076e8a886204aea05c65b2e9881dbc24ec03693924b31d7493ba0e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/knockback.json"
+hash = "c4c08f1635138c11dc90f2487e27948c6292f3d33b85207d3d1ec126ce77b8ec"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/looting.json"
+hash = "9df04b9bda834c69d0187a6219df30a7d0bc4d0524f2a97e59d6b294f84f3f28"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/multishot.json"
+hash = "34090ae6d5056fb04f08d0e876c21bf22b8f3e27b37f323d18c6761483a2a097"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/piercing.json"
+hash = "3ea7806b780268418a7a4fbf1d5aa3586c3e6431eae4a6f0706954c0011f31f0"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/power.json"
+hash = "1230fbfe3b47e5335dd6169b776cc8103c8ed1e5d2848a706e39b9a9dd2aca7d"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/projectile_protection.json"
+hash = "0f3c3993f3bda491907e906384f0046b56f7834cf0f580596b93ae8130de4f37"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/protection.json"
+hash = "9a0fa2c3e156bf6031b88470669e3d5ff4d69e19d8b2ae0e9c73c41117038294"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/quick_charge.json"
+hash = "90b236f40745645dc1c220fd193fad6875cd4526386c44e6d8c3ecac5fd14fbd"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/sharpness.json"
+hash = "9edfbfeee6f048e64e99b560bf0f27c75c83b015ad9deab849a069d18022b5c9"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/smite.json"
+hash = "99bbf37f4049c3528741a437eda029e829f76d78131495ada1f0e99844a000c6"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/sweeping_edge.json"
+hash = "9b89082f6e7d47bd5a0cf0867e09179cbe40ff9818b9682921a4feb323208106"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/swift_sneak.json"
+hash = "6e20e683ba87e62e9b142d158752f8032ab6f174d74c7e41b67fa8a690212b02"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/enchantment/thorns.json"
+hash = "1888e92e3b7ff6efe7209a386ee1cf651333fa10976477988dc982d11dab8596"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/enchantment/curse.json"
+hash = "6ebb72d2f788948a4bb75fb955e1c8778d02d2c9a7f6493abffdb117abaff866"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/enchantment/exclusive_set/armor.json"
+hash = "e3969a92638ac7660a2d60cf2cd9e1aeae9596cc21c51d5e180aab3f40a9071f"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/enchantment/exclusive_set/crit_attacks.json"
+hash = "2fc3f33b969e329394819ea21e9333d21b841173748eb4d0f8a5f05b7b065b0c"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/enchantment/exclusive_set/damage.json"
+hash = "f4de8ac976e10fc0e90b20e08a312fb9959ecca88471ba9f3fb4d2d49e6eada7"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/enchantment/exclusive_set/movement.json"
+hash = "a9104a4a0c949243d7795354a1dd9b8b8bcbd82ac93ba78d183a03d0f005a4f0"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/enchantment/exclusive_set/ranged.json"
+hash = "14dfc8d89f8de48f61a833b939f3c993c1d3b9d785d0d3a16f93a5ebe8b9f8ac"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/enchantment/exclusive_set/thorns.json"
+hash = "bcace12377736cde03a0f3d83cc94958487a916168289ebe9dd5d2f95e0b333e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/enchantment/non_treasure.json"
+hash = "9a8461aaa7b3ddd9e8f2dfe17c3dec5aee788c55c905d92dd9778f5b626a2f99"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/enchantment/on_random_loot.json"
+hash = "976bf7fbb22b69ca2d69f5ed0021978bd9aaa1f30878e57dca3104f1202852e0"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/enchantment/on_traded_equipment.json"
+hash = "976bf7fbb22b69ca2d69f5ed0021978bd9aaa1f30878e57dca3104f1202852e0"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/enchantment/tooltip_order.json"
+hash = "1179998bfa55a347e099728ccc274781909fdf442e543af743df574f05a83b17"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/enchantment/tradeable.json"
+hash = "4c0df1e82e0e5cb599bd0df9955d13b7f1b7f22942db6981ce8e19b973772c1b"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/enchantment/treasure.json"
+hash = "5a210e186a5acf4712047b28512aa0c0999ba92ce46534ab01fee000e2dab1b6"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/item/enchantable/fire_aspect.json"
+hash = "7a6e767498e0fb6dbae7483a11d070875ce8724aee2a809bd28d49e1b997adde"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/item/enchantable/knockback.json"
+hash = "7a6e767498e0fb6dbae7483a11d070875ce8724aee2a809bd28d49e1b997adde"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/item/enchantable/ranged.json"
+hash = "78b07e4d19dc10cfd85f815f58c9ca3d230dc64a57ba7000e0e2948fd2e77634"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/minecraft/tags/item/skulls.json"
+hash = "c0d71bf54a4c100067bc40881aba2cf5a57b625bc66c4afd73c76039c9576d6e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/simplyswords/recipe/runic2_chakram.json"
+hash = "7944214f72fb8de16959875fdd1693374c5b8dd528aabe538b37f313315f66f0"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/simplyswords/recipe/runic2_claymore.json"
+hash = "79f3c6e038a3cd5f6319710bb6edc28f47ad09659ed774ef196ee6964d6df7fa"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/simplyswords/recipe/runic2_cutlass.json"
+hash = "8db9bfa38830b64184da5f7ca836073e59e670a263504543c440d76e32d45f21"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/simplyswords/recipe/runic2_glaive.json"
+hash = "4b459a263474ebfe14b963daf17da3e6d138caf6616b7be7367289e20aefbe27"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/simplyswords/recipe/runic2_greataxe.json"
+hash = "4f392e038f95a9aab87123cae485e198d7bacda59f3f36f2095e21db0ca4abf0"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/simplyswords/recipe/runic2_greathammer.json"
+hash = "237534b73b16c02a6148f7b6af39b4f21ee5c37344f6042a9da6cdbf5a67e592"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/simplyswords/recipe/runic2_halberd.json"
+hash = "0d4a5869539af4f8a7efb4c11678e1424fca890f5986d103e22285ff9f21f83f"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/simplyswords/recipe/runic2_katana.json"
+hash = "c9d21d565d99977c6a0ef1ea3bf4eecfb3be5e54dcbaed6a95262d5a82280d18"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/simplyswords/recipe/runic2_longsword.json"
+hash = "5733636c018fe569748e4ffb1d3878ccbc7f4ce4679b4a485ebde24207882b37"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/simplyswords/recipe/runic2_rapier.json"
+hash = "2d0dfcf4ee263c037b08c61ad6f6726fb1978d4ce4fe9db4fa8c636813367f08"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/simplyswords/recipe/runic2_sai.json"
+hash = "8c050ea1a77147919e3ac6dc8a481cb39731248ab26267c1fa28b1b4b9b3923e"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/simplyswords/recipe/runic2_scythe.json"
+hash = "00bc4b8c9113a852e9ee4a3226010eca2bee68cf64a88d4e3a77ffef542bf317"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/simplyswords/recipe/runic2_spear.json"
+hash = "0d8b880336e16ce3b62421dfe993fe2e23a51818b8d37bc97b58f566aa2f8415"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/simplyswords/recipe/runic2_twinblade.json"
+hash = "773093570a31c7be53a289b1171e0df64ffca553954a0dfcd4196245705759a3"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/data/simplyswords/recipe/runic2_warglaive.json"
+hash = "3dbd3b7eb7a56bf3aeb92247b955c498fdf8c2afbe5e7ec056d28e9257b2de23"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/pack.mcmeta"
+hash = "7114c7dcd2eb2d701d60f146ae1fc1cab79f96bd9d12189855bdf71424d2b03d"
+
+[[files]]
+file = "config/paxi/datapacks/atrophy_edit/pack.png"
+hash = "2733e18ef02b95304123a1d7b9d7649a41906aa8d855249d08e6a1094d51a0e6"
 
 [[files]]
 file = "config/paxi/datapacks/bat membranes v1.0.16 (MC 1.21-1.21.11).zip"
 hash = "b7390196958180b8aab987bdcf3fa62d48d865f31c9d7e42ce5daf28d351b23e"
+
+[[files]]
+file = "config/paxi/datapacks/craftable_improved_genetics/data/improved_genetics/recipe/connection_block.json"
+hash = "dd5c21f39642c08a0e5b5c85bd5c2d606861dc88c3cedaf956f4c478b00f5847"
+
+[[files]]
+file = "config/paxi/datapacks/craftable_improved_genetics/data/improved_genetics/recipe/dna_editor.json"
+hash = "6b4e896d71a89f7c4c52eb1c72bc927af57daf69a2add195e830243b8805511d"
+
+[[files]]
+file = "config/paxi/datapacks/craftable_improved_genetics/data/improved_genetics/recipe/genebot_spawn_egg.json"
+hash = "baae09b31fc27bb203353731b69ecb199df0923637942552a51f7ba59883394d"
+
+[[files]]
+file = "config/paxi/datapacks/craftable_improved_genetics/data/improved_genetics/worldgen/structure_set/lab.json"
+hash = "49edfc1d3d4b1b9fd13f20339c555e086bfd54afac2d8939c461ce168462e60c"
+
+[[files]]
+file = "config/paxi/datapacks/craftable_improved_genetics/pack.mcmeta"
+hash = "a5ac5baa26cb107dbce091ad6450747cc5369c516702481cefa3892242bfc74f"
+
+[[files]]
+file = "config/paxi/datapacks/dungeons_arise_village_buffer/data/dungeons_arise/worldgen/structure_set/major_structures.json"
+hash = "2e2262d7f19771ba5e83bd8720e178d7fa002c9e4e19beeb5c49c28577e9ed0e"
+
+[[files]]
+file = "config/paxi/datapacks/dungeons_arise_village_buffer/pack.mcmeta"
+hash = "5e2666b1a4c9210cdbbed5e519ac67d813a0a2cce1c6d2f0cb1c78372d873847"
 
 [[files]]
 file = "config/paxi/datapacks/ender chest always drops v1.0.7 (MC 1.21-1.21.11).zip"
@@ -381,16 +2137,32 @@ file = "config/paxi/datapacks/naturalist_spawn_balance/pack.mcmeta"
 hash = "b56c02f6a035c84c349986df06f77f7233e5e9d080ad431e24f8f32df8ba3a26"
 
 [[files]]
+file = "config/paxi/datapacks/nerf_genetics_resequenced/data/geneticsresequenced/tags/geneticsresequenced/gene/disabled.json"
+hash = "d667e9355cf9448af32d9ed0f4900610d788a8ffc0d46a19adef0cb8254c59ff"
+
+[[files]]
+file = "config/paxi/datapacks/nerf_genetics_resequenced/pack.mcmeta"
+hash = "27d9543c774231dedfb90d22e5e08fafc57f8d716587d0a9c95d19ee50e8c774"
+
+[[files]]
 file = "config/paxi/datapacks/nether portal coords v1.1.15 (MC 1.21-1.21.11).zip"
 hash = "8c6ce6ed3913373d281c837e1406e2caa086bccd5807b28c2dc783364b1d25d9"
 
 [[files]]
-file = "config/paxi/datapacks/silence mobs v1.2.9 (MC 1.21-1.21.11).zip"
-hash = "9de9ce581bd81c0f8fe7a54e70d3380a6c020bf3e3aed44a295f5c754428b82d"
+file = "config/paxi/datapacks/remove_apotheosis_towers/data/apotheosis/worldgen/structure_set/towers.json"
+hash = "d49e1fa892b6581ee81c20288bdfc1a48db8ddf1dc37bb5fb168bb77fdf393cd"
 
 [[files]]
-file = "config/paxi/datapacks/villager death messages v1.2.17 (MC 1.21-1.21.11).zip"
-hash = "63222b446f757a47b8c2f56f17a5e9472e316f0cae120bf10091d3c24fba0ec8"
+file = "config/paxi/datapacks/remove_apotheosis_towers/pack.mcmeta"
+hash = "b2bcb328f74be2d4bba60b5e59c7c6b449470c7c34e200e401d160e58df34acf"
+
+[[files]]
+file = "config/paxi/datapacks/remove_apotheosis_towers/pack.png"
+hash = "ab8615491c9e7d78b864a6765b0f82ab16da12ed3d9e9d665d418f3513f85556"
+
+[[files]]
+file = "config/paxi/datapacks/silence mobs v1.2.9 (MC 1.21-1.21.11).zip"
+hash = "9de9ce581bd81c0f8fe7a54e70d3380a6c020bf3e3aed44a295f5c754428b82d"
 
 [[files]]
 file = "config/paxi/datapacks/villager workstation highlights v1.1.15 (MC 1.21-1.21.11).zip"

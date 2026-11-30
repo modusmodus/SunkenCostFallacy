@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Adds balanced crafting recipes for DNA Editor, Connection Block, and Genebot while disabling Lab Ruins worldgen"
+  }
+}

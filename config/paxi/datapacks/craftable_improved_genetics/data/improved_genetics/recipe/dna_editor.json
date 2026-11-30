@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ICI",
+    "DAD",
+    "IPI"
+  ],
+  "key": {
+    "I": { "item": "improved_genetics:iron_plate" },
+    "C": { "item": "improved_genetics:circuit" },
+    "D": { "item": "minecraft:diamond" },
+    "A": { "item": "improved_genetics:analyzer" },
+    "P": { "item": "improved_genetics:copper_wire" }
+  },
+  "result": {
+    "id": "improved_genetics:dna_editor",
+    "count": 1
+  }
+}

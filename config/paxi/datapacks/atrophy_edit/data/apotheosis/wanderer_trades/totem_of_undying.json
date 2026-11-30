@@ -1,0 +1,17 @@
+{
+    "type": "placebo:basic_trade",
+    "input_1": {
+        "count": 32,
+        "id": "minecraft:emerald"
+    },
+    "input_2": {
+        "count": 1,
+        "id": "apotheosis:mythic_material"
+    },
+    "output": {
+        "count": 1,
+        "id": "minecraft:totem_of_undying"
+    },
+    "rare": true,
+    "xp": 50
+}

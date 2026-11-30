@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IOI",
+    "BCB",
+    "IWI"
+  ],
+  "key": {
+    "I": { "item": "improved_genetics:iron_plate" },
+    "O": { "item": "minecraft:observer" },
+    "B": { "item": "minecraft:iron_block" },
+    "C": { "item": "improved_genetics:circuit" },
+    "W": { "item": "improved_genetics:copper_wire" }
+  },
+  "result": {
+    "id": "improved_genetics:genebot_spawn_egg",
+    "count": 1
+  }
+}

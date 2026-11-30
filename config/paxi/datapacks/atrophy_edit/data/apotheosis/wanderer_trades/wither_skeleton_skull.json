@@ -1,0 +1,17 @@
+{
+    "type": "placebo:basic_trade",
+    "input_1": {
+        "count": 48,
+        "id": "minecraft:emerald"
+    },
+    "input_2": {
+        "count": 2,
+        "id": "apotheosis:epic_material"
+    },
+    "max_trades": 5,
+    "output": {
+        "count": 1,
+        "id": "minecraft:wither_skeleton_skull"
+    },
+    "xp": 15
+}

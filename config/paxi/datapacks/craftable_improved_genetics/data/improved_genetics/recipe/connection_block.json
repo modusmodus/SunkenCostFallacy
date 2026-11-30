@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IWI",
+    "LCL",
+    "IWI"
+  ],
+  "key": {
+    "I": { "item": "improved_genetics:iron_plate" },
+    "W": { "item": "improved_genetics:copper_wire" },
+    "L": { "item": "minecraft:lapis_lazuli" },
+    "C": { "item": "improved_genetics:circuit" }
+  },
+  "result": {
+    "id": "improved_genetics:connection_block",
+    "count": 1
+  }
+}

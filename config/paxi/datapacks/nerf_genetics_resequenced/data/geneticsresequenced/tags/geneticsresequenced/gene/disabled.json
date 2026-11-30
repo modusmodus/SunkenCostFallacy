@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "geneticsresequenced:flight",
+    "geneticsresequenced:resistance",
+    "geneticsresequenced:strength",
+    "geneticsresequenced:regeneration",
+    "geneticsresequenced:ender_dragon_health",
+    "geneticsresequenced:emerald_heart",
+    "geneticsresequenced:more_hearts",
+    "geneticsresequenced:wither_proof"
+  ]
+}
