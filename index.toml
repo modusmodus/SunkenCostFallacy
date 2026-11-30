@@ -325,10 +325,6 @@ file = "config/paxi/datapacks/CraftableImprovedGenetics.zip"
 hash = "364602b16db448401973ef1449b509807774763af7d41e8543f7aac5098c2421"
 
 [[files]]
-file = "config/paxi/datapacks/DungeonsAriseVillageBuffer.zip"
-hash = "cefaa1f812827a5a63ec2856bbcce4333691ba7b76a5bbdc6f037d3888c69195"
-
-[[files]]
 file = "config/paxi/datapacks/Farmer's Delight Cutting Compat 1.0.zip"
 hash = "e7444cde0a4df808545b1b89daab457516ff6d879ee969a98957c00c5f1923a3"
 
@@ -398,15 +394,19 @@ hash = "39c21a6e179173f7e66af1614f41f65f04264f8615d7d60fc4ac9124c47a38e3"
 
 [[files]]
 file = "config/paxi/datapacks/wda_airship_balance/data/dungeons_arise/worldgen/structure_set/heavenly_airships.json"
-hash = "2d9b724586bf03d3f580c995743f92531e96a776d461dd514c5e51699d2a67b6"
+hash = "094f180e779726de9a3c045f570efbe82ddfba492bdcbb082f44971094e97430"
 
 [[files]]
 file = "config/paxi/datapacks/wda_airship_balance/data/dungeons_arise/worldgen/structure_set/major_structures.json"
-hash = "7dc173b7134a43c2096980c6170c204981facccfa14e63f98426de0794bb9c7e"
+hash = "0f08ff5209f10b7d3b95c5545351c324f615ba40c190996db32cc4a5076d5151"
+
+[[files]]
+file = "config/paxi/datapacks/wda_airship_balance/data/dungeons_arise/worldgen/structure_set/minor_structures.json"
+hash = "f3a08defbbeb24eff8fb6dddb325037b23d57621153fd82f95e6b88116912187"
 
 [[files]]
 file = "config/paxi/datapacks/wda_airship_balance/pack.mcmeta"
-hash = "510f457c31eb22181b4f7768d55f25d6427c7abdee5da2ac4d3ed698cf9c90b5"
+hash = "d52d2a31ee7e52397b6a1c37c29d625f05234de9026d90744ab5d3241fd1470d"
 
 [[files]]
 file = "config/paxi/resourcepack_load_order.json"

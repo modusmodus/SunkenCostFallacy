@@ -1,6 +1,6 @@
 {
   "pack": {
     "pack_format": 48,
-    "description": "Splits When Dungeons Arise heavenly airships out of major_structures with identical stock placement"
+    "description": "Splits WDA heavenly airships and enforces a 12-chunk village exclusion buffer on all WDA structures"
   }
 }
