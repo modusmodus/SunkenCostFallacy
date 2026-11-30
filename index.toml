@@ -38,7 +38,7 @@ hash = "a1491c5709b28c269cf38e09d4d3302e13a16c0ded28bd2c468ee1712c07e507"
 
 [[files]]
 file = "config/consolefilternext-common.toml"
-hash = "cb659d856cc33fc560566b07e3ac8adce474da93dfa42ccc513bc52d7096960c"
+hash = "1f522ff2a9b213d51171f384013eeb843e0b7467b632a87f91b927893ec2f7a7"
 
 [[files]]
 file = "config/everycomp-hazardous.toml"
