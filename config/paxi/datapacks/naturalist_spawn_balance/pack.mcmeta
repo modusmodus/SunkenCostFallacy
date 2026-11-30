@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Reduces Naturalist ambient animal spawn weights to 15% and caps herd size at 2"
+  }
+}

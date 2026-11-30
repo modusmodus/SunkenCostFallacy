@@ -49,10 +49,10 @@
 	[disable_mobs.bugs]
 		ant_removed = true
 		butterfly_removed = false
-		desert_scorpion_removed = false
+		desert_scorpion_removed = true
 		dragonfly_removed = false
 		firefly_removed = false
-		jungle_scorpion_removed = false
+		jungle_scorpion_removed = true
 		snail_removed = true
 
 [behavior]

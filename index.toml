@@ -18,7 +18,7 @@ hash = "f824a7030b4ee227a9a733452f35d8936ba274d2fd587715ea6eba894a4b628f"
 
 [[files]]
 file = "config/borninconfiguration-general.toml"
-hash = "31046bccfb87c3a351cdabd4e2a5fe3d50b2b106bc9c374c42e8f7d5d255bbc0"
+hash = "9fbdfdb290986a8252f5c3f8e198560ad1c646bed8c2db2257f54cdd51f602ca"
 
 [[files]]
 file = "config/brutalbosses.json"
@@ -42,7 +42,7 @@ hash = "cb659d856cc33fc560566b07e3ac8adce474da93dfa42ccc513bc52d7096960c"
 
 [[files]]
 file = "config/everycomp-hazardous.toml"
-hash = "09fcfde3dee6b32ee8e167c5d5010203aea95a03f07fc611e19717798e932702"
+hash = "5a78d2e49f3364ae8045886541109ea02e72ecf78dd929736564993b37032769"
 
 [[files]]
 file = "config/ftbessentials.snbt"
@@ -290,7 +290,7 @@ hash = "4fa249b66311dc80df8d14cfee3dcf60401fb04099067c806d18f376d5038dc8"
 
 [[files]]
 file = "config/naturalist-server.toml"
-hash = "9a0416d1d8e4ae094c012190273a6c5e581f32490d948828031b40c1bfca6084"
+hash = "bef42c48a6b19821cac09b59f3b02a714a76e2a50a1dd3908c414522864222df"
 
 [[files]]
 file = "config/obscuria/aquamirae-common.toml"
@@ -355,6 +355,30 @@ hash = "fe4eed626016185edd118bc7592612a4595275aeca101bf5770adea624de668e"
 [[files]]
 file = "config/paxi/datapacks/husks drop sand v1.0.8 (MC 1.21-1.21.11).zip"
 hash = "666be50324f6311a9eacada9ddc84e1b72aebe491fbc40796742e4dbdf3f19b5"
+
+[[files]]
+file = "config/paxi/datapacks/naturalist_spawn_balance/data/naturalist/neoforge/biome_modifier/add_animals.json"
+hash = "da8aeff8bf9a615566408866fd474dcf859e640b02520700c8be6c7893258ba5"
+
+[[files]]
+file = "config/paxi/datapacks/naturalist_spawn_balance/data/naturalist/neoforge/biome_modifier/add_ant_hills.json"
+hash = "91347a29fc00e991e9b602c4a2d6c82262d2823f8b8a53cc0cda3cd58df375bf"
+
+[[files]]
+file = "config/paxi/datapacks/naturalist_spawn_balance/data/naturalist/neoforge/biome_modifier/remove_farm_animals_savanna.json"
+hash = "6d75f151196e4da5cb21b188f1e9e6ebdb2a48e6f9d8d4ce1c86169dbd88446e"
+
+[[files]]
+file = "config/paxi/datapacks/naturalist_spawn_balance/data/naturalist/neoforge/biome_modifier/remove_farm_animals_swamp.json"
+hash = "a39eed8efaf34dccbe6db35a1f530e6da11aef1df326371dca857f82c0f9a036"
+
+[[files]]
+file = "config/paxi/datapacks/naturalist_spawn_balance/data/naturalist/neoforge/biome_modifier/remove_forest_pigs.json"
+hash = "176b9d488247e8e5048ab197ace710a764cc4b476c21ef8fafe7d4fcef957791"
+
+[[files]]
+file = "config/paxi/datapacks/naturalist_spawn_balance/pack.mcmeta"
+hash = "b56c02f6a035c84c349986df06f77f7233e5e9d080ad431e24f8f32df8ba3a26"
 
 [[files]]
 file = "config/paxi/datapacks/nether portal coords v1.1.15 (MC 1.21-1.21.11).zip"
@@ -430,7 +454,7 @@ hash = "29bfde6d2f7a9d815f8e946a63c8c5ffd4031fad391a79c9bd9100efaee0bea9"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "5e8716a8b6153cc58a6a20f17d17011b7f06e6483db4ce827465cfabfde48fe4"
+hash = "d588a72df72b42a492e1eb6ffb6c4948e3d13f3ee9068ffd3841b4835c08066c"
 
 [[files]]
 file = "config/sollimepie-server.toml"
@@ -442,7 +466,7 @@ hash = "bedc8a641aea5fe665865dbc46ab8cb5f168f31e513e8d3925a916c96adb27a7"
 
 [[files]]
 file = "config/stonezone-hazardous.toml"
-hash = "ac76e44be82a4ffd903f97287c036b568a43bf1d4ad0bf43a202039514e718f2"
+hash = "fddbce36d1f75348221a44df1c92010759414d4a67ecc4c88460db831df24511"
 
 [[files]]
 file = "config/the_bumblezone/dimension.toml"
@@ -856,7 +880,7 @@ metafile = true
 
 [[files]]
 file = "mods/chunky-pregenerator-forge.pw.toml"
-hash = "5b07a09165560c99e447b3a355aabf9c7a6b0a9713b874b61fa599b796cf1a36"
+hash = "b547f7d564b35b6fab73e90859b0f363779208b1c15854379d0743cc61287dfd"
 metafile = true
 
 [[files]]
@@ -1015,6 +1039,16 @@ metafile = true
 [[files]]
 file = "mods/eccentric-tome.pw.toml"
 hash = "56479d65b6c075f0a389add1db65b372175e4998a284378f8870a2f5bdc65fea"
+metafile = true
+
+[[files]]
+file = "mods/echoes-of-the-end-structures.pw.toml"
+hash = "892ba304532bf045d11638762c265e01e0e70927c1ca2decbda6baa153b7cd19"
+metafile = true
+
+[[files]]
+file = "mods/echoes-of-the-nether-structures.pw.toml"
+hash = "0c08da47c0de793f6c2f11f707f2d4fa97b39bbabaacba8a530a4f4af782cc22"
 metafile = true
 
 [[files]]
@@ -1497,11 +1531,6 @@ metafile = true
 [[files]]
 file = "mods/netherportalfix-neoforge-1.21.1-21.1.1.jar"
 hash = "242267afa324352130adb2263a5667e421c6f4c573ad0dfe0565971255ea5a1e"
-
-[[files]]
-file = "mods/nyfs-spiders.pw.toml"
-hash = "67a7e295f73786d7aac4adad50228eff8dcbad4d425aa2ca4f4c2ddcc558bcc3"
-metafile = true
 
 [[files]]
 file = "mods/open-parties-and-claims.pw.toml"

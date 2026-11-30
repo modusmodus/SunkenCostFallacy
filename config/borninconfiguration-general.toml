@@ -520,7 +520,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 5.0
+			MAX_HEALTH = 8.0
 			#Born in Chaos default: 1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -535,7 +535,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.0
+			ATTACK_DAMAGE = 1.5
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -565,7 +565,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 5.0
+			MAX_HEALTH = 8.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -580,7 +580,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.0
+			ATTACK_DAMAGE = 1.5
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -610,12 +610,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 15.0
+			MAX_HEALTH = 24.0
 			#Born in Chaos default: 6
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 3.0
+			ARMOR = 4.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -625,7 +625,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -655,7 +655,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 10.0
+			MAX_HEALTH = 18.0
 			#Born in Chaos default: 0.5
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -670,7 +670,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -700,7 +700,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 12.5
+			MAX_HEALTH = 22.0
 			#Born in Chaos default: bonescaller 1, bonescaller_not_despawn 0.5
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -715,7 +715,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 0.2
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -745,7 +745,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 10.0
+			MAX_HEALTH = 18.0
 			#Born in Chaos default: 3.5
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -760,7 +760,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -788,12 +788,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 10.0
+			MAX_HEALTH = 16.0
 			#Born in Chaos default: 1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 0.5
+			ARMOR = 1.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -803,7 +803,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 2.0
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -831,12 +831,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 15.0
+			MAX_HEALTH = 22.0
 			#Born in Chaos default: 3
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 1.5
+			ARMOR = 2.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -846,7 +846,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 3.0
+			ATTACK_DAMAGE = 4.0
 			#Born in Chaos default: 0.3
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -876,7 +876,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 6.0
+			MAX_HEALTH = 8.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -891,7 +891,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.0
+			ATTACK_DAMAGE = 1.5
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -926,7 +926,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 5.0
+			MAX_HEALTH = 8.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -941,7 +941,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.0
+			ATTACK_DAMAGE = 1.5
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -971,7 +971,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 17.0
+			MAX_HEALTH = 28.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -986,7 +986,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 2.0
+			ATTACK_DAMAGE = 3.5
 			#Born in Chaos default: 0.4
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1016,7 +1016,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 12.5
+			MAX_HEALTH = 20.0
 			#Born in Chaos default: 0.5
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1031,7 +1031,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 2.0
+			ATTACK_DAMAGE = 3.5
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1061,7 +1061,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 7.5
+			MAX_HEALTH = 15.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1076,7 +1076,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1104,7 +1104,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 7.0
+			MAX_HEALTH = 10.0
 			#Born in Chaos default: 8
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1119,7 +1119,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.0
+			ATTACK_DAMAGE = 1.5
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1149,12 +1149,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 50.0
+			MAX_HEALTH = 70.0
 			#Born in Chaos default: 0.5
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 0.0
+			ARMOR = -1.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1164,7 +1164,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 5.0
+			ATTACK_DAMAGE = 6.5
 			#Born in Chaos default: 1.4
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1194,12 +1194,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 15.0
+			MAX_HEALTH = 24.0
 			#Born in Chaos default: 7
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 3.5
+			ARMOR = 5.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1209,7 +1209,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 3.0
+			ATTACK_DAMAGE = 4.5
 			#Born in Chaos default: 0.5
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1239,7 +1239,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 8.5
+			MAX_HEALTH = 17.0
 			#Born in Chaos default: 0.5
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1254,7 +1254,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 2.5
+			ATTACK_DAMAGE = 3.5
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1284,12 +1284,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 20.0
+			MAX_HEALTH = 32.0
 			#Born in Chaos default: 20
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 10.0
+			ARMOR = 8.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1299,7 +1299,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 2.5
+			ATTACK_DAMAGE = 4.5
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1329,7 +1329,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 30.0
+			MAX_HEALTH = 40.0
 			#Born in Chaos default: felsteed 2, riding_felsteed 10
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1344,7 +1344,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 2.5
 			#Born in Chaos default: 2.3
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1374,7 +1374,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 7.5
+			MAX_HEALTH = 10.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1389,7 +1389,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.0
+			ATTACK_DAMAGE = 1.5
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1419,12 +1419,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 45.0
+			MAX_HEALTH = 55.0
 			#Born in Chaos default: 3
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 1.5
+			ARMOR = 2.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1434,7 +1434,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 6.0
+			ATTACK_DAMAGE = 7.5
 			#Born in Chaos default: 0.9
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1467,12 +1467,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 45.0
+			MAX_HEALTH = 60.0
 			#Born in Chaos default: 12
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 6.0
+			ARMOR = 8.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1482,7 +1482,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 8.0
+			ATTACK_DAMAGE = 9.0
 			#Born in Chaos default: 2.3
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1512,12 +1512,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 125.0
+			MAX_HEALTH = 150.0
 			#Born in Chaos default: 10
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 5.0
+			ARMOR = 6.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1527,7 +1527,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 7.0
+			ATTACK_DAMAGE = 9.0
 			#Born in Chaos default: 2
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1557,12 +1557,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 15.0
+			MAX_HEALTH = 22.0
 			#Born in Chaos default: 5
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 2.5
+			ARMOR = 3.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1572,7 +1572,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 2.0
+			ATTACK_DAMAGE = 3.5
 			#Born in Chaos default: 0.6
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1604,12 +1604,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 50.0
+			MAX_HEALTH = 70.0
 			#Born in Chaos default: lifestealer 16, lifestealer_true_form 15
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 8.0
+			ARMOR = 10.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1619,7 +1619,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 3.5
+			ATTACK_DAMAGE = 5.5
 			#Born in Chaos default: 1.5
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1651,12 +1651,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 333.0
+			MAX_HEALTH = 400.0
 			#Born in Chaos default: 20
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 10.0
+			ARMOR = 12.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1666,7 +1666,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 6.5
+			ATTACK_DAMAGE = 8.5
 			#Born in Chaos default: 1.6
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1694,12 +1694,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 100.0
+			MAX_HEALTH = 120.0
 			#Born in Chaos default: 9
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 4.5
+			ARMOR = 6.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1709,7 +1709,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 3.0
+			ATTACK_DAMAGE = 4.5
 			#Born in Chaos default: 0.3
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1737,12 +1737,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 200.0
+			MAX_HEALTH = 250.0
 			#Born in Chaos default: 13
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 6.5
+			ARMOR = 8.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1752,7 +1752,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 3.0
+			ATTACK_DAMAGE = 4.5
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1780,12 +1780,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 150.0
+			MAX_HEALTH = 200.0
 			#Born in Chaos default: 13
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 6.5
+			ARMOR = 8.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1795,7 +1795,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 6.0
+			ATTACK_DAMAGE = 7.5
 			#Born in Chaos default: 2.3
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1823,12 +1823,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 130.0
+			MAX_HEALTH = 160.0
 			#Born in Chaos default: 16
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 8.0
+			ARMOR = 10.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1838,7 +1838,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 4.5
+			ATTACK_DAMAGE = 6.0
 			#Born in Chaos default: 3.6
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1866,12 +1866,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 45.0
+			MAX_HEALTH = 65.0
 			#Born in Chaos default: 12
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 6.0
+			ARMOR = 8.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1881,7 +1881,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 4.5
+			ATTACK_DAMAGE = 6.0
 			#Born in Chaos default: 3.6
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1911,7 +1911,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 3.0
+			MAX_HEALTH = 4.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1926,7 +1926,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 0.5
+			ATTACK_DAMAGE = 1.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1956,12 +1956,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 75.0
+			MAX_HEALTH = 100.0
 			#Born in Chaos default: 10
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 5.0
+			ARMOR = 6.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -1971,7 +1971,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 4.5
+			ATTACK_DAMAGE = 6.5
 			#Born in Chaos default: 1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2009,7 +2009,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 45.0
+			MAX_HEALTH = 60.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2024,7 +2024,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 3.0
+			ATTACK_DAMAGE = 5.0
 			#Born in Chaos default: 1.3
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2054,7 +2054,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 6.0
+			MAX_HEALTH = 10.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2069,7 +2069,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 2.0
 			#Born in Chaos default: 0.3
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2104,12 +2104,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 15.0
+			MAX_HEALTH = 24.0
 			#Born in Chaos default: 1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 0.5
+			ARMOR = 1.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2119,7 +2119,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2149,12 +2149,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 35.0
+			MAX_HEALTH = 50.0
 			#Born in Chaos default: 4
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 2.0
+			ARMOR = 3.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2164,7 +2164,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 3.5
+			ATTACK_DAMAGE = 5.0
 			#Born in Chaos default: 1.7
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2204,7 +2204,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 10.0
+			MAX_HEALTH = 20.0
 			#Born in Chaos default: phantom_creeper 0, phantom_creeper_copy 4
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2219,7 +2219,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2249,12 +2249,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 45.0
+			MAX_HEALTH = 55.0
 			#Born in Chaos default: 6
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 3.0
+			ARMOR = 4.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2264,7 +2264,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 4.5
+			ATTACK_DAMAGE = 6.0
 			#Born in Chaos default: 3.6
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2294,7 +2294,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 10.0
+			MAX_HEALTH = 20.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2309,7 +2309,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 0.5
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2339,12 +2339,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 32.5
+			MAX_HEALTH = 45.0
 			#Born in Chaos default: 4
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 2.0
+			ARMOR = 3.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2354,7 +2354,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 0.3
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2382,12 +2382,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 33.0
+			MAX_HEALTH = 45.0
 			#Born in Chaos default: 12
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 6.0
+			ARMOR = 8.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2397,7 +2397,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 6.5
+			ATTACK_DAMAGE = 7.5
 			#Born in Chaos default: 2
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2427,7 +2427,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 12.0
+			MAX_HEALTH = 20.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2442,7 +2442,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.0
+			ATTACK_DAMAGE = 2.0
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2475,7 +2475,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 17.5
+			MAX_HEALTH = 18.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2490,7 +2490,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 2.5
+			ATTACK_DAMAGE = 3.5
 			#Born in Chaos default: 0.5
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2529,12 +2529,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 25.0
+			MAX_HEALTH = 35.0
 			#Born in Chaos default: 3
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 1.5
+			ARMOR = 2.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2544,7 +2544,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 5.0
+			ATTACK_DAMAGE = 6.5
 			#Born in Chaos default: 2
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2574,12 +2574,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 17.5
+			MAX_HEALTH = 28.0
 			#Born in Chaos default: 2
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 1.0
+			ARMOR = 2.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2589,7 +2589,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 2.5
+			ATTACK_DAMAGE = 4.0
 			#Born in Chaos default: 1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2624,12 +2624,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 10.0
+			MAX_HEALTH = 20.0
 			#Born in Chaos default: 2
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 1.0
+			ARMOR = 2.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2639,7 +2639,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2667,12 +2667,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 5.0
+			MAX_HEALTH = 10.0
 			#Born in Chaos default: 1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 0.5
+			ARMOR = 1.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2682,7 +2682,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.0
+			ATTACK_DAMAGE = 2.0
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2712,12 +2712,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 80.0
+			MAX_HEALTH = 110.0
 			#Born in Chaos default: 9
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 4.5
+			ARMOR = 6.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2727,7 +2727,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 3.0
+			ATTACK_DAMAGE = 5.0
 			#Born in Chaos default: 1.2
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2755,12 +2755,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 60.0
+			MAX_HEALTH = 80.0
 			#Born in Chaos default: 4
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 2.0
+			ARMOR = 3.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2770,7 +2770,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2798,12 +2798,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 35.0
+			MAX_HEALTH = 50.0
 			#Born in Chaos default: 4
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 2.0
+			ARMOR = 3.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2813,7 +2813,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 2.0
+			ATTACK_DAMAGE = 3.5
 			#Born in Chaos default: 1.4
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2843,12 +2843,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 12.5
+			MAX_HEALTH = 20.0
 			#Born in Chaos default: 2
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 1.0
+			ARMOR = 2.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2858,7 +2858,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2888,12 +2888,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 25.0
+			MAX_HEALTH = 36.0
 			#Born in Chaos default: skeleton_thrasher 10, skeleton_thrasher_not_despawn 8
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 5.0
+			ARMOR = 6.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2903,7 +2903,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 4.0
+			ATTACK_DAMAGE = 5.5
 			#Born in Chaos default: 4.4
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2933,12 +2933,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 16.0
+			MAX_HEALTH = 24.0
 			#Born in Chaos default: 3
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 1.5
+			ARMOR = 2.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2948,7 +2948,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 0.9
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2976,7 +2976,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 7.5
+			MAX_HEALTH = 10.0
 			#Born in Chaos default: 3
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -2991,7 +2991,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.0
+			ATTACK_DAMAGE = 1.5
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3021,7 +3021,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 7.5
+			MAX_HEALTH = 15.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3036,7 +3036,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3066,12 +3066,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 32.5
+			MAX_HEALTH = 45.0
 			#Born in Chaos default: 5
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 2.5
+			ARMOR = 4.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3081,7 +3081,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 2.5
+			ATTACK_DAMAGE = 4.5
 			#Born in Chaos default: 0.2
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3109,12 +3109,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 30.0
+			MAX_HEALTH = 40.0
 			#Born in Chaos default: 5
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 2.5
+			ARMOR = 4.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3124,7 +3124,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 2.5
+			ATTACK_DAMAGE = 4.5
 			#Born in Chaos default: 0.2
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3154,12 +3154,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 20.0
+			MAX_HEALTH = 28.0
 			#Born in Chaos default: 4
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 2.0
+			ARMOR = 3.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3169,7 +3169,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 2.0
+			ATTACK_DAMAGE = 3.5
 			#Born in Chaos default: 0.1
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3199,12 +3199,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 12.5
+			MAX_HEALTH = 22.0
 			#Born in Chaos default: 14
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 3.0
+			ARMOR = 6.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3214,7 +3214,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 2.0
+			ATTACK_DAMAGE = 3.5
 			#Born in Chaos default: 0.7
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3244,12 +3244,12 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 30.0
+			MAX_HEALTH = 40.0
 			#Born in Chaos default: 2
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ARMOR = 1.0
+			ARMOR = 2.0
 			#Born in Chaos default: 0
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3259,7 +3259,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 3.0
+			ATTACK_DAMAGE = 5.0
 			#Born in Chaos default: 3.6
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3289,7 +3289,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 17.5
+			MAX_HEALTH = 24.0
 			#Born in Chaos default: 4
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3304,7 +3304,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 1.5
+			ATTACK_DAMAGE = 3.0
 			#Born in Chaos default: 0.4
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3334,7 +3334,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 12.5
+			MAX_HEALTH = 22.0
 			#Born in Chaos default: 4
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3349,7 +3349,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 2.0
+			ATTACK_DAMAGE = 3.5
 			#Born in Chaos default: 0.4
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3379,7 +3379,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			MAX_HEALTH = 12.5
+			MAX_HEALTH = 22.0
 			#Born in Chaos default: 4
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3394,7 +3394,7 @@
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
 			# Range: -1.0 ~ 1000000.0
-			ATTACK_DAMAGE = 4.5
+			ATTACK_DAMAGE = 5.0
 			#Born in Chaos default: 0.3
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0
@@ -3422,7 +3422,7 @@
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
 		# Range: -1.0 ~ 1000000.0
-		ARMOR = -1.0
+		ARMOR = 2.0
 		#Born in Chaos default: 0
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
@@ -3446,7 +3446,7 @@
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
 		# Range: -1.0 ~ 1000000.0
-		ARMOR = -1.0
+		ARMOR = 2.0
 		#Born in Chaos default: 5
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
@@ -3470,7 +3470,7 @@
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
 		# Range: -1.0 ~ 1000000.0
-		ARMOR = -1.0
+		ARMOR = 2.0
 		#Born in Chaos default: 5
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
@@ -3494,7 +3494,7 @@
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
 		# Range: -1.0 ~ 1000000.0
-		ARMOR = -1.0
+		ARMOR = 2.0
 		#Born in Chaos default: 5
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
@@ -3518,7 +3518,7 @@
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
 		# Range: -1.0 ~ 1000000.0
-		ARMOR = -1.0
+		ARMOR = 2.0
 		#Born in Chaos default: 5
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
@@ -3542,7 +3542,7 @@
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
 		# Range: -1.0 ~ 1000000.0
-		ARMOR = -1.0
+		ARMOR = 2.0
 		#Born in Chaos default: 0
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
@@ -3566,7 +3566,7 @@
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
 		# Range: -1.0 ~ 1000000.0
-		ARMOR = -1.0
+		ARMOR = 2.0
 		#Born in Chaos default: 1.5
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
@@ -3590,7 +3590,7 @@
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
 		# Range: -1.0 ~ 1000000.0
-		ARMOR = -1.0
+		ARMOR = 2.0
 		#Born in Chaos default: 0.5
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
@@ -3614,7 +3614,7 @@
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
 		# Range: -1.0 ~ 1000000.0
-		ARMOR = -1.0
+		ARMOR = 2.0
 		#Born in Chaos default: 1
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
@@ -3638,7 +3638,7 @@
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
 		# Range: -1.0 ~ 1000000.0
-		ARMOR = -1.0
+		ARMOR = 2.0
 		#Born in Chaos default: 1
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
@@ -3662,7 +3662,7 @@
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
 		# Range: -1.0 ~ 1000000.0
-		ARMOR = -1.0
+		ARMOR = 2.0
 		#Born in Chaos default: 1
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
@@ -3686,7 +3686,7 @@
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
 		# Range: -1.0 ~ 1000000.0
-		ARMOR = -1.0
+		ARMOR = 2.0
 		#Born in Chaos default: 1
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
@@ -3710,7 +3710,7 @@
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
 		# Range: -1.0 ~ 1000000.0
-		ARMOR = -1.0
+		ARMOR = 2.0
 		#Born in Chaos default: 1
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
@@ -3734,7 +3734,7 @@
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
 		# Range: -1.0 ~ 1000000.0
-		ARMOR = -1.0
+		ARMOR = 2.0
 		#Born in Chaos default: 1
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
@@ -3758,7 +3758,7 @@
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0
 		# Range: -1.0 ~ 1000000.0
-		ARMOR = -1.0
+		ARMOR = 2.0
 		#Born in Chaos default: 0.5
 		#-1 keeps Born in Chaos's value
 		# Default: -1.0

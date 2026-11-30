@@ -1,0 +1,13 @@
+name = "Echoes of the Nether (Structures)"
+filename = "echoes_of_the_nether_structures-universal-1.21.1-1.00.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mrqaKR1m/versions/kyCxJB4w/echoes_of_the_nether_structures-universal-1.21.1-1.00.8.jar"
+hash-format = "sha512"
+hash = "6dcd0d65e86dd8914a33c1e7b2b67b73fd4ec8c4ebf502300b6b09621891d65fae41c12abbab6191de8c8bd75cd226a41aec386023e83caddbc914af7c1f5d49"
+
+[update]
+[update.modrinth]
+mod-id = "mrqaKR1m"
+version = "kyCxJB4w"

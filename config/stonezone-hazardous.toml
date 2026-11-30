@@ -6,12 +6,12 @@
 	#        "biomesoplenty:redwood"		COMMENT: exclude redwood from Stone Mod for any module
 	#    ]
 	#
-	blacklist = ["regions_unexplored:.*"]
+	blacklist = ["productivetrees:.*", "regions_unexplored:.*", "chipped:.*", "rechiseled:.*", "deeperdarker:.*"]
 
 [mudtype]
 	#Exclude MudType from all of Modules
 	#	The example is same as StoneType's
-	blacklist = ["regions_unexplored:.*"]
+	blacklist = ["productivetrees:.*", "regions_unexplored:.*", "chipped:.*", "rechiseled:.*", "deeperdarker:.*"]
 
 [entryset]
 	#Exclude EntrySet from the module for All of StoneType or MudType
