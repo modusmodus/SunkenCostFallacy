@@ -345,6 +345,14 @@ file = "config/paxi/datapacks/bat membranes v1.0.16 (MC 1.21-1.21.11).zip"
 hash = "b7390196958180b8aab987bdcf3fa62d48d865f31c9d7e42ce5daf28d351b23e"
 
 [[files]]
+file = "config/paxi/datapacks/disable_complicated_bees_book/data/complicated_bees/advancement/grant_book_on_first.json"
+hash = "001a6cab91fd318e7d76ca59deef22bd117eeee797da8c8d286246f751caaffe"
+
+[[files]]
+file = "config/paxi/datapacks/disable_complicated_bees_book/pack.mcmeta"
+hash = "73045f689513d5d0be238f94571d52a46bd8d30f15ea41358065889dfe9c8203"
+
+[[files]]
 file = "config/paxi/datapacks/ender chest always drops v1.0.7 (MC 1.21-1.21.11).zip"
 hash = "fe4eed626016185edd118bc7592612a4595275aeca101bf5770adea624de668e"
 
@@ -711,7 +719,7 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
+hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
@@ -836,6 +844,11 @@ metafile = true
 [[files]]
 file = "mods/cable-facades.pw.toml"
 hash = "24b1ae1c84f5d788dd48f3611c75f002af25ea6470d14ab83391a979879c5842"
+metafile = true
+
+[[files]]
+file = "mods/caelus.pw.toml"
+hash = "992b0dca9683f225fc774d779762d18a009f2d82b9d051e7c0b55a33a95d9238"
 metafile = true
 
 [[files]]
@@ -982,7 +995,7 @@ metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
+hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
@@ -1053,6 +1066,11 @@ metafile = true
 [[files]]
 file = "mods/echoes-of-the-nether-structures.pw.toml"
 hash = "0c08da47c0de793f6c2f11f707f2d4fa97b39bbabaacba8a530a4f4af782cc22"
+metafile = true
+
+[[files]]
+file = "mods/elytra-slot.pw.toml"
+hash = "9e2b351f3cabb1252259f5383e6f2fec3e3d90534dbecddef4ed183eba42f35a"
 metafile = true
 
 [[files]]
@@ -1489,6 +1507,11 @@ hash = "f978224776c543bba4eda79ab3352f00b9eafd72e24167474775e2c130527313"
 metafile = true
 
 [[files]]
+file = "mods/more-relics.pw.toml"
+hash = "c1504cefff3aa7d26c1f6a8094dd77300388131b177384da4108259c27da632a"
+metafile = true
+
+[[files]]
 file = "mods/morph-o-tool.pw.toml"
 hash = "fa016a32853dc3a277090576e5271200713a937a174cc80c6fa17f097295bbf2"
 metafile = true
@@ -1673,7 +1696,7 @@ metafile = true
 
 [[files]]
 file = "mods/relics-mod.pw.toml"
-hash = "a219f7f5b5c2b8615fc7b94d8b0075a0e5c37a6d79fa10eff72effa215c49fc8"
+hash = "4e7957a021038ebf5a82186e96a173479bfb91b87a369db382d5957007fb9cfd"
 metafile = true
 
 [[files]]
@@ -1758,7 +1781,7 @@ metafile = true
 
 [[files]]
 file = "mods/shatterbyte-lib.pw.toml"
-hash = "8f6cfad3e81dd742e0e8a633f3d272c414c422be16f03dc8edea8e210b962d68"
+hash = "3a181c58191972f82c8d5b4f364d206da330acccc0fc4d3a4706d791e3cff7b1"
 metafile = true
 
 [[files]]
