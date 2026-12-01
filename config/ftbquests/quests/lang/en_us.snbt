@@ -7,7 +7,6 @@
 	chapter.0AB4F9AED808DE48.title: "Modular Routers"
 	chapter.12AD9789D962B179.title: "Apothic Enchanting"
 	chapter.13B172FA69904D9F.title: "Deeper and Darker"
-	chapter.18A429E7F56AF5A9.title: "Bounty Board"
 	chapter.193F91842D2ED7D9.title: "Industrial Foregoing"
 	chapter.1BE666F01EFFC00D.title: "Tips and Tricks"
 	chapter.1DB294A8F8686321.title: "Basic Storage"
@@ -22,7 +21,7 @@
 	chapter.3240E735E45E643E.title: "EnderIO"
 	chapter.35D8BCC98CBC00EE.title: "Mowzie's Mobs"
 	chapter.3DEB33F78398EAD6.chapter_subtitle: ["And LaserIO"]
-	chapter.3DEB33F78398EAD6.title: "Transport/Wiring"
+	chapter.3DEB33F78398EAD6.title: "Psi / Laser / Ult Trnsprt"
 	chapter.3E684781B2F2A0C7.title: "Genetics  Apiculture"
 	chapter.415BA265E2C00859.title: "Getting Started"
 	chapter.48410B67C276ED1F.title: "The Bumblezone"
@@ -36,8 +35,6 @@
 	chapter.61F4FCD929EE04DC.title: "Apotheosis"
 	chapter.70FFEE37C7ABD690.title: "Applied Energistics 2"
 	chapter.76051502AE7EC000.title: "LaserIO  Psi"
-	chapter.771F63EE72483C52.title: "Mowzie's Mobs"
-	chapter.7A1B2C3D4E5F0001.title: "Ultimate Transport"
 	chapter_group.02FE661031A105D8.title: "Magic"
 	chapter_group.07A79347BA55DCA4.title: "Misc"
 	chapter_group.129B0A096F43E312.title: "Apotheosis"
@@ -60,11 +57,8 @@
 	image.19CEBCD4A8FE4043.title: "Fluid Extractor"
 	image.1EABF477A6F2A861.title: "Quantum Boots"
 	image.1FA8EE2AED5259B7.title: "Quantum Helmet"
-	image.248682CE04563D3C.title: "Sigil of Supremacy"
-	image.31DE57F5B0BBC084.title: "Your Highness"
 	image.3DF44B1DFC698664.title: "Fluid Extractor"
 	image.403D2DCBE805F6E1.title: "Quantum Chestplate"
-	image.4759F09F68CA81DC.title: "Honitel"
 	image.53E318CFB3DAA807.title: "Pilpoh's Productive Trees Guide"
 	image.5487C53BAD8FD379.title: "Block Placer"
 	image.698F6F7DC19C1C12.title: "Quantum Leggings"
@@ -233,13 +227,6 @@
 	quest.0741FABE57CA1A7D.quest_desc: ["&9Hippocamtus&r are powerful Sea Horse warriors who guard &9Acropolis&r. \\n\\nThey wear lots of Armor and hold a Spear and Shield. \\n\\nThey have 85 &4Hearts&r and 18 Armor Points. \\n\\nTheir Shield will protect from Damage and their Spear will be used to Kill you. They can swing, stab, and even do a special move on you. This move will lock you into place where the &9Hippocamtus&r will repeatedly stab you. \\n\\nLike the &9Cindaria&r, these will Drop &9Lacrima&r."]
 	quest.0741FABE57CA1A7D.title: "&9Hippocamtus"
 	quest.07E5B0BF7D8E055A.quest_subtitle: "+30% Evasion Chance"
-	quest.07E6282675E7C3BC.quest_desc: [
-		"&7• &fLocation:&7 Savanna &6Umvuthana Groves&7 (track with the &6Eye of Sun&7)."
-		"&7• &fMechanic:&7 Calls down solar beams, supernovas, and masked Umvuthana followers—stay mobile and clear his healing minions."
-		"&7• &fRewards:&7 Drops the &6Sol Visage&7 mask, letting you summon allied Umvuthana followers and solar flares."
-	]
-	quest.07E6282675E7C3BC.quest_subtitle: "Savanna groves — solar beams and Umvuthana masks"
-	quest.07E6282675E7C3BC.title: "Umvuthi, the Sunbird"
 	quest.0813CEDCC201216A.quest_subtitle: "Kapok + Old Fustic"
 	quest.08245411AFDB63DB.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks.\\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission.\\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
 	quest.083D458032F0325C.quest_desc: ["The &bME Export Bus&f periodically spits items in its whitelist filter out to whatever external storage the bus is facing. Unlike the Import Bus, the Export Bus cannot work without being filtered."]
@@ -252,10 +239,7 @@
 	quest.0893EFCAC7031FEA.quest_subtitle: "Have your Cake and Eat it too"
 	quest.0894EB1F3FCFCECA.quest_desc: ["&3Draugrs&r are similar to &5Deeplings&r as they have rankings. The &3Draugr&r rankings are: &3Draugr&r, &3Royal Draugr&r, and &3Elite Draugr&r. \\n\\nNormal &3Draugr&r have 14 &4Hearts&r and carry Black Steel Swords and Axes. These drop Rotten Flesh, Bones, and rarely Black Steel Nuggets. \\n\\nNext in line are &3Royal Draugr&r. These have 15 &4Hearts&r and carry Black Steel Targes along with the Swords and Axes. They drop the same Items as normal &3Draugrs&r. \\n\\nLast is the &3Elite Draugr&r. These switch between Black Steel Swords and Crossbows, depending on how far you are from them. They have 16 &4Hearts&r and drop, of course, the same loot!"]
 	quest.0894EB1F3FCFCECA.title: "&3Draugrs"
-	quest.08B60D8A25008CCC.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks. \\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission. \\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
 	quest.08C6B7D2DAE87222.quest_subtitle: "Oak + Birch"
-	quest.08D1CC753F6B4283.quest_desc: ["The Elder Guardian was considered a third Boss for Minecraft before the Warden, but I consider him a Miniboss. \\n\\nThe Elder Guardians spawn in Ocean Monuments. Three of them spawn there and will inflict Mining Fatigue on anyone nearby. \\n\\nIf you want the treasures of the Ocean Monument, you'll need to find and kill them! (Tip: I've always found 1 in the top Room, 1 on the far left, and 1 on the far right!) \\n\\nThey have 80 Hearts and attack like normal Guardians, Lasers and Thorns! \\n\\nOn death they will drop: Sponges, Prismarine, and their lunch..."]
-	quest.08D1CC753F6B4283.title: "Kill A Elder Guardian"
 	quest.08DB91D079C5B715.quest_subtitle: "Red Maple + Mahogany"
 	quest.0910C28A609ECBC1.quest_desc: ["The &6Honey Compass&r is a very useful tool added by &6&lBumblezone&r. \\n\\nYou can craft one or trade for it. \\n\\nYou can Shift Right Click a &eBeehive&r to track that &eHive&r (including &lProductive Beehives&r) or Right Click the Air to locate a Cell Maze."]
 	quest.0910C28A609ECBC1.title: "&6Honey Compass"
@@ -272,8 +256,6 @@
 	quest.099C2A9B9CA138F8.quest_desc: ["&6Mythics&r are some of the greatest we can get! \\n\\n&6Mythics&r are found only in &lWorld Tier: &6Summit&r and in &lWorld Tier: &4Pinnacle&r, where they are most common. \\n\\n&6Godforged Pearls&r are made from using &6Mythic&r &eItems&r in a &c&lSalvaging Table&r."]
 	quest.099C2A9B9CA138F8.quest_subtitle: "&6Mythic"
 	quest.099C2A9B9CA138F8.title: "&6Godforged Pearl"
-	quest.09C82CDDA800D8C9.quest_desc: ["The Wither is the second Minecraft Boss, this one being more elective. \\n\\nYou'll have to build the Wither to spawn him in. Using 4 Soul Sand in a T shape and placing 3 Wither Skeleton Skulls on top will spawn him in! \\n\\nHe has 300 Hearts and will fly around shooting Wither Skulls at Players or Mobs. \\n\\nWhen taken to half Health he will gain a shield against Projectiles and will need to be killed with a Sword or Axe. \\n\\nOnce you kill him he'll drop: Nether Star, chance at a Withering Soul, and a ton of Corail Items."]
-	quest.09C82CDDA800D8C9.title: "Kill The Wither"
 	quest.09E25B1CD6CABD5A.quest_desc: ["This upgrade makes the Router similar to a Framed Block. \\n\\nSneak Right Click a Block to change the Routers appearance to it. \\n\\nJust don't lose it!"]
 	quest.09F43EB79DDBD127.quest_desc: [
 		"The Quantum Data Entangler allows items to be stored in multiple dimensions, effectively multiplying crafting storage in a Quantum Computer Multiblock by 6. For example, a 256M quantum crafting storage will now give 1.5G Crafting Storage."
@@ -349,7 +331,6 @@
 	quest.0C8180524757B238.title: "&7Floaters"
 	quest.0C856BBB1679A7DD.quest_desc: ["On this page, you'll find some useful items and info to help you on your journey!"]
 	quest.0C856BBB1679A7DD.quest_subtitle: "And Other Useful Items!"
-	quest.0C93D7A607AB8B83.quest_desc: ["To claim chunks, open up your map using &6M&r, then click the &aClaimed Chunks&r icon in the top left.\\n\\nTo claim a chunk, left click and drag to claim.\\n\\nTo force load a chunk, shift-left click the chunk. If done properly, you'll see lines across the chunk."]
 	quest.0C9C5639D76FDF65.quest_desc: ["Save 12 &6B&8e&6e&8s&r by reattaching their Stinger. \\n\\nWhen a &6B&8e&6e&8s&r hits a Mob or even you they will lose their Stinger which will give them a Fatal Poison. \\n\\nIf you Right Click them with a Stinger you can reattach it and save them!"]
 	quest.0CD04A00529FE1C9.quest_desc: ["The Copper Chest can be made but is not needed to make an Iron Chest, it can be used if you want to save some Iron though."]
 	quest.0CD04A00529FE1C9.title: "&6Copper Chest"
@@ -389,8 +370,6 @@
 		"{image:atm:textures/questpics/cataclysm/cataclysm_amethyst.png width:200 height:100 align:center}"
 	]
 	quest.0E1BC2AE1BE0BDFA.title: "&2Amethyst Nest"
-	quest.0E20A9B79D1C6637.quest_desc: ["The Warden is a boss added in 1.20. \\n\\nHe spawns by having 3 naturally spawning Sculk Shriekers going off in a row, or any Shriekers going off after a first Warden has spawned. \\n\\nHe is the most powerful Mob added by Minecraft, with 500 Hearts and over 20 Hearts damage with his attacks. \\n\\nHis attacks include hitting you and Sonar Blasts for those farther. \\n\\nHis only weakness is being blind, but like daredevil it just made his other senses much stronger! If you are close he can smell you and careful with making noise! \\n\\nIf you somehow kill him he will drop: Sculk Catalysts, Warden Carapace, and Heart of the Deep."]
-	quest.0E20A9B79D1C6637.title: "Kill The Warden"
 	quest.0E32DB6B8E023764.quest_desc: ["&6&lProductive Bees&r? What are you doing here? \\n\\nSometimes along the &6&lHive Walls&r or &6&lPillars&r you may find deposits of Combs from &l&6Productive Bees&r! \\n\\nKinda like mining Ores in the &2Overworld&r."]
 	quest.0E32DB6B8E023764.title: "Cross-Over?"
 	quest.0E4DA8EE961D443F.quest_subtitle: "Sycamore + Sugar Maple"
@@ -412,9 +391,6 @@
 	quest.0F3A0A4DC18E5E55.quest_desc: ["&aEterna&r sets the &5Enchantment Level&r which determines what &5Enchantments&r you can or will get! \\n\\nIt's default is &a0&r and max is determined by your &lWorld Tier&r.\\n\\n&a30&r on &9&lHaven&r.\\n&a45&r on &2&lFrontier&r.\\n&a60&r on &e&lAscent&r.\\n&a75&r on &6&lSummit&r.\\n&a100&r on &4&lPinnacle&r.\\n\\nCheck out the Apotheosis Gear chapter or the linked quests in this chapter to learn more about &lWorld Tiers&r!\\n\\nAlmost all &7Bookshelves&r will give &aEterna&r but each has max they can set it to."]
 	quest.0F3A0A4DC18E5E55.title: "&aEterna"
 	quest.0F5549B02D1B383B.quest_desc: ["Kill 16 Cave Spiders. \\n\\nDon't worry there is plenty of things from &6&lBumblezone&r to help with Poison."]
-	quest.0F55D0B4D5094EDB.quest_desc: ["While making a lot of the questlines for ATM7, the Trader Villager thought it'd be funny to constantly push me around in the quest screen.\\n\\n\"Take them out. All of them.\"\\n\\n- AlfredGG \\n\\n\"I second this!\" \\n\\n- Toshiba"]
-	quest.0F55D0B4D5094EDB.quest_subtitle: "\"This is Personal\" - AlfredGG"
-	quest.0F55D0B4D5094EDB.title: "Kill The Trader Villager and His Annoying Llamas"
 	quest.0F8F0F7880235BA2.quest_desc: [
 		"&cThe Soul BlackSmith&r resides in the Nether&r. Don't overlook it thinking it is a Bastion, it's much worse. \\n\\nYou can find Gold, Blackstone, and Netherite here. \\n\\nThe only hostile Mobs that spawn here is the boss... the &c&lNetherite Monstrosity&r!"
 		"{image:atm:textures/questpics/cataclysm/cataclysm_blacksmith.png width:200 height:100 align:center}"
@@ -548,13 +524,6 @@
 	quest.1710B3D05215A71E.title: "P2P Tunnels"
 	quest.1744E700CF742CE2.quest_desc: ["&5The Coralssus&r works as a Guard and Steed for the &5Sunken City&r. \\n\\nThey can be ridden by &5Deeplings&r to move quicker and attack together! \\n\\nThey have 160 &4Hearts&r and basic attacks . Its attacks are just smacking and throwing you. \\n\\nWhen killed it'll drop Coral Chunks which can be used to make the &5Abyssal Sacrifice&r."]
 	quest.1744E700CF742CE2.title: "&5Coralssus&r"
-	quest.1758227BEA8F2966.quest_desc: [
-		"&7• &fLocation:&7 Deep underground &7Wrought Chambers&7 (track with the &eEye of Wrought&7)."
-		"&7• &fMechanic:&7 Invulnerable from the front—bait his vertical overhead slam until his &6Axe of a Thousand Metals&7 gets stuck in the floor, then strike the glowing weak spot on his back."
-		"&7• &fRewards:&7 Drops the unbreakable &6Axe of a Thousand Metals&7 and &6Wrought Helm&7."
-	]
-	quest.1758227BEA8F2966.quest_subtitle: "Underground Wrought Chamber — strike his exposed back"
-	quest.1758227BEA8F2966.title: "Ferrous Wroughtnaut"
 	quest.177396B9C4F9B3E2.quest_desc: ["Why wait? Oh you have valid reasons for waiting? Like items that might despawn. Huh wasn't thinking about those. \\n\\nWith Pickup Delay Augment the Vacuum Module will wait 10 ticks with every Augment in it to pick up dropped items! "]
 	quest.17CA9D80D8EC3EF7.quest_desc: [
 		"&4&lThe Harbinger&r takes a lot of inspiration from what powers him, the Nether Star. \\n\\nHe has 4,680 &4Hearts&r and will attack every Mob and Player he sees that doesn't spawn in the &4Ancient Factory&r. \\n\\nHe will fly around and even charge at you. Like &0The Wither&r, &l&4The Harbringer&r will break almost every Block in its path. \\n\\nTo attack he can shoot &4Wither Missiles&r at you which can give you &0Wither Effect&r or shoot &4Wither Howitzers&r from his back which will shoot off in every direction. \\n\\nHe also has &4Lasers&r he can shoot you with, &4Laser Gatlings&r, and a &4big mouth beam&r. \\n\\nHe has a big weakness, like the other living machines, he is weak to the &4EMPs&r! If you use them on him, he will be stun locked, unable to move or fight for a few seconds."
@@ -564,15 +533,6 @@
 	quest.17DC77F7F8C68AE6.quest_desc: ["Trash Cans act as a way to destroy unwanted items, liquid, and power."]
 	quest.17DC77F7F8C68AE6.quest_subtitle: "Getting Rid of The Excess"
 	quest.17DC77F7F8C68AE6.title: "Trash Cans"
-	quest.17E1352F471C266A.quest_desc: [
-		"&6&lMowzie's Mobs&r adds five distinctive mid-to-late-game bosses with timing, parry, and puzzle mechanics rather than pure stat checks."
-		""
-		"&7• &fLocator Eyes (Mowzie's Cataclysm):&7 Craft dedicated &bCataclysm-style Eyes&7 (&eEye of Wrought&7, &bEye of Frost&7, &6Eye of Sun&7, &dEye of Sculptor&7) in &6EMI&7 to track down each boss arena without wandering blindly."
-		"&7• &fRepeatable Arenas:&7 Boss chambers automatically reset after 48 hours of inactivity so everyone on the server can earn their drops."
-	]
-	quest.17E1352F471C266A.quest_subtitle: "Skill-based boss encounters and Cataclysm locator eyes"
-	quest.17E1352F471C266A.title: "Mowzie's Mobs"
-	quest.17F3AC15ADCFB175.title: "&l&9The End Bounty:&r&e Endermen"
 	quest.1815661333016983.quest_subtitle: "Date Palm + Black Cherry"
 	quest.1823CC81D613892B.quest_desc: ["The Mob Slaughter Factory &ldeletes&r mobs in its working area, and converts that mob into &#FF69B4Pink Slime&r and &6Liquid Meat&r.\\n\\nPassive Mobs -> More &#FF69B4Pink Slime&r\\nHostile Mobs -> More &6Meat&r\\n\\nThis machine supports Range Addons."]
 	quest.1827DEEA2DF1B144.quest_desc: ["Welcome to the Food and Farming chapter!\\n\\nHere, you'll find different ways for you to grow and make food!"]
@@ -733,10 +693,7 @@
 	quest.1F114EB0AAB86DB4.quest_subtitle: "The Villager has more than one way to Spawn"
 	quest.1F114EB0AAB86DB4.title: "Purchasing Farm Supplies"
 	quest.1F146FE1002643B2.quest_subtitle: "Brazilwood + Rose Gum"
-	quest.1F18B64C84C8809D.title: "&l&9Overworld Bounty:&r&e Spiders"
 	quest.1F1B4948FCC14BB4.quest_subtitle: "Silver Fir + Spruce"
-	quest.1F31EBF49079F9D3.quest_desc: ["Overhauled Creepers gives us many different varients of Creepers for different Biomes. \\n\\nEach have different drops and even some are friendly! \\n\\nAll are afraid of cats though..."]
-	quest.1F31EBF49079F9D3.title: "Overhauled Creepers"
 	quest.1F66CDC9799B5DEC.quest_desc: ["I found myself annoyed at being unable to rotate &bIndustrial Foregoing&r Machines with most Wrenches. To help with this, I have compiled a list of all the wrenches that I can find that are capable of rotating &bIF&r machines. These were tested primarily on the Laser Drill, so the results will focus primarily on that. Some wrenches might not work with other machines.\\n\\nClick the task in this quest to view all valid Wrenches for this quest."]
 	quest.1F748ACA3976A92F.quest_desc: ["This gate only exists to allow for either the Seashelf or Hellshelf path to be taken while also forcing the Frontier World Tier quest from Apotheosis Gear."]
 	quest.1F748ACA3976A92F.title: "A Gate"
@@ -814,7 +771,6 @@
 	quest.22C4318523A43B49.quest_subtitle: "[Linux user joke goes here]"
 	quest.22C4318523A43B49.title: "Terminals"
 	quest.22E57BF23B9BA2C5.quest_desc: ["&6&lApotheosis&r is now integrated with &aGateways&r.\\n\\nThere are &aGateways&r based on each &lWorld Tier&r (except &l&9Haven&r), providing waves of monsters and &4Invaders&r. These &aGateways&r may only be used within their respective &lWorld Tier&r. Once you beat the final wave, you get a variety of rewards, useful for finishing their respective &lWorld Tier&r.\\n\\nUnlike other &aGateways&r, you have a total of 3 lives to work with."]
-	quest.230582AAFC0A1632.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks.\\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission.\\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
 	quest.233C7CAA573D6045.quest_desc: ["Modules determine the action the Router preforms.\\n\\nThey can make it so your Router pulls items from Chests, or put items into chests, or even both! And much more!\\n\\nModules go into the Router themselves and multiple can be installed.\\n\\nFiltering and Upgrades go into the Modules themselves."]
 	quest.233C7CAA573D6045.title: "&lModules"
 	quest.234DC1702333EB18.quest_desc: ["The &dAEInfinityBooster&f add-on provides two bespoke wireless boosters allowing for infinite connectivity range, with optional cross-dimensional support."]
@@ -969,7 +925,6 @@
 		"{image:atm:textures/questpics/bumblezone/bumble_constructs.png width:200 height:100 align:center}"
 	]
 	quest.2AD13B965611DC86.title: "&7&lHowling Constructs"
-	quest.2B05A29C62676EB2.title: "&l&9Overworld Bounty:&r&e Zombies"
 	quest.2B115519A21F9CB7.quest_desc: [
 		"The &d&lEnder Guardian&r is a hulking beast of Endstone, &dPurpur&r, and &5Obsidian&r that waits within the &dVoid Altar&r. \\nIt has 6,660 &4Hearts&r and careful not to get too close or you might be sucked closer to him! \\n\\nHe has a ton of attacks and abilities, one being a very simple punch for those who are too close to his personal space, or a slam which will knock you back. \\n\\nIf you are farther from him, he might close the gap by charging and knocking into you. Or he might stomp and produce &dVoid Runes&r to hit you! He can also send &dShulker Balls&r in a row. \\n\\nAlso remember when I said he can suck you closer to him? Yeah he does that with a thing called a &dVoid Typhon&r, which he can also summon at your Feet to get you stuck. After you are there for too long, it will explode, most likely damaging you in the process. \\n\\nWhen you get him to half &4Health&r, his Mask will break revealing his true Head! In anger he will destroy the floor of the arena taking you both to the lower level. \\n\\nNow he will suck you in more, send more &dVoid Runes&r after you, and attack faster and stronger!"
 		"{image:atm:textures/questpics/cataclysm/cataclysm_guardiuan.png width:100 height:100 align:center}"
@@ -986,8 +941,6 @@
 	quest.2BB5769119BA2472.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks. \\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission. \\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
 	quest.2BCB788924BBD849.quest_desc: ["My personal favorite and one of the most powerful. \\n\\nThe &bIncinerator&r can be used just like a normal Sword and Enchanted like one! \\nBut when Holding Right Click it does something no normal Sword does. When you Hold and let go of Right Click for a few seconds, massive flames will strike out of the ground in the direction you are looking at, then they will explode. \\n\\nIt is also massive, which not just looks cool, but also gives better Range!"]
 	quest.2BCB788924BBD849.title: "&bThe Incinerator"
-	quest.2BD077EFE77B8EBB.quest_desc: ["Zombies have different varients that spawn in other Biomes. \\n\\nHusks- spawn in Deserts. \\nDrowned- spawn Underwater. \\nGelid- spawn in Cold Biomes. \\nThickets- spawn in Jungles."]
-	quest.2BD077EFE77B8EBB.title: "Zombie Variants"
 	quest.2C04B3BA507D5673.quest_desc: ["&bPatterns&f are what hold an encoded recipe to be fulfilled by a Pattern Provider. To encode a recipe onto a Pattern, the &bME Pattern Encoding Terminal&f must be used.\\n\\nPatterns can be set to hold either a regular &ecrafting&f recipe, which will require the use of a &eMolecular Assembler&f on the face of its Provider, or a more general '&eprocessing&f' recipe, wherein any input items can be sent out by the provider into some other machine block or specialised processing plant."]
 	quest.2C04B3BA507D5673.title: "Patterns"
 	quest.2C0984E03F308959.quest_subtitle: "Pink Ipe + Luck"
@@ -1095,7 +1048,6 @@
 	quest.3347CB6478F486C6.quest_subtitle: "Cell Workbench Wherever You Go"
 	quest.33532408B21A5378.quest_desc: ["The Pitiful Generator generates a small amount of FE using burnable fuels like Coal."]
 	quest.3365017C9B24C0A9.quest_desc: ["Use Bows or Crossbows to shoot 32 Stingers. \\n\\nYes, you can do that!"]
-	quest.3371F9248D403664.title: "&l&cThe Nether Bounty:&r&e Wither Skeletons"
 	quest.33816AF0E699F19F.quest_desc: ["This block will drain FE from any charged item."]
 	quest.33882172DA8021F6.quest_desc: ["Keeps the player's inventory stacked up from items inside the Backpack."]
 	quest.339384ADC9CDB944.title: "Knowing"
@@ -1240,8 +1192,6 @@
 	quest.37E556B4A730E5AA.quest_subtitle: "Why is my Eterna capped to 30?"
 	quest.37E556B4A730E5AA.title: "The &2&lFrontier&r Calls"
 	quest.37F2BE3C2BAF7C2D.quest_desc: ["Tags are an essential part of Minecraft. \\n\\nFor all who don't know they work as an organization tool to help choose similar items for the same task. Like Crafting Table being made with any Planks or Trees being Chopped down fastest with any Axe. \\n\\nTo filter by Tag put an item in, then select the tag from the groups. Like Iron Ore for Ores."]
-	quest.3813F5C1760C3A79.quest_desc: ["Piglin Brutes being here might cause controversy but I consider them Minibosses. \\n\\nThey spawn in Bastions with regular Piglins but these are Hostile not Neutral. Personally I hate that, especially since if you hit them all Piglins will turn Hostile on you. \\n\\nThey have 50 Hearts and a Golden Axe to hit you. Usually Golden Axes barely do any damage, but when they use it, it is god tier somehow! \\n\\nThey drop nothing and act more like an obstacle for Bastions!"]
-	quest.3813F5C1760C3A79.title: "Kill A Piglin Brute"
 	quest.38954551309F42A7.quest_desc: ["Sender Module MK2 works similar to MK1 but with less restrictions. \\n\\nMK2 doesn't need direct line of sight or to be on same XYZ axis. \\n\\nWill have to be in the same Dimension though, unless you have..."]
 	quest.38956DC28E317DEF.quest_desc: ["The &dSigil of Rebirth&r is Fuel for all the &l&9Reforging Tables&r. \\n\\nThey still need the other Material, and obviously the Item it'll change to work though... \\n\\nAtleast they're relatively easier to Craft!"]
 	quest.38956DC28E317DEF.title: "&dSigil of Rebirth"
@@ -1285,6 +1235,7 @@
 		"{image:atm:textures/questpics/bumblezone/bumble_red2.png width:200 height:100 align:center}"
 	]
 	quest.3B7BB08D6AA2E7FE.title: "&cRed Sempiternal Sanctum&r"
+	quest.3B9BC6A595232EB9.title: "Lost Tome?"
 	quest.3B9E6FBEDABA4F7E.quest_desc: [
 		"Deep within the &6&lHive Walls&r you may find a &6Honey&r Cave! \\n\\nHere you can find &6Honey Fluid&r, &5Honey Crystals&r, Brood Blocks, and even Beehemoths! \\n\\nEverything &6Honey&r related. "
 		"{image:atm:textures/questpics/bumblezone/bumble_cave.png width:200 height:100 align:center}"
@@ -1402,9 +1353,6 @@
 	quest.418E57E34FFC19E1.quest_subtitle: "Void Miner"
 	quest.418E57E34FFC19E1.title: "Laser Drill"
 	quest.419C808FE10DB496.quest_subtitle: "Balsa + Wenge"
-	quest.41C0948CD9D50322.quest_desc: ["Here you'll find all of the rewards you can get by slaying enemies."]
-	quest.41C0948CD9D50322.quest_subtitle: "Killing All The Things"
-	quest.41C0948CD9D50322.title: "Bounty Board"
 	quest.41D539DA3B3EC287.quest_desc: [
 		"Goliath is underestimating this &6Honey&r Fountain. Think more massive or huge! \\n\\nThe Goliath &6Honey&r Fountain is a gigantic structure with an Oceans worth of &6Liquid Honey&r in it. \\n\\nYou can even wander within it to find a ton of &6Honey Crystals&r and &5Amethyst&r."
 		"{image:atm:textures/questpics/bumblezone/bumble_goliath.png width:200 height:100 align:center}"
@@ -1419,7 +1367,6 @@
 	quest.427C3AFC0FF131CD.title: "Fluids"
 	quest.4281BCDCE233F65B.quest_desc: ["These can be found in chests inside Ancient Cities."]
 	quest.4281BCDCE233F65B.quest_subtitle: "Ancient City Chests"
-	quest.42822B1E8A53D051.title: "&l&9Overworld Bounty:&r&e Skeletons"
 	quest.42CB494F72FA1FD1.quest_desc: ["Craft 6 &eBeehives&r or &eBeenests&r. This includes &l&6Productive Bee's&r &eHives&r as well!"]
 	quest.43021923E220CF68.quest_desc: ["To till Dirt into Farmland you'll need a Hoe."]
 	quest.43021923E220CF68.quest_subtitle: "Wait until you get Machines for this..."
@@ -1871,8 +1818,6 @@
 	]
 	quest.56DE217FEAE3F036.quest_subtitle: "Looking at you, Mekanism"
 	quest.56DE217FEAE3F036.title: "Specific Sided Patterns: The Advanced Pattern Provider"
-	quest.570223A03231DF8C.quest_desc: ["Overhauled Endermen is a similar Mod to Overhauled Creepers! Just with Endermen of course! \\n\\nYou'll find all these Endermen in all different Biomes and each are unique in their own ways! Some have different attacks, some drop different Pearls, and they all look different!"]
-	quest.570223A03231DF8C.title: "Overhauled Endermen"
 	quest.571CC5558B87377D.quest_desc: [
 		"The Crystal Cannon is a very fun and dangerous Weapon added from &6&lBumblezone&r! \\n\\nBut like all Cannons, it is best to practice. The Cannon Range is made for that! \\n\\nThere you will find plenty of Cannons, &5Crystals&r, and Targets to hit! Then you can take the rewards for hitting the Target Blocks."
 		"{image:atm:textures/questpics/bumblezone/bumble_range.png width:200 height:100 align:center}"
@@ -1929,8 +1874,6 @@
 	quest.5A1DCD6C7F712A78.title: "Neptunium Fishing Rod"
 	quest.5A84A64CB3D3E6F5.quest_subtitle: "White Willow + Oak/Birch/Silver Lime"
 	quest.5AA3E5DFECB4AC4D.quest_desc: ["Naturally, AE2 provides its own way to dramatically speed up crystal growth.\\n\\nPlace these around your Budding Crystals, give them some power, and watch your crystals grow!"]
-	quest.5AC1BE754210429E.quest_desc: ["If you want to create a team for you and your friends, use the command &a/ftbteams party create (name of team)&r to create the team!"]
-	quest.5AC497F76A086A5C.title: "&l&9Overworld Bounty:&r&e Witches"
 	quest.5B0FF8E0B58A4150.quest_subtitle: "Walnut + Wild Cherry"
 	quest.5B114CE7192A0549.quest_subtitle: "Beech + Birch"
 	quest.5B4397D4EC23E702.quest_desc: [
@@ -2064,7 +2007,6 @@
 		"{image:atm:textures/questpics/bumblezone/bumble_cluster.png width:200 height:100 align:center}"
 	]
 	quest.613AC4DF39E5621D.title: "Gazebuzz Cluster"
-	quest.6141DE779232C8AA.title: "&l&cThe Nether Bounty:&r&e Blazes"
 	quest.6144202A97C6CD1C.quest_desc: ["The &bQuartz Cutting Knife&f, like the wrench, comes in both nether and certus quartz flavours and is a useful crafting tool to have on hand.\\n\\nCables can also be separated without needing to be coloured by attaching a &bCable Anchor&f between them, crafted using this knife and craftable up to 50 times with the same knife before it breaks.\\n\\nCable Anchors can also be used to craft &bCable Facades&f, allowing you to disguise cables within walls by covering them with the face of an arbitrary block. While facade recipes are hidden in JEI, you can still craft them by taking any regular block and surrounding it with 4 cable anchors in the crafting grid.\\n\\nAside from crafting anchors, the cutting knife also has another use: right-clicking with the knife will open a small GUI that allows you to craft &bInscriber Name Presses&f. When given a name, these presses can be used inside of an Inscriber to rename any input item with the name of the press. Two of these presses can be concatenated in the inscriber to rename the item to the name of the top press, followed by the bottom one."]
 	quest.6144202A97C6CD1C.quest_subtitle: "Under the knife"
 	quest.6144202A97C6CD1C.title: "Cable Anchor"
@@ -2096,13 +2038,6 @@
 	]
 	quest.61890115E255C54F.quest_subtitle: "Wrench connections  reusable wall facades"
 	quest.61890115E255C54F.title: "Clean Wiring  Facades"
-	quest.619D8D105367F238.quest_desc: [
-		"&7• &fLocation:&7 Snowy biomes (track with the &bEye of Frost&7)."
-		"&7• &fMechanic:&7 Sleeps guarding an &bIce Crystal&7—watch for his ice breath and ground slams, and bait his lunge into terrain to stun him."
-		"&7• &fRewards:&7 Drops the &bIce Crystal&7, letting you channel freezing beams on demand."
-	]
-	quest.619D8D105367F238.quest_subtitle: "Snowy tundra — claim the Ice Crystal"
-	quest.619D8D105367F238.title: "Frostmaw"
 	quest.61A8FAEC4FF18449.quest_desc: ["These can be used to charge items in your inventory, or can be used to increase the overall power capacity of an &7Ender Network&r channel."]
 	quest.61DCECE1FC38E151.title: "Reactor (Nitro)"
 	quest.62089E9E6D596DA7.quest_desc: ["&3The &bImmolator&r is an &3Annihilator&r upgraded with an &bIgnitium Ingot&r within the &4Mechanical Fusion Anvil&r. \\n\\nThese do more Damage to Mobs with &bBlazing Brand&r afflicted on them, so &bBlazing Grips&r work pretty well with it! \\n\\nIf you have &3The &bImmolator&r in each Hand, you can Hold right Click to summon a &bFlame Strike&r beneath you. This will Damage all Mobs in it and explode when done as a final farewell!"]
@@ -2182,8 +2117,6 @@
 		"{image:atm:textures/questpics/bumblezone/bumble_canyon.png width:200 height:100 align:center}"
 	]
 	quest.680E960554CEE76B.title: "&5&lCrystal Canyons"
-	quest.6827836C8E675A94.quest_desc: ["Skeletons have different varients, like Zombies do! \\n\\nStrays- spawn in Cold Biomes. \\nBogged- spawn in Swamps and Trial Chambers. \\nMurks- spawn underwater in Coral Reefs. \\nVerdants- spawn in Jungles."]
-	quest.6827836C8E675A94.title: "Skeleton Variants"
 	quest.683C260C854C5AA3.quest_desc: ["The &4Mechanical Fusion Anvil&r will be needed to make combinations of &4&lCataclysm&r Items. \\n\\nYou can place it down like a normal Anvil, but this one doesn't have Durability... thankfully! \\n\\nCheck JEI for Recipes, you place 1 Item in the Left Slot and the other in the Middle Slot to get the final product in the Right Slot."]
 	quest.683C260C854C5AA3.title: "&4Mechanical Fusion Anvil"
 	quest.68446510A1B0D9B8.quest_desc: [
@@ -2249,11 +2182,8 @@
 	quest.6CB8D3919B16784B.quest_desc: ["&9Ceraunus&r is the Anchor Weapon &9&lScylla&r herself uses! \\n\\nWith just 2 &9Essence of the Storm&r and 3 &9Lacrima&r we can Craft it! Just in a different order than you would for &9Astrape&r. \\n\\nYou can swing the Anchor around like a Mace, with a very long delay. Or use it for special attacks! \\n\\nHold Right Click to toss the Anchor in front of you. When it hits a Mob, it will Damage them and hit them back. \\n\\nYou can also Hold Shift Right Click to instead of throwing the Anchor, you throw &9Waves&r in an array in front of you!"]
 	quest.6CB8D3919B16784B.title: "&9Ceraunus"
 	quest.6CD18B1F830DB2E5.quest_desc: [
-		"Two precision automation and utility mods that reward clever setups without bulky spaghetti:"
-		""
-		"&7• &cLaserIO:&7 Wireless-line-of-sight laser nodes that move &aItems&7, &bFluids&7, &eEnergy&7, and &cRedstone&7 simultaneously through a single block face."
 		"&7• &9Psi:&7 Programmable magitech CADs that let you write custom spells for mining, mobility, combat, and building."
-		"&7• &fGuidebooks:&7 Both the &cLaserIO Manual&7 and &9Encyclopaedia Psionica&7 are available in your &6Eccentric Tome&7."
+		"&7• &fGuidebooks:&7 &9Encyclopaedia Psionica&7 available in &6Eccentric Tome&7."
 	]
 	quest.6CD18B1F830DB2E5.quest_subtitle: "Precision laser logistics and programmable CAD magic"
 	quest.6CD18B1F830DB2E5.title: "LaserIO  Psi"
@@ -2308,7 +2238,6 @@
 	quest.6FC4146E534C51DA.title: "&cMonstrous Helm"
 	quest.6FF04DD735346BED.quest_desc: ["Turns Latex into Dry Rubber. Uses 750 mB of Latex and 500 mB of &9Water&r to produce 1 Dry Rubber."]
 	quest.700F3FF7C23D0C0F.quest_desc: ["The &5Ender Cell&r will store power for a channel in your &7Ender Network&r. To increase the power capacity of the network, right click on the Ender Cell to open up the interface, then add either a &aBattery&r or an &9Energy Cell&r to increase the overall capacity."]
-	quest.7080F026A37F1832.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks. \\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission. \\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
 	quest.708129CB530BAC67.quest_subtitle: "Wild Cherry + Cacao"
 	quest.70A4E2B0491634FA.quest_subtitle: "Sugar Apple + Banana"
 	quest.70B6C9409AE69284.quest_desc: ["The Nature's Compass gives you a list of biomes you can search for.\\n\\nSelect a biome, then hit 'Search.' You'll see some info in the top left, and the compass will point in the direction of the biome.\\n\\nThe Explorer's Compass works the same but works for structures, instead of biomes."]
@@ -2360,14 +2289,10 @@
 	quest.72717D1135486D7F.quest_desc: ["Let's gather some seeds."]
 	quest.72717D1135486D7F.quest_subtitle: "Block Hand 1, Block Grass 0"
 	quest.72717D1135486D7F.title: "Punch the Grass"
-	quest.728BE1816DA23DC0.quest_desc: ["The Ender Dragon is the Boss that guards The End. \\n\\nWhen you enter an End Portal you'll arrive at the End Island where she spawns. \\n\\nShe has 200 Hearts and can attack with Fireballs or ramming into you. \\n\\nYou'll have to break the End Crystals on the pillars as they heal her, in order to kill her! \\n\\nOnce you do kill her, she'll drop: Arcane Essence, Epic Shaderbags, Dragonskin, Dragon Scales from two different mods, and a bunch of experience! \\n\\nThen the Portal will open up so you can return to the Overworld, or you can find an End Gateway to explore the outer islands. You'll also find a Dragon Egg on the Portal."]
-	quest.728BE1816DA23DC0.title: "Kill The Ender Dragon"
 	quest.72917C96C322A922.title: "La Bee-da Loca"
 	quest.72A71E1D6D8996FD.quest_desc: ["Is this code? I'm not a coder!? I just wanted to make these quests! \\n\\nHere you can type in a Regex into the Search Bar and click the Plus Button to add it to the Filter. Whenever that Regex comes up it will be filtered out."]
 	quest.72EC845C19645AFC.quest_desc: ["&3Sculk Vines&r are the &3Sculk&r version of &4Weeping Vines&r. \\n\\nThey can spawn within &bBlooming Caverns&r and &9Deeplands&r."]
 	quest.72EC845C19645AFC.title: "&3Sculk Vines"
-	quest.734411D931A8CDBF.quest_desc: ["The Ravager is a Miniboss that only spawns in harder Raids. \\n\\nIf you don't know what Raids are or don't understand the updated way, that's perfectly fine, that's what Quests are for! \\n\\nBy killing Pillager Captains (ones that are holding Banners) you can get Ominous Potions, when you drink them you'll get Bad Omen Effect. Then, you can walk near a Village and start a Raid. \\n\\nRaids will spawn Pillagers, Vindicators, Evokers, Witches, and Ravagers to fight!"]
-	quest.734411D931A8CDBF.title: "Kill A Ravager"
 	quest.736F4A43EEBDD7B3.quest_desc: [
 		"&3Sculk Snappers&r are tiny but angry Mobs! \\n\\nI've seen them spawn in &9Deeplands &fand &cBlooming Caverns&r. \\n\\nThey have 6 &4Hearts&r and will drop &3Soul Dust&r on Death."
 		"{image:atm:textures/questpics/deepndark/dnd_snapper.png width:100 height:100 align:center}"
@@ -2428,7 +2353,8 @@
 	quest.76062D375E4CC8DD.quest_desc: ["We've seen Filters and we've seen Round Robins, now we're seeing both! This is useful for keeping the Items in a select order like for when making Mystical Agriculture Seeds!"]
 	quest.762C54C261ED5D29.quest_subtitle: "Teak + Mahogany"
 	quest.763A19067AEEF6D5.quest_subtitle: "+2 Luck"
-	quest.7658C1C663394E85.quest_desc: ["There are plenty of helpful commands within ATM. Here are a few:\\n\\n&e/sethome&r (name of home) | Lets you set a home that you can teleport back to using /home (name). Example: /sethome farm - then teleport with /home farm.\\n\\n&e/spawn&r | This will teleport you to the spawn of your overworld.\\n\\n&e/rtp&r | 'Random Teleport' will teleport you to a random location in the world.\\n\\nNote: These commands have cooldowns and limits. If you'd like to change them, you can edit the config file which can be found here:\\n\\n - For Singleplayer | &osaves/(name of save)/serverconfig/ftbessentials.snbt&r\\n\\n - For Servers | &oworld/serverconfig/ftbessentials.snbt&r"]
+	quest.7658C1C663394E85.quest_desc: ["There are plenty of helpful commands available on the server. Here are a few:\\n\\n&e/sethome&r (name of home) | Lets you set a home that you can teleport back to using &e/home&r (name). Example: &e/sethome farm&r - then teleport with &e/home farm&r.\\n\\n&e/spawn&r | Teleports you back to the overworld spawn.\\n\\n&e/back&r | Teleports you back to your last death spot.\\n\\n&e/tpa&r (player) | Sends a request to teleport to another player (they can accept with &e/tpaccept&r).\\n\\nNote: These commands have cooldowns and limits."]
+	quest.7658C1C663394E85.quest_subtitle: "FTB Essentials"
 	quest.7678B5DD1339833E.quest_desc: ["The Solar Panel generates FE when given direct access to the sun. However, you can use a &7Lens of Ender&r to ignore blocks in its way."]
 	quest.768C07D1B5EB1FEB.quest_desc: ["These can be found in Suspicious Sand and Gravel inside Cold Ocean Ruins."]
 	quest.768C07D1B5EB1FEB.quest_subtitle: "Cold Ocean Ruin Sus Blocks"
@@ -2465,11 +2391,9 @@
 		"However, unlike regular cells, their contents can also be accessed standalone via the cell item itself, a bit like a digital ME-flavoured backpack."
 	]
 	quest.77D3546953550E39.quest_subtitle: "Bull Pine + Spruce"
-	quest.77D3C3CA4EE2FBD1.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks. \\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission. \\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
 	quest.77F241BEE9902751.quest_desc: ["The biggest of the chests from Sophisticated Storage"]
 	quest.77F241BEE9902751.quest_subtitle: "So much room for activities!"
 	quest.77F241BEE9902751.title: "&dNetherite Chest"
-	quest.77FC692AC94D2EEF.title: "&l&9Overworld Bounty:&r&e Creepers"
 	quest.78202A1CF5D86B94.quest_desc: ["The &9Power Bank&r of Powah.\\n\\nThese can also be used to upgrade the total power storage capacity of your wireless &7Ender Networks&r."]
 	quest.78215D704E6095B0.quest_desc: ["You think &5&lMekanism&r and &l&7Modern Industrialization&r can have all the fun with their end game armor sets? \\n\\nThis &5Quantum Armor&r has default stats similar to &cNetherite Armor&r but, like the &aMekaSuit&r it can use Energy as a shield. \\nIt also has upgrades which can be installed to make you even more powerful! Like Flight, Night Vision, and even the ability to recharge. \\n\\nBut the best part is that it can Linked to your Storage System! Then, you can automatically take Energy out from it and take out any Item from it no matter where you are. \\n\\nFurthermore, wearing the full set can prevent &aRadiation&r from killing you."]
 	quest.78215D704E6095B0.quest_subtitle: "Won't make you fully invincible"
@@ -2512,13 +2436,6 @@
 	quest.7900A4836CC55428.quest_subtitle: "Many Molecular Assemblers and Pattern Providers in One Channel"
 	quest.7900A4836CC55428.title: "Many Assemblers In One: The Assembler Matrix"
 	quest.791AE62ACACBD5BA.quest_subtitle: "You'll open it, close it, then open it again, just because you're bored"
-	quest.793613D4C482FDC7.quest_desc: [
-		"&7• &fLocation:&7 High mountain &dMonasteries&7 (track with the &dEye of Sculptor&7)."
-		"&7• &fMechanic:&7 Manipulates earth pillars, boulders, and martial shockwaves—use vertical mobility and watch his telegraphed earth-bending combos."
-		"&7• &fRewards:&7 Unlocks &dGeomancy&7 earth-bending abilities and Monastery treasures."
-	]
-	quest.793613D4C482FDC7.quest_subtitle: "Mountain Monasteries — master of Geomancy"
-	quest.793613D4C482FDC7.title: "Tongbi, the Sculptor"
 	quest.799CC9FEEDE471B1.quest_subtitle: "Mango + Star Anise"
 	quest.79AF63E77AD70A93.quest_desc: ["&7Basic Bookshelves&r are your starting point, but definitely not your end point. Atleast not &7Basic Bookshelves&r. \\n\\nWith only &7Basic Bookshelves&r you can only get &aEterna&r up and to a max of 30. \\n(I will explain the &5Enchantment Levels&r soon but just know you need them up)\\n\\n(&7Basic Bookshelves&r and vanilla &7Bookshelves&r are interchangeable)"]
 	quest.79AF63E77AD70A93.title: "&2&lVanilla&r Max is just the start"
@@ -2538,60 +2455,6 @@
 		"{image:atm:textures/questpics/bumblezone/bumble_pirates.png width:200 height:100 align:center}"
 	]
 	quest.79FF12D7A4C8E821.title: "&bPirate Ship"
-	quest.7A1B2C3D4E5F0010.quest_desc: [
-		"&6&lUltimate Transport System&r handles everything moving around your base in a single lightweight mod: &eEnergy&r, &bFluids&r, &aItems&r, &dChemicals/Source&r, &6Stackable Batteries&r, and &fRideable Player Tubes&r."
-		""
-		"&7• &fSix Cable Types:&7 Dedicated cables for Energy, Fluid, Item, Chemical, and Source—plus a &6Universal Cable&7 that carries all five through a single block space, each with its own config tab."
-		"&7• &fBuilt-In Guidebook:&7 Check your &6Eccentric Tome&7 for the full Patchouli manual anytime."
-	]
-	quest.7A1B2C3D4E5F0010.quest_subtitle: "One mod for power, pipes, batteries, and player tubes"
-	quest.7A1B2C3D4E5F0010.title: "Ultimate Transport System"
-	quest.7A1B2C3D4E5F0020.quest_desc: [
-		"Unlike pipe mods where every segment needs tuning, &6only the cable face touching a machine or chest&r has settings—the rest of a long cable run stays zero-overhead."
-		""
-		"&7• &aInsert:&7 Pushes cargo from the network into the attached block."
-		"&7• &6Extract:&7 Pulls cargo out of the attached block into the network."
-		"&7• &bRetrieve:&7 Pulls matching items/fluids &ffrom the far end of the network back to this face&7—great for keeping a machine stocked without configuring every source chest."
-		"&7• &fUniversal Cable Tabs:&7 On a Universal Cable, each cargo type (Energy, Fluid, Item, etc.) gets its own independent tab on that face."
-	]
-	quest.7A1B2C3D4E5F0020.quest_subtitle: "Insert, Extract, and Retrieve on machine faces"
-	quest.7A1B2C3D4E5F0020.title: "Cables  Face Modes"
-	quest.7A1B2C3D4E5F0030.quest_desc: [
-		"Every cable face supports &6six upgrade tiers&r that scale transfer speed, tick interval, and filter slot count:"
-		""
-		"&7• &fNone → Basic → Improved → Advanced → Ultimate → Infinity"
-		""
-		"&7Higher tiers move larger stacks per operation, pulse more frequently, and unlock extra whitelist/blacklist filter slots right inside the cable face GUI."
-	]
-	quest.7A1B2C3D4E5F0030.quest_subtitle: "Scale speed, tick rate, and filter slots"
-	quest.7A1B2C3D4E5F0030.title: "Upgrades  Filtering"
-	quest.7A1B2C3D4E5F0040.quest_desc: [
-		"Keep your base clean and run parallel networks side-by-side without accidental connections:"
-		""
-		"&7• &fSevering Networks:&7 Use the mod's &6Wrench / Configurator&7 between two adjacent cables to disconnect them so separate lines can sit right next to each other."
-		"&7• &fReusable Facades:&7 Craft a blank facade next to &fany full block&7—the target block is consumed, &athe blank facade is NOT&7, letting you stamp out as many matching wall covers as you need. Right-click with the configurator to pop facades back off."
-	]
-	quest.7A1B2C3D4E5F0040.quest_subtitle: "Wrench connections  reusable wall facades"
-	quest.7A1B2C3D4E5F0040.title: "Clean Wiring  Facades"
-	quest.7A1B2C3D4E5F0050.quest_desc: [
-		"Ultimate Transport batteries act as &6seamless multi-block energy banks&r across &f11 tiers&r (from Basic up to Infinite):"
-		""
-		"&7• &fAuto-Merging Banks:&7 Place two or more batteries of the &6same tier&7 next to each other and their seams disappear into one unified bank."
-		"&7• &fShared Pool  Gauge:&7 Total RF capacity and max I/O throughput add together, charge balances automatically across the whole structure, and a single unified energy gauge spans the stack."
-	]
-	quest.7A1B2C3D4E5F0050.quest_subtitle: "Stack matching batteries into a single seamless bank"
-	quest.7A1B2C3D4E5F0050.title: "Stackable Batteries"
-	quest.7A1B2C3D4E5F0060.quest_desc: ["Need early or flexible power without building a giant reactor? Ultimate Transport's generators accept a wide range of burnable and fluid fuels straight out of the box—just pipe fuel in and pull RF out through any Energy or Universal Cable face."]
-	quest.7A1B2C3D4E5F0060.quest_subtitle: "Simple early-to-midgame RF generation"
-	quest.7A1B2C3D4E5F0060.title: "Generators"
-	quest.7A1B2C3D4E5F0070.quest_desc: [
-		"Skip ladders and minecarts—build &bclear pneumatic glass tubes&r that launch you across your base or between floors at high speed:"
-		""
-		"&7• &fStations:&7 Place Stations at each stop to enter and exit smoothly."
-		"&7• &fColor-Coded Junctions:&7 Directional tube segments tint by orientation so multi-way intersections are easy to read at a glance."
-	]
-	quest.7A1B2C3D4E5F0070.quest_subtitle: "Futurama-style pneumatic glass tubes for players"
-	quest.7A1B2C3D4E5F0070.title: "Pneumatic Player Tubes"
 	quest.7A3DD8CAD6A5692D.quest_subtitle: "Red Delicious Apple + Sugar Maple"
 	quest.7A514E27E1A7FE32.quest_desc: ["Diamonds also allow us to create some cool gadgets to help us build using the mod &l&cBuilding Gadgets&r.\\n\\nThese are great tools to help you build bigger bases, or for clearing out space using the &cDestruction Gadget&r.\\n\\nYou can even link these to an AE2 network by putting it into a Wireless Access Point!"]
 	quest.7A514E27E1A7FE32.title: "&l&cBuilding Gadgets&r"
@@ -2673,7 +2536,6 @@
 	quest.7EA218A489641684.title: "Soul Storage?"
 	quest.7EC89242980768B3.quest_subtitle: "Pecan + Wild Chery"
 	quest.7EE27C3908008E20.quest_desc: ["If you need to string your &cLaser Nodes&r a far distance try using Connectors! Just use the Wrench like normal."]
-	quest.7EF57BBEAA4B6B08.quest_desc: ["Looking to create virtual storage using a mod like &9Applied Energistics 2&r?\\n\\nThese are great ways to upgrade your storage, but it is important to talk about &eNBT Items&r and the best way to store them.\\n\\nNBT items are items with extra tags attached to them. Enchanted items, items with durability and more. These are items with NBT tags attached to them. Because of this, they don't usually stack.\\n\\nWhen you store a lot of these into a storage system like AE2, you run the chance of creating issues for your save or server.\\n\\nBecause of this, it is best to store them in Chests or Bags!"]
 	quest.7EF873DCEB3B9D48.quest_desc: ["The last &lWorld Tier&r, &lWorld Tier: &4Pinnacle&r. To get it, you'll need to Kill the &d&lEnder Dragon&r atleast once, and equip all &5Epic&r or &6Mythic&r &eArmor &fand &eTool/Weapon&r. \\n\\nNow &5Epic&r and &6Mythic&r are most common for &aGems &fand &eTools&r, plus we are more likely to get &zPerfect&r gems! This comes at the loss of &8Common&r and &aUncommon&r but hey, who'll miss them! \\n\\nOn the same pattern of upgrades you'll get 125% Experience Gained and 100% Luck increase, and your &aMax Eterna&r reaches its highest point, &a100&r. \\n\\n&4Monsters&r will receive their final upgrade, getting: 16 Armor Points, 20 Armor Toughness, 25 Armor Pierce, and 20 Protection Pierce."]
 	quest.7EF873DCEB3B9D48.title: "&lWorld Tier: &4Pinnacle"
 	quest.7EFBAF3E281D2EBE.quest_desc: [
@@ -2757,7 +2619,6 @@
 	reward_table.788F9A636009996D.title: "RS: Storage Parts"
 	reward_table.79C7738D7CEDABD4.title: "MA: Tier 5 Seed Bag"
 	reward_table.7FB97C5850827C71.title: "PNC: Advanced Tier"
-	task.00CBF98DE4E9CC90.title: "AllRightsReserved"
 	task.00ED02255105A973.title: "Diamond Chests"
 	task.01063DC98BCE5A91.title: "The Cataclysmfarer"
 	task.0303CDB18BBD9575.title: "AllRightsReserved"
@@ -2773,8 +2634,6 @@
 	task.0D5203048B6E068C.title: "Trapped Trader Carpets"
 	task.0E7EAD7D7DF5E7C3.title: "AllRightsReserved"
 	task.0FE9E09571CEBF55.title: "Assembling Your First CAD"
-	task.102943F165315E20.title: "Ferrous Wroughtnaut"
-	task.103C42C743E2A2DB.title: "Claiming Chunks"
 	task.1076BC82EECB73F5.title: "Quartz Wrenches"
 	task.10A16F89D4AD238D.title: "Useful Commands"
 	task.1226C7C0BEEA434E.title: "Laser Nodes  Cards"
@@ -2782,25 +2641,19 @@
 	task.13FF4A021BBF1451.title: "Infinity Cells"
 	task.14DEFFB80CC96BC1.title: "ME Dense Covered Cables"
 	task.14FA4A933C39A406.title: "Boats with Chests"
-	task.171FD27057746E80.title: "Kill 1 Wither"
 	task.17D5F45061A6B5E7.title: "Understanding Cable Face Modes"
 	task.17F07D6404668DE6.title: "Energizing Rods"
-	task.1809F1F9A3043683.title: "Kill 1 Ender Dragon"
 	task.1854DDA036C8A2BA.title: "Entro Seeds/Combs"
 	task.1884D3DA3CCC1439.title: "AllRightsReserved"
 	task.19E660235EADB8AA.title: "Keybind Bundles"
 	task.1B927BD83D40F37D.title: "Non-Entro Things"
-	task.1CF423444EBFA1D6.title: "Umvuthi, the Sunbird"
-	task.1D136D138EF82DA9.title: "Kill 2 Trader Llamas"
 	task.1D8904E53906D972.title: "AllRightsReserved"
-	task.1F073FD0F4A296A3.title: "Apothic Gateways"
 	task.1F1A69738DE70DB6.title: "The Mycelial Reactor"
 	task.1F929F1DF23460AE.title: "Binding Cards"
 	task.200CE35BF3C04F6F.title: "Copper Chests"
 	task.20298B36EC6C18CB.title: "Animal Trait Breeding"
 	task.204F2B990AF1A896.title: "Welcome to Genetics  Apiculture"
 	task.21A4B1C124980C81.title: "Plasmids  Gene Injection"
-	task.21FBC4E0F668347C.title: "NBT and YOU!"
 	task.225838B5F72F3EE6.title: "Crop Genetics Microscope"
 	task.23D186249A999B8C.title: "Quartz Cutting Knives"
 	task.246594929FCE64AC.title: "Assembling Your First CAD"
@@ -2808,10 +2661,7 @@
 	task.279AB1DAAFD60C52.title: "Disenchantment Methods"
 	task.2923D1E2BEAF94B0.title: "Additional Guides"
 	task.2BE2CEF6BB633783.title: "Wrenches  Facades"
-	task.2E8B915B7B2D815C.title: "Tongbi, the Sculptor"
-	task.2F28B803C75DA3B2.title: "Kill 1 Elder Guardian"
 	task.3007461CFCC0A013.title: "AllRightsReserved"
-	task.31C72EBA091270E7.title: "AllRightsReserved"
 	task.323A434E1AF54408.title: "Hoes"
 	task.3282910297C28795.title: "AllRightsReserved"
 	task.331C11302CABEC7D.title: "How Ultimate Transport Works"
@@ -2851,10 +2701,8 @@
 	task.4B57E86425FD6DCA.title: "Overclockers  Stocking"
 	task.4B91424919C32E5E.title: "Flexible Generators"
 	task.4C5435BE5560E71B.title: "AllRightsReserved"
-	task.4CCB830CFDD43B5E.title: "AllRightsReserved"
 	task.4E1578EC0F211471.title: "Wrenches  Facades"
 	task.4E6F5A4B1FE8CB23.title: "Kill 5 Rootmin"
-	task.4F13A02FB0055A62.title: "Creating a Team"
 	task.4FA56C6D80310AB4.title: "Flexible Generators"
 	task.5083AFDDF1938BB7.title: "How Ultimate Transport Works"
 	task.50EA572FACAB0C08.title: "DNA Extraction  Decryption"
@@ -2867,7 +2715,6 @@
 	task.571741857F784915.title: "Bee Mutations  Centrifuging"
 	task.5805158E69C05AED.title: "AllRightsReserved"
 	task.58E3131A3EA2661E.title: "Compasses"
-	task.596ABB45C0612AAF.title: "Kill 1 Wandering Trader"
 	task.5970610F12DFF80B.title: "Cable Upgrade Tiers"
 	task.598F1FCB5B5ED8FC.title: "Tool Tomes"
 	task.5A8F5635A3198361.title: "Getting Started with Complicated Bees"
@@ -2876,7 +2723,6 @@
 	task.5BCE4EFD40BF767D.title: "Wrenches that work with IF Machines"
 	task.5C11D8EE7C544460.title: "Ferrous Wroughtnaut"
 	task.5DB716BEBE0FD2AB.title: "Getting Started with Complicated Bees"
-	task.5E4B74F97BDED243.title: "AllRightsReserved"
 	task.5E71A8345EFDE798.title: "DNA Extraction  Decryption"
 	task.5F9F725E2AD5FD3C.title: "AllRightsReserved"
 	task.60D9A680E947DAA4.title: "Laser Nodes  Cards"
@@ -2887,18 +2733,14 @@
 	task.646B54EB48AFB6A4.title: "Kill 10 Bee Variants"
 	task.64EAD3DE84E94F02.title: "ME Covered Cables"
 	task.65C439FD14C5EEB9.title: "Portable Storage"
-	task.65E53C9C5AE98B69.title: "AllRightsReserved"
 	task.6609E5E7EDE6F92B.title: "Saplings"
 	task.669DEA201002793D.title: "Fridges"
 	task.67637A6D86F3DAE7.title: "Plasmids  Gene Injection"
-	task.67D884FA6DD22065.title: "Any Apotheosis Gem"
-	task.69678CAC075C8EA5.title: "Kill 1 Warden"
 	task.6A965CD027BF762F.title: "AllRightsReserved"
 	task.6B17A0D9906E8C90.title: "AllRightsReserved"
 	task.6D00B76B8A141BB8.title: "Any #advanced_ae:adv_pattern_provider"
 	task.6D8873C6CCA1B0D9.title: "Crop Genetics Microscope"
 	task.7058D3373DA87B34.title: "AllRightsReserved"
-	task.71F57C49B2FA9F48.title: "Frostmaw"
 	task.7241918F270CA402.title: "ME Interface"
 	task.729773FF26CBB542.title: "AllRightsReserved"
 	task.75924053D6F5B242.title: "Spatial Storage Cells"
@@ -2908,14 +2750,6 @@
 	task.78D7794707E4BD83.title: "Crops"
 	task.79889CC26DCD7F19.title: "Self Mutation"
 	task.79FB7E7194336B30.title: "Enchanting Tables"
-	task.7A1B2C3D4E5F0011.title: "How Ultimate Transport Works"
-	task.7A1B2C3D4E5F0021.title: "Understanding Cable Face Modes"
-	task.7A1B2C3D4E5F0031.title: "Cable Upgrade Tiers"
-	task.7A1B2C3D4E5F0041.title: "Wrenches  Facades"
-	task.7A1B2C3D4E5F0051.title: "Multi-Block Energy Banks"
-	task.7A1B2C3D4E5F0061.title: "Flexible Generators"
-	task.7A1B2C3D4E5F0071.title: "Player Transport Tubes"
-	task.7AB94AD467F336A0.title: "Hunting Mowzie's Bosses"
 	task.7DB5DFD294352D1E.title: "Hunting Mowzie's Bosses"
 	task.7DCB267CCC653EE2.title: "Welcome to Genetics  Apiculture"
 	task.7E0D9E6342295AB0.title: "Foreword on Channels"

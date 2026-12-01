@@ -4,10 +4,7 @@
 	filename: "basic_logistics"
 	group: "217844D20DCA968C"
 	icon: {
-		components: {
-			"ftbquests:missing_item": "pipez:wrench"
-		}
-		id: "ftbquests:missing_item"
+		id: "supplementaries:wrench"
 	}
 	id: "3DEB33F78398EAD6"
 	images: [ ]
@@ -231,25 +228,6 @@
 			y: 9.0d
 		}
 		{
-			id: "230582AAFC0A1632"
-			invisible: true
-			optional: true
-			shape: "circle"
-			tags: ["arr"]
-			tasks: [
-				{
-					id: "4CCB830CFDD43B5E"
-					type: "checkmark"
-				}
-				{
-					id: "5E4B74F97BDED243"
-					type: "checkmark"
-				}
-			]
-			x: 3.0d
-			y: 5.0d
-		}
-		{
 			icon: {
 				id: "ultimatetransport:configurator"
 			}
@@ -260,8 +238,8 @@
 				id: "5083AFDDF1938BB7"
 				type: "checkmark"
 			}]
-			x: 5.0d
-			y: 1.2000000000000002d
+			x: 3.0d
+			y: 2.25d
 		}
 		{
 			icon: {
@@ -272,8 +250,8 @@
 				id: "17D5F45061A6B5E7"
 				type: "checkmark"
 			}]
-			x: 4.0d
-			y: 0.5d
+			x: 0.5d
+			y: 2.0d
 		}
 		{
 			icon: {
@@ -287,8 +265,8 @@
 				id: "5115FED3D4B43255"
 				type: "checkmark"
 			}]
-			x: 3.0d
-			y: 1.0d
+			x: -0.5d
+			y: 2.5d
 		}
 		{
 			icon: {
@@ -299,8 +277,8 @@
 				id: "2BE2CEF6BB633783"
 				type: "checkmark"
 			}]
-			x: 4.0d
-			y: -0.5d
+			x: 0.5d
+			y: 1.0d
 		}
 		{
 			icon: {
@@ -311,8 +289,8 @@
 				id: "044E8A8A94E8EBC9"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: 1.5d
+			y: 1.0d
 		}
 		{
 			icon: {
@@ -323,8 +301,8 @@
 				id: "4FA56C6D80310AB4"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: 2.0d
+			x: 1.5d
+			y: 3.0d
 		}
 		{
 			icon: {
@@ -335,7 +313,45 @@
 				id: "63D88EEF5E1B244D"
 				type: "checkmark"
 			}]
-			x: 4.5d
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "psi:cad_assembly_psimetal"
+			}
+			id: "6CD18B1F830DB2E5"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "77CF213D7C07AE9D"
+				type: "checkmark"
+			}]
+			x: 6.75d
+			y: 2.25d
+		}
+		{
+			icon: {
+				id: "psi:cad_core_conductive"
+			}
+			id: "7E2A8537FC696B4A"
+			tasks: [{
+				id: "0FE9E09571CEBF55"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "psi:spell_bullet_loop"
+			}
+			id: "2D312FE100D35FA1"
+			tasks: [{
+				id: "0639151D60CCFC30"
+				type: "checkmark"
+			}]
+			x: 8.5d
 			y: 2.5d
 		}
 	]

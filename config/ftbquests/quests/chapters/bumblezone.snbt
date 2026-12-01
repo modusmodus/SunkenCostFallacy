@@ -8,74 +8,7 @@
 		id: "minecraft:bee_nest"
 	}
 	id: "48410B67C276ED1F"
-	images: [
-		{
-			click_action: "open_quest:5C040191740A53C8"
-			dependency: "5C040191740A53C8"
-			height: 2.5d
-			id: "31DE57F5B0BBC084"
-			image: "atm:textures/questpics/bumblezone/bumble_queen.png"
-			rotation: 0.0d
-			width: 4.444444444444445d
-			x: 18.0d
-			y: -1.0d
-		}
-		{
-			click_action: "open_quest:4040BFCD4BE56621"
-			dependency: "4040BFCD4BE56621"
-			height: 2.5d
-			id: "4759F09F68CA81DC"
-			image: "atm:textures/questpics/bumblezone/bumble_honitel.png"
-			rotation: 0.0d
-			width: 4.444444444444445d
-			x: 18.0d
-			y: -4.0d
-		}
-		{
-			dependency: "4040BFCD4BE56621"
-			height: 0.75d
-			id: "3651BF4C909FFB3B"
-			image: "atm:textures/questpics/bumblezone/bumble_frame.png"
-			order: 1
-			rotation: 180.0d
-			width: 4.444444444444445d
-			x: 18.0d
-			y: -3.25d
-		}
-		{
-			dependency: "5C040191740A53C8"
-			height: 0.75d
-			id: "4205E791D507769F"
-			image: "atm:textures/questpics/bumblezone/bumble_frame.png"
-			order: 1
-			rotation: 180.0d
-			width: 4.444444444444445d
-			x: 18.0d
-			y: -0.25d
-		}
-		{
-			dependency: "4040BFCD4BE56621"
-			height: 0.75d
-			id: "710F8762AC94B1AF"
-			image: "atm:textures/questpics/bumblezone/bumble_frame.png"
-			order: 1
-			rotation: 0.0d
-			width: 4.444444444444445d
-			x: 18.0d
-			y: -4.75d
-		}
-		{
-			dependency: "5C040191740A53C8"
-			height: 0.75d
-			id: "1D83674375D77A8D"
-			image: "atm:textures/questpics/bumblezone/bumble_frame.png"
-			order: 1
-			rotation: 0.0d
-			width: 4.444444444444445d
-			x: 18.0d
-			y: -1.75d
-		}
-	]
+	images: [ ]
 	order_index: 3
 	quest_links: [ ]
 	quests: [

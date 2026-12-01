@@ -7,109 +7,16 @@
 		id: "apotheosis:godforged_pearl"
 	}
 	id: "0731FA8830F28280"
-	images: [
-		{
-			height: 1.0d
-			id: "2114F8C79D955852"
-			image: "apotheosis:items/sigils/enhancement"
-			rotation: 0.0d
-			width: 1.0d
-			x: 5.0d
-			y: 3.0d
-		}
-		{
-			height: 1.0d
-			id: "4B76322DE4582F2A"
-			image: "apotheosis:items/sigils/withdrawal"
-			rotation: 0.0d
-			width: 1.0d
-			x: 5.0d
-			y: 2.0d
-		}
-		{
-			height: 1.0d
-			id: "61BB30240E3E9941"
-			image: "apotheosis:items/sigils/rebirth"
-			rotation: 0.0d
-			width: 1.0d
-			x: 4.0d
-			y: 3.0d
-		}
-		{
-			height: 1.0d
-			id: "21C47DF3BBC0024F"
-			image: "apotheosis:items/sigils/unnaming"
-			rotation: 0.0d
-			width: 1.0d
-			x: 6.0d
-			y: 1.0d
-		}
-		{
-			height: 1.0d
-			id: "52F578B1B9159ABE"
-			image: "apotheosis:items/sigils/socketing"
-			rotation: 0.0d
-			width: 1.0d
-			x: 5.0d
-			y: 1.0d
-		}
-		{
-			height: 1.0d
-			id: "4B0D5725A606BB66"
-			image: "apotheosis:textures/gui/book/haven_icon.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: -2.5d
-			y: 4.5d
-		}
-		{
-			height: 1.0d
-			id: "3CEC86FAA63ADBCE"
-			image: "apotheosis:textures/gui/book/frontier_icon.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: -5.0d
-			y: 2.0d
-		}
-		{
-			height: 1.0d
-			id: "5342F2984A39A89D"
-			image: "apotheosis:textures/gui/book/summit_icon.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: -4.0d
-			y: 0.5d
-		}
-		{
-			height: 1.0d
-			id: "5B610882523FA1A7"
-			image: "apotheosis:items/sigils/malice"
-			rotation: 0.0d
-			width: 1.0d
-			x: 6.0d
-			y: 2.0d
-		}
-		{
-			click_action: "open_quest:2E5E129F25707C5D"
-			height: 1.0d
-			id: "248682CE04563D3C"
-			image: "apotheosis:items/sigils/supremacy"
-			rotation: 0.0d
-			width: 1.0d
-			x: 4.0d
-			y: 1.0d
-		}
-		{
-			color: 16755200
-			height: 2.5d
-			id: "275C703A417D6A86"
-			image: "gateways:item/gate_pearl_large"
-			rotation: 0.0d
-			width: 2.5d
-			x: -7.0d
-			y: 2.0d
-		}
-	]
+	images: [{
+		color: 16755200
+		height: 2.5d
+		id: "275C703A417D6A86"
+		image: "gateways:item/gate_pearl_large"
+		rotation: 0.0d
+		width: 2.5d
+		x: -7.0d
+		y: 2.0d
+	}]
 	order_index: 2
 	progression_mode: "flexible"
 	quest_links: [ ]
@@ -125,23 +32,16 @@
 			id: "3BF5B8DE7A1CC4D7"
 			shape: "gear"
 			size: 2.0d
-			tasks: [{
-				id: "67D884FA6DD22065"
-				item: { components: { "ftbquests:missing_item": "ftbfiltersystem:smart_filter" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["3BF5B8DE7A1CC4D7"]
+			icon: {
+				id: "apotheosis:gem_dust"
+			}
 			id: "45647395169978ED"
 			size: 1.2d
-			tasks: [{
-				id: "2655172BFD49E650"
-				item: { count: 1, id: "apotheosis:gem_dust" }
-				type: "item"
-			}]
 			x: 0.0d
 			y: 2.0d
 		}
@@ -163,50 +63,42 @@
 				"45647395169978ED"
 				"7C90008081DEBECA"
 			]
+			icon: {
+				id: "apotheosis:salvaging_table"
+			}
 			id: "1CD05CB4A3DB112A"
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				id: "503AF8C9A38E7FBC"
-				item: { count: 1, id: "apotheosis:salvaging_table" }
-				type: "item"
-			}]
 			x: 0.0d
 			y: 5.5d
 		}
 		{
 			dependencies: ["1CD05CB4A3DB112A"]
+			icon: {
+				id: "apotheosis:mysterious_scrap_metal"
+			}
 			id: "16C74B5F99AD6724"
 			size: 0.95d
-			tasks: [{
-				id: "713EFE882A8DF739"
-				item: { count: 1, id: "apotheosis:mysterious_scrap_metal" }
-				type: "item"
-			}]
 			x: -1.5d
 			y: 5.0d
 		}
 		{
 			dependencies: ["1CD05CB4A3DB112A"]
+			icon: {
+				id: "apotheosis:timeworn_fabric"
+			}
 			id: "0089A394566B0F3B"
 			size: 0.95d
-			tasks: [{
-				id: "366192B3D26A0B5A"
-				item: { count: 1, id: "apotheosis:timeworn_fabric" }
-				type: "item"
-			}]
 			x: -1.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["1CD05CB4A3DB112A"]
+			icon: {
+				id: "apotheosis:luminous_crystal_shard"
+			}
 			id: "001C1881E9289566"
 			size: 0.95d
-			tasks: [{
-				id: "3CC05E350375C00A"
-				item: { count: 1, id: "apotheosis:luminous_crystal_shard" }
-				type: "item"
-			}]
 			x: 0.0d
 			y: 7.125d
 		}
@@ -346,25 +238,21 @@
 		}
 		{
 			dependencies: ["45647395169978ED"]
+			icon: {
+				id: "minecraft:smithing_table"
+			}
 			id: "7C90008081DEBECA"
 			shape: "hexagon"
-			tasks: [{
-				id: "146817D02B4E6F59"
-				item: { count: 1, id: "minecraft:smithing_table" }
-				type: "item"
-			}]
 			x: -0.5d
 			y: 3.5d
 		}
 		{
 			dependencies: ["45647395169978ED"]
+			icon: {
+				id: "apotheosis:gem_cutting_table"
+			}
 			id: "166CE4243896A0CD"
 			shape: "hexagon"
-			tasks: [{
-				id: "5B4B74090A6D2218"
-				item: { count: 1, id: "apotheosis:gem_cutting_table" }
-				type: "item"
-			}]
 			x: 0.5d
 			y: 3.5d
 		}
@@ -375,25 +263,17 @@
 			}
 			id: "377A41499D8218C9"
 			shape: "octagon"
-			tasks: [{
-				advancement: "apotheosis:progression/haven"
-				criterion: ""
-				id: "76F3B5C3CB49DDBD"
-				type: "advancement"
-			}]
 			x: -2.0d
 			y: 3.5d
 		}
 		{
+			disable_toast: true
+			icon: {
+				id: "apotheosis:boss_summoner"
+			}
 			id: "196312DF0D2E2CB6"
 			shape: "octagon"
 			size: 1.5d
-			tasks: [{
-				advancement: "apotheosis:progression/root"
-				criterion: ""
-				id: "0A3853BD4F62B78E"
-				type: "advancement"
-			}]
 			x: -2.0d
 			y: 2.0d
 		}
@@ -420,12 +300,6 @@
 			}
 			id: "1D1FAA2F86695781"
 			shape: "octagon"
-			tasks: [{
-				advancement: "apotheosis:progression/ascent"
-				criterion: ""
-				id: "2CABD34152BDD4B3"
-				type: "advancement"
-			}]
 			x: -3.5d
 			y: 2.0d
 		}
@@ -436,12 +310,6 @@
 			}
 			id: "097FDC136BC843A7"
 			shape: "octagon"
-			tasks: [{
-				advancement: "apotheosis:progression/summit"
-				criterion: ""
-				id: "12514CC5B41CD0EB"
-				type: "advancement"
-			}]
 			x: -3.0d
 			y: 1.0d
 		}
@@ -453,12 +321,6 @@
 			}
 			id: "7EF873DCEB3B9D48"
 			shape: "octagon"
-			tasks: [{
-				advancement: "apotheosis:progression/pinnacle"
-				criterion: ""
-				id: "22DAF9F7495BC1EF"
-				type: "advancement"
-			}]
 			x: -2.0d
 			y: 0.5d
 		}
@@ -476,12 +338,13 @@
 		}
 		{
 			dependencies: ["2A032EC573B5316C"]
+			icon: {
+				components: {
+					"gateways:gateway": "apotheosis:tiered/summit"
+				}
+				id: "gateways:gate_pearl"
+			}
 			id: "22E57BF23B9BA2C5"
-			tasks: [{
-				id: "1F073FD0F4A296A3"
-				item: { components: { "ftbquests:missing_item": "ftbfiltersystem:smart_filter" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
 			x: -4.0d
 			y: 3.5d
 		}
@@ -497,20 +360,6 @@
 				id: "gateways:gate_pearl"
 			}
 			id: "6B5B01C612951BAF"
-			tasks: [
-				{
-					id: "68A6804F5E9D1B90"
-					item: { components: { "gateways:gateway": "apotheosis:tiered/pinnacle" }, count: 1, id: "gateways:gate_pearl" }
-					match_components: "strict"
-					type: "item"
-				}
-				{
-					id: "3CD3B96BCB661E58"
-					item: { components: { "gateways:gateway": "apotheosis:endless_invader" }, count: 1, id: "gateways:gate_pearl" }
-					match_components: "strict"
-					type: "item"
-				}
-			]
 			x: -5.0d
 			y: 3.0d
 		}
@@ -519,25 +368,8 @@
 			id: "2E5E129F25707C5D"
 			shape: "none"
 			size: 1.5d
-			tasks: [{
-				id: "2624E09A5B8C1D0D"
-				item: { count: 1, id: "apotheosis:sigil_of_supremacy" }
-				type: "item"
-			}]
 			x: -7.071428571428555d
 			y: 1.7678571428571388d
-		}
-		{
-			id: "7080F026A37F1832"
-			invisible: true
-			optional: true
-			tags: ["arr"]
-			tasks: [{
-				id: "31C72EBA091270E7"
-				type: "checkmark"
-			}]
-			x: 4.0d
-			y: 0.0d
 		}
 	]
 }

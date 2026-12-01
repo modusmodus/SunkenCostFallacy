@@ -28,10 +28,7 @@
 		{
 			dependencies: ["0B11EAB8D76529E0"]
 			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:textures/entity_icon/warden/warden.png"
-				}
-				id: "ftbquests:custom_icon"
+				id: "deeperdarker:warden_helmet"
 			}
 			id: "3D579A1F7EFEDD5C"
 			shape: "circle"

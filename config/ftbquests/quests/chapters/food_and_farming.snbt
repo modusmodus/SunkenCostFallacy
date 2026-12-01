@@ -89,15 +89,6 @@
 			x: 4.5d
 			y: -1.0d
 		}
-		{
-			height: 2.0d
-			id: "7B7A30AED76735CC"
-			image: "aquaculture:textures/item/catfish.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: -4.0d
-			y: 4.0d
-		}
 	]
 	order_index: 2
 	progression_mode: "flexible"

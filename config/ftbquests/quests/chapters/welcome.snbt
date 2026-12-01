@@ -14,10 +14,7 @@
 	quests: [
 		{
 			icon: {
-				components: {
-					"gateways:gateway": "gateways:overworldian_nights"
-				}
-				id: "gateways:gate_pearl"
+				id: "eccentrictome:tome"
 			}
 			icon_scale: 0.9d
 			id: "3BC0A50886A3222B"
@@ -130,7 +127,7 @@
 				}
 				type: "item"
 			}]
-			shape: "pentagon"
+			shape: "hexagon"
 			size: 3.0d
 			tasks: [{
 				dimension: "minecraft:overworld"
@@ -174,137 +171,13 @@
 			y: -0.5d
 		}
 		{
-			icon: {
-				id: "megacells:cell_component_256m"
-			}
-			id: "0C93D7A607AB8B83"
-			size: 1.5d
-			tasks: [{
-				id: "103C42C743E2A2DB"
-				type: "checkmark"
-			}]
-			x: 4.5d
-			y: -0.5d
-		}
-		{
+			can_repeat: true
+			disable_toast: true
 			icon: {
 				components: {
-					"ftbquests:icon": "ftbteams:textures/teams.png"
+					"ftbquests:icon": "ftblibrary:icons/undo"
 				}
 				id: "ftbquests:custom_icon"
-			}
-			id: "5AC1BE754210429E"
-			size: 1.5d
-			tasks: [{
-				id: "4F13A02FB0055A62"
-				type: "checkmark"
-			}]
-			x: -4.5d
-			y: -0.5d
-		}
-		{
-			can_repeat: true
-			icon: {
-				components: {
-					"eccentrictome:tome_data": {
-						books: {
-							ae2: [{
-								count: 1
-								id: "ae2:guide"
-							}]
-							apotheosis: [{
-								components: {
-									"patchouli:book": "apotheosis:apoth_chronicle"
-								}
-								count: 1
-								id: "patchouli:guide_book"
-							}]
-							buildinggadgets2: [{
-								components: {
-									"patchouli:book": "buildinggadgets2:buildinggadgets2book"
-								}
-								count: 1
-								id: "patchouli:guide_book"
-							}]
-							complicated_bees: [{
-								components: {
-									"patchouli:book": "complicated_bees:field_guide"
-								}
-								count: 1
-								id: "patchouli:guide_book"
-							}]
-							dimdungeons: [{
-								components: {
-									"patchouli:book": "dimdungeons:guide_book"
-								}
-								count: 1
-								id: "patchouli:guide_book"
-							}]
-							geneticsresequenced: [{
-								components: {
-									"patchouli:book": "geneticsresequenced:guide"
-								}
-								count: 1
-								id: "patchouli:guide_book"
-							}]
-							guideme: [{
-								components: {
-									"guideme:guide_id": "energymeter:guide"
-								}
-								count: 1
-								id: "guideme:guide"
-							}]
-							industrialforegoing: [{
-								components: {
-									"patchouli:book": "industrialforegoing:industrial_foregoing"
-								}
-								count: 1
-								id: "patchouli:guide_book"
-							}]
-							laserio: [{
-								components: {
-									"patchouli:book": "laserio:laseriobook"
-								}
-								count: 1
-								id: "patchouli:guide_book"
-							}]
-							modularrouters: [{
-								components: {
-									"patchouli:book": "modularrouters:book"
-								}
-								count: 1
-								id: "patchouli:guide_book"
-							}]
-							powah: [{
-								count: 1
-								id: "powah:book"
-							}]
-							productivetrees: [{
-								components: {
-									"patchouli:book": "productivetrees:guide"
-								}
-								count: 1
-								id: "patchouli:guide_book"
-							}]
-							psi: [{
-								components: {
-									"patchouli:book": "psi:encyclopaedia_psionica"
-								}
-								count: 1
-								id: "patchouli:guide_book"
-							}]
-							ultimatetransport: [{
-								components: {
-									"patchouli:book": "ultimatetransport:guide"
-								}
-								count: 1
-								id: "patchouli:guide_book"
-							}]
-						}
-						tome_id: "0264e2aa-1389-47ef-978f-7e7a5bcf6c4c"
-					}
-				}
-				id: "eccentrictome:tome"
 			}
 			id: "3B9BC6A595232EB9"
 			rewards: [{
@@ -420,8 +293,8 @@
 				id: "595A39EBD651A515"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: 1.5d
+			x: 0.5d
+			y: 0.5d
 		}
 	]
 }

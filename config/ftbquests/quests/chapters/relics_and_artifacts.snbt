@@ -9,10 +9,6 @@
 				abilities: {
 					abilities: {
 						gliding: {
-							lock: {
-								breaks: 5
-							}
-							points: 0
 							stats: {
 								damage: {
 									initialQuality: 6
@@ -26,10 +22,6 @@
 							}
 						}
 						slots: {
-							lock: {
-								breaks: 5
-							}
-							points: 0
 							stats: {
 								amount: {
 									initialQuality: 9
@@ -635,7 +627,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "015AB5CE32827AEF"
-				item: { components: { "relics:data": { abilities: { abilities: { envy: { lock: { breaks: 5 }, points: 0, stats: { incoming_damage_multiplier: { initialQuality: 1 }, outgoing_damage_multiplier: { initialQuality: 6 } } }, gluttony: { lock: { breaks: 5 }, points: 0, stats: { early_multiplier: { }, late_multiplier: { initialQuality: 9 } } }, greed: { lock: { breaks: 5 }, points: 0, stats: { chance: { initialQuality: 2 }, looting: { initialQuality: 8 }, luck: { initialQuality: 3 } } }, lust: { lock: { breaks: 5 }, points: 0, stats: { amount: { initialQuality: 6 }, time: { initialQuality: 9 } } }, pride: { lock: { breaks: 5 }, points: 0, stats: { multiplier: { initialQuality: 8 } } }, sloth: { lock: { breaks: 5 }, points: 0, stats: { speed: { initialQuality: 3 }, time: { initialQuality: 2 } } }, wrath: { lock: { breaks: 5 }, points: 0, stats: { early_multiplier: { initialQuality: 5 }, late_multiplier: { initialQuality: 9 }, window: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:ring_of_the_seven_deadly_sins" }
+				item: { components: { "relics:data": { abilities: { abilities: { envy: { stats: { incoming_damage_multiplier: { initialQuality: 1 }, outgoing_damage_multiplier: { initialQuality: 6 } } }, gluttony: { stats: { early_multiplier: { }, late_multiplier: { initialQuality: 9 } } }, greed: { stats: { chance: { initialQuality: 2 }, looting: { initialQuality: 8 }, luck: { initialQuality: 3 } } }, lust: { stats: { amount: { initialQuality: 6 }, time: { initialQuality: 9 } } }, pride: { stats: { multiplier: { initialQuality: 8 } } }, sloth: { stats: { speed: { initialQuality: 3 }, time: { initialQuality: 2 } } }, wrath: { stats: { early_multiplier: { initialQuality: 5 }, late_multiplier: { initialQuality: 9 }, window: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:ring_of_the_seven_deadly_sins" }
 				type: "item"
 			}]
 			x: 27.625d
@@ -647,7 +639,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "4B75B7E86679964B"
-				item: { components: { "relics:data": { abilities: { abilities: { reflection: { lock: { breaks: 5 }, points: 0, stats: { bounces: { initialQuality: 9 }, chance: { initialQuality: 5 }, damage: { initialQuality: 1 }, lifetime: { initialQuality: 9 }, piercings: { initialQuality: 5 }, stun: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:reflective_necklace" }
+				item: { components: { "relics:data": { abilities: { abilities: { reflection: { stats: { bounces: { initialQuality: 9 }, chance: { initialQuality: 5 }, damage: { initialQuality: 1 }, lifetime: { initialQuality: 9 }, piercings: { initialQuality: 5 }, stun: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:reflective_necklace" }
 				type: "item"
 			}]
 			x: 14.125d
@@ -659,7 +651,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "2ABDAFA70CAE3BCE"
-				item: { components: { "relics:data": { abilities: { abilities: { glass: { lock: { breaks: 5 }, points: 0, stats: { capacity: { initialQuality: 10 }, max_fluids: { initialQuality: 10 }, speed: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:cut_glass_boot" }
+				item: { components: { "relics:data": { abilities: { abilities: { glass: { stats: { capacity: { initialQuality: 10 }, max_fluids: { initialQuality: 10 }, speed: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:cut_glass_boot" }
 				type: "item"
 			}]
 			x: 24.625d
@@ -671,7 +663,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "79BC78C1C134331B"
-				item: { components: { "relics:data": { abilities: { abilities: { distortion: { lock: { breaks: 5 }, points: 0, stats: { miss_chance: { initialQuality: 1 } } }, glitch: { lock: { breaks: 0 }, points: 0, stats: { fall_damage: { }, phase_time: { initialQuality: 10 }, stability_time: { initialQuality: 8 } } }, illusion: { lock: { breaks: 0 }, points: 0, stats: { duration: { initialQuality: 4 }, echo_radius: { initialQuality: 8 }, interval: { initialQuality: 4 }, stun: { initialQuality: 4 }, stun_radius: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:glitchy_mantle" }
+				item: { components: { "relics:data": { abilities: { abilities: { distortion: { stats: { miss_chance: { initialQuality: 1 } } }, glitch: { stats: { fall_damage: { }, phase_time: { initialQuality: 10 }, stability_time: { initialQuality: 8 } } }, illusion: { stats: { duration: { initialQuality: 4 }, echo_radius: { initialQuality: 8 }, interval: { initialQuality: 4 }, stun: { initialQuality: 4 }, stun_radius: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:glitchy_mantle" }
 				type: "item"
 			}]
 			x: 26.125d
@@ -683,7 +675,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "47FED010DD90362D"
-				item: { components: { "relics:data": { abilities: { abilities: { camouflage: { lock: { breaks: 5 }, points: 0, stats: { absorption: { initialQuality: 8 }, cooldown: { initialQuality: 5 }, heal: { initialQuality: 8 } } }, revival: { lock: { breaks: 0 }, points: 0, stats: { damage: { initialQuality: 9 }, heal: { initialQuality: 5 }, paralysis: { initialQuality: 2 }, radius: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:leafy_mantle" }
+				item: { components: { "relics:data": { abilities: { abilities: { camouflage: { stats: { absorption: { initialQuality: 8 }, cooldown: { initialQuality: 5 }, heal: { initialQuality: 8 } } }, revival: { stats: { damage: { initialQuality: 9 }, heal: { initialQuality: 5 }, paralysis: { initialQuality: 2 }, radius: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:leafy_mantle" }
 				type: "item"
 			}]
 			x: 15.625d
@@ -695,7 +687,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "783B4BE12ABA9E70"
-				item: { components: { "relics:data": { abilities: { abilities: { stable: { lock: { breaks: 5 }, points: 0, stats: { heal: { initialQuality: 4 }, max_slots: { initialQuality: 2 }, resistance: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:rider_flute" }
+				item: { components: { "relics:data": { abilities: { abilities: { stable: { stats: { heal: { initialQuality: 4 }, max_slots: { initialQuality: 2 }, resistance: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:rider_flute" }
 				type: "item"
 			}]
 			x: 14.125d
@@ -708,10 +700,6 @@
 						abilities: {
 							abilities: {
 								skating: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										damage: {
 											initialQuality: 10
@@ -744,7 +732,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "7D75C6BFDFADE596"
-				item: { components: { "relics:data": { abilities: { abilities: { skating: { lock: { breaks: 5 }, points: 0, stats: { damage: { initialQuality: 10 }, ignite: { initialQuality: 9 }, resistance: { initialQuality: 10 }, speed: { initialQuality: 4 }, step_height: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:roller_skate" }
+				item: { components: { "relics:data": { abilities: { abilities: { skating: { stats: { damage: { initialQuality: 10 }, ignite: { initialQuality: 9 }, resistance: { initialQuality: 10 }, speed: { initialQuality: 4 }, step_height: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:roller_skate" }
 				type: "item"
 			}]
 			x: 23.125d
@@ -756,7 +744,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "5F1AD8142DF21F54"
-				item: { components: { "relics:data": { abilities: { abilities: { dispersion: { lock: { breaks: 5 }, points: 0, stats: { distribution_ratio: { initialQuality: 7 }, player_xp_ratio: { initialQuality: 4 }, same_item_bonus: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:experience_disperser" }
+				item: { components: { "relics:data": { abilities: { abilities: { dispersion: { stats: { distribution_ratio: { initialQuality: 7 }, player_xp_ratio: { initialQuality: 4 }, same_item_bonus: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:experience_disperser" }
 				type: "item"
 			}]
 			x: 23.125d
@@ -768,7 +756,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "4D131A1C86AFD690"
-				item: { components: { "relics:data": { abilities: { abilities: { retaliation: { lock: { breaks: 5 }, points: 0, stats: { cooldown: { initialQuality: 8 }, extension: { initialQuality: 4 }, miss_damage: { initialQuality: 8 }, miss_duration: { initialQuality: 7 }, projectile_damage: { initialQuality: 8 }, stun: { initialQuality: 2 }, stun_radius: { initialQuality: 9 }, window: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:shield_of_retaliation" }
+				item: { components: { "relics:data": { abilities: { abilities: { retaliation: { stats: { cooldown: { initialQuality: 8 }, extension: { initialQuality: 4 }, miss_damage: { initialQuality: 8 }, miss_duration: { initialQuality: 7 }, projectile_damage: { initialQuality: 8 }, stun: { initialQuality: 2 }, stun_radius: { initialQuality: 9 }, window: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:shield_of_retaliation" }
 				type: "item"
 			}]
 			x: 18.625d
@@ -780,7 +768,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "7BA80EC4B8040AA1"
-				item: { components: { "relics:data": { abilities: { abilities: { pack: { lock: { breaks: 5 }, points: 0, stats: { damage_modifier: { initialQuality: 6 }, pet_radius: { initialQuality: 8 }, resistance_per_pet: { initialQuality: 10 }, revival_cost: { } } }, slots: { lock: { breaks: 5 }, points: 0, stats: { amount: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:hunting_belt" }
+				item: { components: { "relics:data": { abilities: { abilities: { pack: { stats: { damage_modifier: { initialQuality: 6 }, pet_radius: { initialQuality: 8 }, resistance_per_pet: { initialQuality: 10 }, revival_cost: { } } }, slots: { stats: { amount: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:hunting_belt" }
 				type: "item"
 			}]
 			x: 20.125d
@@ -792,7 +780,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "09E07110691DBDB1"
-				item: { components: { "relics:data": { abilities: { abilities: { sacrifice: { lock: { breaks: 5 }, points: 0, stats: { resistance: { initialQuality: 2 }, stacks: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:sphere_of_self_sacrifice" }
+				item: { components: { "relics:data": { abilities: { abilities: { sacrifice: { stats: { resistance: { initialQuality: 2 }, stacks: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:sphere_of_self_sacrifice" }
 				type: "item"
 			}]
 			x: 17.125d
@@ -804,7 +792,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "49E064750902DBE0"
-				item: { components: { "relics:data": { abilities: { abilities: { gliding: { lock: { breaks: 5 }, points: 0, stats: { damage: { initialQuality: 6 }, efficiency: { initialQuality: 7 }, resistance: { initialQuality: 1 } } }, slots: { lock: { breaks: 5 }, points: 0, stats: { amount: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:kinetic_belt" }
+				item: { components: { "relics:data": { abilities: { abilities: { gliding: { stats: { damage: { initialQuality: 6 }, efficiency: { initialQuality: 7 }, resistance: { initialQuality: 1 } } }, slots: { stats: { amount: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:kinetic_belt" }
 				type: "item"
 			}]
 			x: 21.625d
@@ -816,7 +804,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "50CB32ABE40F8F3A"
-				item: { components: { "relics:data": { abilities: { abilities: { satiety: { lock: { breaks: 5 }, points: 0, stats: { chance: { initialQuality: 8 }, healing: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:chef_hat" }
+				item: { components: { "relics:data": { abilities: { abilities: { satiety: { stats: { chance: { initialQuality: 8 }, healing: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:chef_hat" }
 				type: "item"
 			}]
 			x: 21.625d
@@ -828,7 +816,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "6F2F9FACC5D6EC38"
-				item: { components: { "relics:chorus_staff/charge": 4, "relics:data": { abilities: { abilities: { blink: { lock: { breaks: 5 }, points: 0, stats: { cooldown: { initialQuality: 2 }, distance: { initialQuality: 8 }, max_charge: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:chorus_staff" }
+				item: { components: { "relics:chorus_staff/charge": 4, "relics:data": { abilities: { abilities: { blink: { stats: { cooldown: { initialQuality: 2 }, distance: { initialQuality: 8 }, max_charge: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:chorus_staff" }
 				type: "item"
 			}]
 			x: 12.625d
@@ -840,7 +828,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "76DAFCD6A04785DF"
-				item: { components: { "relics:data": { abilities: { abilities: { fog: { lock: { breaks: 5 }, points: 0, stats: { air_loss: { initialQuality: 8 }, duration: { initialQuality: 8 }, radius: { initialQuality: 3 }, suffocation_damage: { }, tremor: { } } }, gaze: { lock: { breaks: 0 }, points: 0, stats: { charges: { initialQuality: 9 }, damage: { initialQuality: 5 }, range: { initialQuality: 5 }, weakness: { } } }, spectral_escape: { lock: { breaks: 0 }, points: 0, stats: { cooldown: { initialQuality: 9 }, damage: { initialQuality: 7 }, duration: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:ghostly_mantle" }
+				item: { components: { "relics:data": { abilities: { abilities: { fog: { stats: { air_loss: { initialQuality: 8 }, duration: { initialQuality: 8 }, radius: { initialQuality: 3 }, suffocation_damage: { }, tremor: { } } }, gaze: { stats: { charges: { initialQuality: 9 }, damage: { initialQuality: 5 }, range: { initialQuality: 5 }, weakness: { } } }, spectral_escape: { stats: { cooldown: { initialQuality: 9 }, damage: { initialQuality: 7 }, duration: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:ghostly_mantle" }
 				type: "item"
 			}]
 			x: 15.625d
@@ -852,7 +840,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "7B7C2D4D792D8E32"
-				item: { components: { "relics:data": { abilities: { abilities: { constellation: { lock: { breaks: 0 }, points: 0, stats: { constellation_radius: { initialQuality: 10 }, explosion_damage: { initialQuality: 7 }, explosion_radius: { initialQuality: 7 }, star_chance: { initialQuality: 6 }, star_lifetime: { }, stun_duration: { initialQuality: 7 }, tremor_duration: { initialQuality: 5 } } }, invisibility: { lock: { breaks: 0 }, points: 0, stats: { brightness: { initialQuality: 1 }, cooldown: { initialQuality: 9 }, damage: { initialQuality: 10 } } }, phase: { lock: { breaks: 5 }, points: 0, stats: { attack_damage: { initialQuality: 5 }, attack_speed: { initialQuality: 2 }, duration: { initialQuality: 5 }, health_regeneration: { initialQuality: 9 }, max_health: { initialQuality: 6 }, modifier: { initialQuality: 8 } } }, starfall: { lock: { breaks: 0 }, points: 0, stats: { bounce_chance: { initialQuality: 6 }, chance: { initialQuality: 8 }, damage: { initialQuality: 3 }, radius: { initialQuality: 5 }, stun: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:midnight_mantle" }
+				item: { components: { "relics:data": { abilities: { abilities: { constellation: { stats: { constellation_radius: { initialQuality: 10 }, explosion_damage: { initialQuality: 7 }, explosion_radius: { initialQuality: 7 }, star_chance: { initialQuality: 6 }, star_lifetime: { }, stun_duration: { initialQuality: 7 }, tremor_duration: { initialQuality: 5 } } }, invisibility: { stats: { brightness: { initialQuality: 1 }, cooldown: { initialQuality: 9 }, damage: { initialQuality: 10 } } }, phase: { stats: { attack_damage: { initialQuality: 5 }, attack_speed: { initialQuality: 2 }, duration: { initialQuality: 5 }, health_regeneration: { initialQuality: 9 }, max_health: { initialQuality: 6 }, modifier: { initialQuality: 8 } } }, starfall: { stats: { bounce_chance: { initialQuality: 6 }, chance: { initialQuality: 8 }, damage: { initialQuality: 3 }, radius: { initialQuality: 5 }, stun: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:midnight_mantle" }
 				type: "item"
 			}]
 			x: 20.125d
@@ -864,7 +852,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "6246E1789C4DF46D"
-				item: { components: { "relics:data": { abilities: { abilities: { barter: { lock: { breaks: 5 }, points: 0, stats: { items_count: { initialQuality: 10 }, trades: { initialQuality: 4 } } }, looting: { lock: { breaks: 0 }, points: 0, stats: { attack_damage: { initialQuality: 9 }, attack_speed: { initialQuality: 2 }, chance: { initialQuality: 1 }, duration: { initialQuality: 1 }, health: { initialQuality: 7 } } }, neutrality: { lock: { breaks: 5 }, points: 0, stats: { } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:piglin_mask" }
+				item: { components: { "relics:data": { abilities: { abilities: { barter: { stats: { items_count: { initialQuality: 10 }, trades: { initialQuality: 4 } } }, looting: { stats: { attack_damage: { initialQuality: 9 }, attack_speed: { initialQuality: 2 }, chance: { initialQuality: 1 }, duration: { initialQuality: 1 }, health: { initialQuality: 7 } } }, neutrality: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:piglin_mask" }
 				type: "item"
 			}]
 			x: 18.625d
@@ -876,7 +864,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "76607E54F466F6C7"
-				item: { components: { "relics:data": { abilities: { abilities: { bounce: { lock: { breaks: 5 }, points: 0, stats: { damage: { initialQuality: 3 }, damage_modifier: { initialQuality: 6 }, power: { initialQuality: 9 }, radius: { initialQuality: 7 }, stun: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:springy_boot" }
+				item: { components: { "relics:data": { abilities: { abilities: { bounce: { stats: { damage: { initialQuality: 3 }, damage_modifier: { initialQuality: 6 }, power: { initialQuality: 9 }, radius: { initialQuality: 7 }, stun: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:springy_boot" }
 				type: "item"
 			}]
 			x: 18.625d
@@ -888,7 +876,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "0A29E907748F64AF"
-				item: { components: { "relics:data": { abilities: { abilities: { rewind: { lock: { breaks: 5 }, points: 0, stats: { time: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:clot_of_time" }
+				item: { components: { "relics:data": { abilities: { abilities: { rewind: { stats: { time: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:clot_of_time" }
 				type: "item"
 			}]
 			x: 15.625d
@@ -900,7 +888,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "6A8E3D8867F13DA6"
-				item: { components: { "relics:data": { abilities: { abilities: { regeneration: { lock: { breaks: 5 }, points: 0, stats: { max_health: { initialQuality: 6 }, regeneration: { initialQuality: 10 } } }, shock: { lock: { breaks: 5 }, points: 0, stats: { bounces: { initialQuality: 3 }, cooldown: { initialQuality: 6 }, damage: { initialQuality: 8 }, damage_modifier: { initialQuality: 8 }, distance: { initialQuality: 3 }, duration: { initialQuality: 1 }, knockback: { initialQuality: 4 }, paralysis: { }, radius: { initialQuality: 4 }, rings: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:jellyfish_necklace" }
+				item: { components: { "relics:data": { abilities: { abilities: { regeneration: { stats: { max_health: { initialQuality: 6 }, regeneration: { initialQuality: 10 } } }, shock: { stats: { bounces: { initialQuality: 3 }, cooldown: { initialQuality: 6 }, damage: { initialQuality: 8 }, damage_modifier: { initialQuality: 8 }, distance: { initialQuality: 3 }, duration: { initialQuality: 1 }, knockback: { initialQuality: 4 }, paralysis: { }, radius: { initialQuality: 4 }, rings: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:jellyfish_necklace" }
 				type: "item"
 			}]
 			x: 17.125d
@@ -911,7 +899,7 @@
 			id: "045B5D8ECF6C4B78"
 			tasks: [{
 				id: "438B53940637B844"
-				item: { components: { "relics:data": { abilities: { abilities: { glider: { lock: { breaks: 5 }, points: 0, stats: { bounces: { initialQuality: 2 }, fall_speed: { initialQuality: 2 }, strength: { initialQuality: 9 }, vanishing_duration: { initialQuality: 7 } } }, shield: { lock: { breaks: 5 }, points: 0, stats: { cooldown: { initialQuality: 7 }, hits: { initialQuality: 3 }, repel_distance: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:umbrella" }
+				item: { components: { "relics:data": { abilities: { abilities: { glider: { stats: { bounces: { initialQuality: 2 }, fall_speed: { initialQuality: 2 }, strength: { initialQuality: 9 }, vanishing_duration: { initialQuality: 7 } } }, shield: { stats: { cooldown: { initialQuality: 7 }, hits: { initialQuality: 3 }, repel_distance: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:umbrella" }
 				type: "item"
 			}]
 			x: 27.625d
@@ -922,7 +910,7 @@
 			id: "31375174C97C6F5C"
 			tasks: [{
 				id: "235E2E0E3D8F131A"
-				item: { components: { "relics:data": { abilities: { abilities: { drinking: { lock: { breaks: 5 }, points: 0, stats: { air: { initialQuality: 3 }, health: { initialQuality: 6 }, hunger: { initialQuality: 5 }, speed: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:plastic_drinking_hat" }
+				item: { components: { "relics:data": { abilities: { abilities: { drinking: { stats: { air: { initialQuality: 3 }, health: { initialQuality: 6 }, hunger: { initialQuality: 5 }, speed: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:plastic_drinking_hat" }
 				type: "item"
 			}]
 			x: 18.625d
@@ -933,7 +921,7 @@
 			id: "01DC777AFBC223A9"
 			tasks: [{
 				id: "05C0FE3CACED5422"
-				item: { components: { "relics:data": { abilities: { abilities: { drinking: { lock: { breaks: 5 }, points: 0, stats: { air: { initialQuality: 9 }, health: { initialQuality: 9 }, hunger: { initialQuality: 6 }, speed: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:novelty_drinking_hat" }
+				item: { components: { "relics:data": { abilities: { abilities: { drinking: { stats: { air: { initialQuality: 9 }, health: { initialQuality: 9 }, hunger: { initialQuality: 6 }, speed: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:novelty_drinking_hat" }
 				type: "item"
 			}]
 			x: 14.125d
@@ -944,7 +932,7 @@
 			id: "384FF5F6F4A281D1"
 			tasks: [{
 				id: "48BAB32AE390CC87"
-				item: { components: { "relics:data": { abilities: { abilities: { snorkeling: { lock: { breaks: 5 }, points: 0, stats: { drowning_resistance: { initialQuality: 7 }, reserve_duration: { initialQuality: 6 }, water_depth: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:snorkel" }
+				item: { components: { "relics:data": { abilities: { abilities: { snorkeling: { stats: { drowning_resistance: { initialQuality: 7 }, reserve_duration: { initialQuality: 6 }, water_depth: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:snorkel" }
 				type: "item"
 			}]
 			x: 11.125d
@@ -955,7 +943,7 @@
 			id: "7FB76B532A82B969"
 			tasks: [{
 				id: "1F9F3E46484B78A5"
-				item: { components: { "relics:data": { abilities: { abilities: { vision: { lock: { breaks: 5 }, points: 0, stats: { amount: { initialQuality: 4 }, damage_bonus: { initialQuality: 2 }, miss_chance: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:night_vision_goggles" }
+				item: { components: { "relics:data": { abilities: { abilities: { vision: { stats: { amount: { initialQuality: 4 }, damage_bonus: { initialQuality: 2 }, miss_chance: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:night_vision_goggles" }
 				type: "item"
 			}]
 			x: 27.625d
@@ -966,7 +954,7 @@
 			id: "47C9223A072A712F"
 			tasks: [{
 				id: "352A121F36B4EC8B"
-				item: { components: { "relics:data": { abilities: { abilities: { golem_guard: { lock: { breaks: 0 }, points: 0, stats: { damage_reduction_per_golem: { initialQuality: 4 }, max_damage_reduction: { }, radius: { initialQuality: 10 } } }, trade_surge: { lock: { breaks: 5 }, points: 0, stats: { discount: { initialQuality: 1 }, multicast: { initialQuality: 8 }, preserve_chance: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:villager_hat" }
+				item: { components: { "relics:data": { abilities: { abilities: { golem_guard: { stats: { damage_reduction_per_golem: { initialQuality: 4 }, max_damage_reduction: { }, radius: { initialQuality: 10 } } }, trade_surge: { stats: { discount: { initialQuality: 1 }, multicast: { initialQuality: 8 }, preserve_chance: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:villager_hat" }
 				type: "item"
 			}]
 			x: 15.625d
@@ -977,7 +965,7 @@
 			id: "19DC311321A1CA3B"
 			tasks: [{
 				id: "2AC4FBF7354B9802"
-				item: { components: { "relics:data": { abilities: { abilities: { looting: { lock: { breaks: 5 }, points: 0, stats: { animal_bonus: { initialQuality: 7 }, chance: { initialQuality: 4 }, first_kill_bonus: { initialQuality: 2 }, first_kill_window: { initialQuality: 4 }, max_casts: { initialQuality: 8 }, streak_bonus: { }, streak_max_effects: { initialQuality: 9 }, streak_window: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:superstitious_hat" }
+				item: { components: { "relics:data": { abilities: { abilities: { looting: { stats: { animal_bonus: { initialQuality: 7 }, chance: { initialQuality: 4 }, first_kill_bonus: { initialQuality: 2 }, first_kill_window: { initialQuality: 4 }, max_casts: { initialQuality: 8 }, streak_bonus: { }, streak_max_effects: { initialQuality: 9 }, streak_window: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:superstitious_hat" }
 				type: "item"
 			}]
 			x: 24.625d
@@ -988,7 +976,7 @@
 			id: "015C8DCB320FE273"
 			tasks: [{
 				id: "25EFCAC308BB37D3"
-				item: { components: { "relics:data": { abilities: { abilities: { riding: { lock: { breaks: 5 }, points: 0, stats: { absorption: { initialQuality: 7 }, amount: { initialQuality: 9 }, reach: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:cowboy_hat" }
+				item: { components: { "relics:data": { abilities: { abilities: { riding: { stats: { absorption: { initialQuality: 7 }, amount: { initialQuality: 9 }, reach: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:cowboy_hat" }
 				type: "item"
 			}]
 			x: 26.125d
@@ -999,7 +987,7 @@
 			id: "108619D72DDA8A44"
 			tasks: [{
 				id: "67B930E20BE033E1"
-				item: { components: { "relics:data": { abilities: { abilities: { catch: { lock: { breaks: 5 }, points: 0, stats: { chance: { initialQuality: 2 }, heal: { initialQuality: 5 }, max_casts: { }, treasure_chance: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:anglers_hat" }
+				item: { components: { "relics:data": { abilities: { abilities: { catch: { stats: { chance: { initialQuality: 2 }, heal: { initialQuality: 5 }, max_casts: { }, treasure_chance: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:anglers_hat" }
 				type: "item"
 			}]
 			x: 29.125d
@@ -1010,7 +998,7 @@
 			id: "790A15872EE0DE72"
 			tasks: [{
 				id: "14C1BB63AA9D5250"
-				item: { components: { "relics:data": { abilities: { abilities: { fortune: { lock: { breaks: 5 }, points: 0, stats: { chain_max_bonus_casts: { initialQuality: 7 }, chain_max_casts_per_proc: { initialQuality: 9 }, chance: { initialQuality: 9 }, max_casts: { initialQuality: 1 }, pity_per_fail: { initialQuality: 4 }, vein_efficiency_per_block: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:lucky_scarf" }
+				item: { components: { "relics:data": { abilities: { abilities: { fortune: { stats: { chain_max_bonus_casts: { initialQuality: 7 }, chain_max_casts_per_proc: { initialQuality: 9 }, chance: { initialQuality: 9 }, max_casts: { initialQuality: 1 }, pity_per_fail: { initialQuality: 4 }, vein_efficiency_per_block: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:lucky_scarf" }
 				type: "item"
 			}]
 			x: 17.125d
@@ -1021,7 +1009,7 @@
 			id: "52D15140FFA7CFDF"
 			tasks: [{
 				id: "6B097899C475606D"
-				item: { components: { "relics:data": { abilities: { abilities: { invisibility: { lock: { breaks: 5 }, points: 0, stats: { cooldown: { initialQuality: 10 }, damage: { initialQuality: 2 }, delay: { initialQuality: 4 }, regeneration: { initialQuality: 7 }, stun: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:scarf_of_invisibility" }
+				item: { components: { "relics:data": { abilities: { abilities: { invisibility: { stats: { cooldown: { initialQuality: 10 }, damage: { initialQuality: 2 }, delay: { initialQuality: 4 }, regeneration: { initialQuality: 7 }, stun: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:scarf_of_invisibility" }
 				type: "item"
 			}]
 			x: 14.125d
@@ -1032,7 +1020,7 @@
 			id: "0CC99729F600741D"
 			tasks: [{
 				id: "3912AFD5EDBA3884"
-				item: { components: { "relics:data": { abilities: { abilities: { protection: { lock: { breaks: 5 }, points: 0, stats: { fire_duration: { initialQuality: 8 }, invulnerability: { initialQuality: 10 }, survival_chance: { initialQuality: 10 }, undead_damage: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:cross_necklace" }
+				item: { components: { "relics:data": { abilities: { abilities: { protection: { stats: { fire_duration: { initialQuality: 8 }, invulnerability: { initialQuality: 10 }, survival_chance: { initialQuality: 10 }, undead_damage: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:cross_necklace" }
 				type: "item"
 			}]
 			x: 20.125d
@@ -1043,7 +1031,7 @@
 			id: "38344CB9A930CACD"
 			tasks: [{
 				id: "3278D1F3230BECB8"
-				item: { components: { "relics:data": { abilities: { abilities: { panic: { lock: { breaks: 5 }, points: 0, stats: { attack_speed: { initialQuality: 2 }, heal: { initialQuality: 6 }, max_movement: { initialQuality: 4 }, movement: { initialQuality: 5 }, radius: { initialQuality: 3 }, resistance: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:panic_necklace" }
+				item: { components: { "relics:data": { abilities: { abilities: { panic: { stats: { attack_speed: { initialQuality: 2 }, heal: { initialQuality: 6 }, max_movement: { initialQuality: 4 }, movement: { initialQuality: 5 }, radius: { initialQuality: 3 }, resistance: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:panic_necklace" }
 				type: "item"
 			}]
 			x: 17.125d
@@ -1054,7 +1042,7 @@
 			id: "32797A1E0440AF3B"
 			tasks: [{
 				id: "5C26D5B4C97E54D7"
-				item: { components: { "relics:data": { abilities: { abilities: { shock: { lock: { breaks: 5 }, points: 0, stats: { bounces: { initialQuality: 8 }, chance: { initialQuality: 10 }, damage: { initialQuality: 10 }, damage_modifier: { initialQuality: 2 }, distance: { }, tremor_chance: { initialQuality: 3 }, tremor_duration: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:shock_pendant" }
+				item: { components: { "relics:data": { abilities: { abilities: { shock: { stats: { bounces: { initialQuality: 8 }, chance: { initialQuality: 10 }, damage: { initialQuality: 10 }, damage_modifier: { initialQuality: 2 }, distance: { }, tremor_chance: { initialQuality: 3 }, tremor_duration: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:shock_pendant" }
 				type: "item"
 			}]
 			x: 26.125d
@@ -1065,7 +1053,7 @@
 			id: "36176E40257B21E9"
 			tasks: [{
 				id: "1FD16913FAFBE11D"
-				item: { components: { "relics:data": { abilities: { abilities: { fire: { lock: { breaks: 5 }, points: 0, stats: { burning_damage_bonus: { initialQuality: 2 }, chance: { initialQuality: 1 }, fire_duration: { initialQuality: 10 }, healing: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:flame_pendant" }
+				item: { components: { "relics:data": { abilities: { abilities: { fire: { stats: { burning_damage_bonus: { initialQuality: 2 }, chance: { initialQuality: 1 }, fire_duration: { initialQuality: 10 }, healing: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:flame_pendant" }
 				type: "item"
 			}]
 			x: 23.125d
@@ -1076,7 +1064,7 @@
 			id: "02C807E825645735"
 			tasks: [{
 				id: "1B7F970720E9D150"
-				item: { components: { "relics:data": { abilities: { abilities: { poison: { lock: { breaks: 5 }, points: 0, stats: { poison_duration: { initialQuality: 4 }, poison_level: { initialQuality: 10 }, poisoned_damage_bonus: { initialQuality: 9 }, reflect_damage: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:thorn_pendant" }
+				item: { components: { "relics:data": { abilities: { abilities: { poison: { stats: { poison_duration: { initialQuality: 4 }, poison_level: { initialQuality: 10 }, poisoned_damage_bonus: { initialQuality: 9 }, reflect_damage: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:thorn_pendant" }
 				type: "item"
 			}]
 			x: 20.125d
@@ -1087,7 +1075,7 @@
 			id: "0A0360383E1F097E"
 			tasks: [{
 				id: "4D99DC8BF01A6F8E"
-				item: { components: { "relics:data": { abilities: { abilities: { sinking: { lock: { breaks: 5 }, points: 0, stats: { air_restore_speed: { initialQuality: 10 }, immortality_delay: { initialQuality: 3 }, resistance_per_block: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:charm_of_sinking" }
+				item: { components: { "relics:data": { abilities: { abilities: { sinking: { stats: { air_restore_speed: { initialQuality: 10 }, immortality_delay: { initialQuality: 3 }, resistance_per_block: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:charm_of_sinking" }
 				type: "item"
 			}]
 			x: 11.125d
@@ -1098,7 +1086,7 @@
 			id: "036CF9FC7B4F29CC"
 			tasks: [{
 				id: "568DA3DCB90B4A2A"
-				item: { components: { "relics:data": { abilities: { abilities: { jump: { lock: { breaks: 5 }, points: 0, stats: { count: { initialQuality: 9 }, slow_fall_duration: { initialQuality: 4 }, updraft_bonus: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:cloud_in_a_bottle" }
+				item: { components: { "relics:data": { abilities: { abilities: { jump: { stats: { count: { initialQuality: 9 }, slow_fall_duration: { initialQuality: 4 }, updraft_bonus: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:cloud_in_a_bottle" }
 				type: "item"
 			}]
 			x: 18.625d
@@ -1109,7 +1097,7 @@
 			id: "7115F08CF7B0DFBE"
 			tasks: [{
 				id: "194AF913EC0C1520"
-				item: { components: { "relics:data": { abilities: { abilities: { size: { lock: { breaks: 5 }, points: 0, stats: { change_per_second: { initialQuality: 8 }, evasion_per_size: { initialQuality: 9 }, fall_reduction_per_size: { initialQuality: 10 }, min_scale: { initialQuality: 5 }, target_loss_chance_per_size: { initialQuality: 10 }, target_loss_radius: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:charm_of_shrinking" }
+				item: { components: { "relics:data": { abilities: { abilities: { size: { stats: { change_per_second: { initialQuality: 8 }, evasion_per_size: { initialQuality: 9 }, fall_reduction_per_size: { initialQuality: 10 }, min_scale: { initialQuality: 5 }, target_loss_chance_per_size: { initialQuality: 10 }, target_loss_radius: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:charm_of_shrinking" }
 				type: "item"
 			}]
 			x: 29.125d
@@ -1120,7 +1108,7 @@
 			id: "56845FD97A3BFCE9"
 			tasks: [{
 				id: "2F8A86EB797B7AD3"
-				item: { components: { "relics:data": { abilities: { abilities: { lava: { lock: { breaks: 5 }, points: 0, stats: { damage_reduction: { initialQuality: 7 }, duration: { initialQuality: 3 }, low_reserve_speed_bonus: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:obsidian_skull" }
+				item: { components: { "relics:data": { abilities: { abilities: { lava: { stats: { damage_reduction: { initialQuality: 7 }, duration: { initialQuality: 3 }, low_reserve_speed_bonus: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:obsidian_skull" }
 				type: "item"
 			}]
 			x: 21.625d
@@ -1131,7 +1119,7 @@
 			id: "63618155D755427F"
 			tasks: [{
 				id: "7AF1486EB19A177F"
-				item: { components: { "relics:data": { abilities: { abilities: { antidote: { lock: { breaks: 5 }, points: 0, stats: { duration_reduction: { initialQuality: 6 }, immunity_duration: { initialQuality: 2 }, resistance_per_effect: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:antidote_vessel" }
+				item: { components: { "relics:data": { abilities: { abilities: { antidote: { stats: { duration_reduction: { initialQuality: 6 }, immunity_duration: { initialQuality: 2 }, resistance_per_effect: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:antidote_vessel" }
 				type: "item"
 			}]
 			x: 20.125d
@@ -1142,7 +1130,7 @@
 			id: "4E846875A4080A11"
 			tasks: [{
 				id: "49A0722F2B38A56F"
-				item: { components: { "relics:data": { abilities: { abilities: { magnetism: { lock: { breaks: 5 }, points: 0, stats: { radius: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:universal_attractor" }
+				item: { components: { "relics:data": { abilities: { abilities: { magnetism: { stats: { radius: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:universal_attractor" }
 				type: "item"
 			}]
 			x: 12.625d
@@ -1154,7 +1142,7 @@
 			size: 1.0d
 			tasks: [{
 				id: "1F086C730D2D1A2F"
-				item: { components: { "relics:data": { abilities: { abilities: { heart: { lock: { breaks: 5 }, points: 0, stats: { bonus_health: { initialQuality: 8 }, cooldown: { initialQuality: 6 }, full_health_resistance: { initialQuality: 7 }, heavy_hit_threshold: { initialQuality: 8 }, immortality_duration: { initialQuality: 2 }, low_health_heal_bonus: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:crystal_heart" }
+				item: { components: { "relics:data": { abilities: { abilities: { heart: { stats: { bonus_health: { initialQuality: 8 }, cooldown: { initialQuality: 6 }, full_health_resistance: { initialQuality: 7 }, heavy_hit_threshold: { initialQuality: 8 }, immortality_duration: { initialQuality: 2 }, low_health_heal_bonus: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:crystal_heart" }
 				type: "item"
 			}]
 			x: 18.625d
@@ -1165,7 +1153,7 @@
 			id: "42E8EF6BA6EE7A84"
 			tasks: [{
 				id: "79E06FE1A93D401A"
-				item: { components: { "relics:data": { abilities: { abilities: { flying: { lock: { breaks: 5 }, points: 0, stats: { ranged_damage_bonus: { initialQuality: 5 }, resistance: { initialQuality: 4 }, speed_bonus: { initialQuality: 4 }, time: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:helium_flamingo" }
+				item: { components: { "relics:data": { abilities: { abilities: { flying: { stats: { ranged_damage_bonus: { initialQuality: 5 }, resistance: { initialQuality: 4 }, speed_bonus: { initialQuality: 4 }, time: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:helium_flamingo" }
 				type: "item"
 			}]
 			x: 17.125d
@@ -1176,7 +1164,7 @@
 			id: "5B9A58AB608517E1"
 			tasks: [{
 				id: "034C3E0E20B310BC"
-				item: { components: { "relics:data": { abilities: { abilities: { chorus: { lock: { breaks: 5 }, points: 0, stats: { blind_duration: { initialQuality: 10 }, blind_radius: { initialQuality: 7 }, cooldown: { }, regen_boost: { initialQuality: 4 }, regen_boost_duration: { initialQuality: 4 }, vanishing_duration: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:chorus_totem" }
+				item: { components: { "relics:data": { abilities: { abilities: { chorus: { stats: { blind_duration: { initialQuality: 10 }, blind_radius: { initialQuality: 7 }, cooldown: { }, regen_boost: { initialQuality: 4 }, regen_boost_duration: { initialQuality: 4 }, vanishing_duration: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:chorus_totem" }
 				type: "item"
 			}]
 			x: 23.125d
@@ -1187,7 +1175,7 @@
 			id: "3192A98B492852D1"
 			tasks: [{
 				id: "1D0D8F6D24437A86"
-				item: { components: { "relics:data": { abilities: { abilities: { warp: { lock: { breaks: 5 }, points: 0, stats: { blind_duration: { initialQuality: 2 }, blind_radius: { initialQuality: 7 }, cooldown: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:warp_drive" }
+				item: { components: { "relics:data": { abilities: { abilities: { warp: { stats: { blind_duration: { initialQuality: 2 }, blind_radius: { initialQuality: 7 }, cooldown: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:warp_drive" }
 				type: "item"
 			}]
 			x: 14.125d
@@ -1198,7 +1186,7 @@
 			id: "465B8DE91F1F0A6A"
 			tasks: [{
 				id: "1E49FD1A5F96974D"
-				item: { components: { "relics:data": { abilities: { abilities: { digging: { lock: { breaks: 5 }, points: 0, stats: { bare_hands_speed: { initialQuality: 8 }, momentum_per_block: { initialQuality: 6 }, momentum_window: { }, speed: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:digging_claws" }
+				item: { components: { "relics:data": { abilities: { abilities: { digging: { stats: { bare_hands_speed: { initialQuality: 8 }, momentum_per_block: { initialQuality: 6 }, momentum_window: { }, speed: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:digging_claws" }
 				type: "item"
 			}]
 			x: 12.625d
@@ -1209,7 +1197,7 @@
 			id: "6EF76D50DFADB67C"
 			tasks: [{
 				id: "0603C0011DF4E16F"
-				item: { components: { "relics:data": { abilities: { abilities: { feral: { lock: { breaks: 5 }, points: 0, stats: { attack_speed_per_charge: { initialQuality: 8 }, invulnerability_reduction: { initialQuality: 8 }, max_charges: { initialQuality: 9 }, window: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:feral_claws" }
+				item: { components: { "relics:data": { abilities: { abilities: { feral: { stats: { attack_speed_per_charge: { initialQuality: 8 }, invulnerability_reduction: { initialQuality: 8 }, max_charges: { initialQuality: 9 }, window: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:feral_claws" }
 				type: "item"
 			}]
 			x: 12.625d
@@ -1220,7 +1208,7 @@
 			id: "107F0152E1992CF5"
 			tasks: [{
 				id: "1C7572CC30B3A3E3"
-				item: { components: { "relics:data": { abilities: { abilities: { power: { lock: { breaks: 5 }, points: 0, stats: { armor_ignore: { initialQuality: 3 }, hits_required: { initialQuality: 3 }, power_damage_bonus: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:power_glove" }
+				item: { components: { "relics:data": { abilities: { abilities: { power: { stats: { armor_ignore: { initialQuality: 3 }, hits_required: { initialQuality: 3 }, power_damage_bonus: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:power_glove" }
 				type: "item"
 			}]
 			x: 15.625d
@@ -1231,7 +1219,7 @@
 			id: "3E601F1FD232147F"
 			tasks: [{
 				id: "49416B6400D77F93"
-				item: { components: { "relics:data": { abilities: { abilities: { flame: { lock: { breaks: 5 }, points: 0, stats: { burning_damage_bonus: { initialQuality: 7 }, fire_duration: { initialQuality: 5 }, spark_count: { initialQuality: 3 }, spark_damage: { initialQuality: 3 }, spark_fire_duration: { initialQuality: 3 }, spread_fire_duration: { initialQuality: 3 }, spread_radius: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:fire_gauntlet" }
+				item: { components: { "relics:data": { abilities: { abilities: { flame: { stats: { burning_damage_bonus: { initialQuality: 7 }, fire_duration: { initialQuality: 5 }, spark_count: { initialQuality: 3 }, spark_damage: { initialQuality: 3 }, spark_fire_duration: { initialQuality: 3 }, spread_fire_duration: { initialQuality: 3 }, spread_radius: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:fire_gauntlet" }
 				type: "item"
 			}]
 			x: 23.125d
@@ -1242,7 +1230,7 @@
 			id: "5F2F62193EA16B69"
 			tasks: [{
 				id: "1A81DD5A94C8BEF8"
-				item: { components: { "relics:data": { abilities: { abilities: { piston: { lock: { breaks: 5 }, points: 0, stats: { distance_bonus_per_block: { }, empty_hand_knockback: { initialQuality: 2 }, range_bonus: { initialQuality: 3 }, stun_duration: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:pocket_piston" }
+				item: { components: { "relics:data": { abilities: { abilities: { piston: { stats: { distance_bonus_per_block: { }, empty_hand_knockback: { initialQuality: 2 }, range_bonus: { initialQuality: 3 }, stun_duration: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:pocket_piston" }
 				type: "item"
 			}]
 			x: 17.125d
@@ -1253,7 +1241,7 @@
 			id: "46085729945D075A"
 			tasks: [{
 				id: "67F4A25BB75F2C7A"
-				item: { components: { "relics:data": { abilities: { abilities: { vampire: { lock: { breaks: 5 }, points: 0, stats: { kill_heal: { initialQuality: 8 }, lifesteal: { initialQuality: 10 }, max_streak_bonuses: { initialQuality: 10 }, overheal_absorption_cap: { initialQuality: 7 }, streak_heal_bonus: { }, streak_window: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:vampiric_glove" }
+				item: { components: { "relics:data": { abilities: { abilities: { vampire: { stats: { kill_heal: { initialQuality: 8 }, lifesteal: { initialQuality: 10 }, max_streak_bonuses: { initialQuality: 10 }, overheal_absorption_cap: { initialQuality: 7 }, streak_heal_bonus: { }, streak_window: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:vampiric_glove" }
 				type: "item"
 			}]
 			x: 21.625d
@@ -1264,7 +1252,7 @@
 			id: "544B406A332CA352"
 			tasks: [{
 				id: "19777072CA24EFC0"
-				item: { components: { "relics:data": { abilities: { abilities: { hook: { lock: { breaks: 5 }, points: 0, stats: { entities_pull_radius: { initialQuality: 2 }, experience_bonus: { initialQuality: 10 }, experience_pull_radius: { initialQuality: 8 }, steal_chance: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:golden_hook" }
+				item: { components: { "relics:data": { abilities: { abilities: { hook: { stats: { entities_pull_radius: { initialQuality: 2 }, experience_bonus: { initialQuality: 10 }, experience_pull_radius: { initialQuality: 8 }, steal_chance: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:golden_hook" }
 				type: "item"
 			}]
 			x: 15.625d
@@ -1275,7 +1263,7 @@
 			id: "527ED39FB02295DE"
 			tasks: [{
 				id: "14C1EFC4C9FF82C7"
-				item: { components: { "relics:data": { abilities: { abilities: { hunger_mining: { lock: { breaks: 5 }, points: 0, stats: { food_boost: { }, food_boost_duration: { initialQuality: 1 }, hunger_restore_chance: { initialQuality: 3 }, speed_per_hunger: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:onion_ring" }
+				item: { components: { "relics:data": { abilities: { abilities: { hunger_mining: { stats: { food_boost: { }, food_boost_duration: { initialQuality: 1 }, hunger_restore_chance: { initialQuality: 3 }, speed_per_hunger: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:onion_ring" }
 				type: "item"
 			}]
 			x: 24.625d
@@ -1286,7 +1274,7 @@
 			id: "484F22F7EF52C979"
 			tasks: [{
 				id: "04C775C57F595CEC"
-				item: { components: { "relics:data": { abilities: { abilities: { heating: { lock: { breaks: 5 }, points: 0, stats: { fortune_chance: { initialQuality: 9 }, fortune_max_casts: { initialQuality: 6 }, ignite_duration: { initialQuality: 4 }, smelt_chance: { initialQuality: 6 }, stack_bonus: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:pickaxe_heater" }
+				item: { components: { "relics:data": { abilities: { abilities: { heating: { stats: { fortune_chance: { initialQuality: 9 }, fortune_max_casts: { initialQuality: 6 }, ignite_duration: { initialQuality: 4 }, smelt_chance: { initialQuality: 6 }, stack_bonus: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:pickaxe_heater" }
 				type: "item"
 			}]
 			x: 24.625d
@@ -1297,7 +1285,7 @@
 			id: "58F7CA568754A68B"
 			tasks: [{
 				id: "665589714F080985"
-				item: { components: { "relics:data": { abilities: { abilities: { water_dash: { lock: { breaks: 5 }, points: 0, stats: { jump_bonus: { initialQuality: 9 }, recovery_time: { initialQuality: 9 }, speed_penalty: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:aqua_dashers" }
+				item: { components: { "relics:data": { abilities: { abilities: { water_dash: { stats: { jump_bonus: { initialQuality: 9 }, recovery_time: { initialQuality: 9 }, speed_penalty: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:aqua_dashers" }
 				type: "item"
 			}]
 			x: 21.625d
@@ -1308,7 +1296,7 @@
 			id: "1BAC9E056B400F31"
 			tasks: [{
 				id: "6EFE717D15677204"
-				item: { components: { "relics:data": { abilities: { abilities: { withering: { lock: { breaks: 5 }, points: 0, stats: { chance: { initialQuality: 2 }, spread_duration: { }, spread_radius: { initialQuality: 2 }, wither_duration: { initialQuality: 1 }, wither_level: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:withered_bracelet" }
+				item: { components: { "relics:data": { abilities: { abilities: { withering: { stats: { chance: { initialQuality: 2 }, spread_duration: { }, spread_radius: { initialQuality: 2 }, wither_duration: { initialQuality: 1 }, wither_level: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:withered_bracelet" }
 				type: "item"
 			}]
 			x: 29.125d
@@ -1319,7 +1307,7 @@
 			id: "76B4D559F6284AED"
 			tasks: [{
 				id: "079CD17724C21E45"
-				item: { components: { "relics:data": { abilities: { abilities: { jump: { lock: { breaks: 5 }, points: 0, stats: { duration: { initialQuality: 9 }, impact_damage_bonus: { initialQuality: 6 }, repel_radius: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:bunny_hoppers" }
+				item: { components: { "relics:data": { abilities: { abilities: { jump: { stats: { duration: { initialQuality: 9 }, impact_damage_bonus: { initialQuality: 6 }, repel_radius: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:bunny_hoppers" }
 				type: "item"
 			}]
 			x: 20.125d
@@ -1330,7 +1318,7 @@
 			id: "1A8D470CA28BD267"
 			tasks: [{
 				id: "0491752AF48CA626"
-				item: { components: { "relics:data": { abilities: { abilities: { feline_aura: { lock: { breaks: 5 }, points: 0, stats: { crouch_speed_bonus: { initialQuality: 6 }, fall_damage_reduction: { initialQuality: 7 }, radius: { initialQuality: 10 } } }, nine_lives: { lock: { breaks: 5 }, points: 0, stats: { evasion_chance: { initialQuality: 4 }, survival_chance: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:kitty_slippers" }
+				item: { components: { "relics:data": { abilities: { abilities: { feline_aura: { stats: { crouch_speed_bonus: { initialQuality: 6 }, fall_damage_reduction: { initialQuality: 7 }, radius: { initialQuality: 10 } } }, nine_lives: { stats: { evasion_chance: { initialQuality: 4 }, survival_chance: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:kitty_slippers" }
 				type: "item"
 			}]
 			x: 24.625d
@@ -1341,7 +1329,7 @@
 			id: "1EB8C9EBDF24C4DD"
 			tasks: [{
 				id: "4187EE4824EE285C"
-				item: { components: { "relics:data": { abilities: { abilities: { runner: { lock: { breaks: 5 }, points: 0, stats: { jump_charge_bonus: { initialQuality: 8 }, max_speed_bonus: { initialQuality: 3 }, max_step_bonus: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:running_shoes" }
+				item: { components: { "relics:data": { abilities: { abilities: { runner: { stats: { jump_charge_bonus: { initialQuality: 8 }, max_speed_bonus: { initialQuality: 3 }, max_step_bonus: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:running_shoes" }
 				type: "item"
 			}]
 			x: 18.625d
@@ -1352,7 +1340,7 @@
 			id: "4FAAC64E6B60AA7F"
 			tasks: [{
 				id: "3BCB17BCA8A7257C"
-				item: { components: { "relics:data": { abilities: { abilities: { snow: { lock: { breaks: 5 }, points: 0, stats: { linger_duration: { initialQuality: 3 }, speed_bonus: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:snowshoes" }
+				item: { components: { "relics:data": { abilities: { abilities: { snow: { stats: { linger_duration: { initialQuality: 3 }, speed_bonus: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:snowshoes" }
 				type: "item"
 			}]
 			x: 27.625d
@@ -1363,7 +1351,7 @@
 			id: "0F55A00A02272383"
 			tasks: [{
 				id: "134B567B3D930678"
-				item: { components: { "relics:data": { abilities: { abilities: { resistance: { lock: { breaks: 5 }, points: 0, stats: { modifier: { initialQuality: 9 } } }, wall_slide: { lock: { breaks: 0 }, points: 0, stats: { damage_resistance: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:steadfast_spikes" }
+				item: { components: { "relics:data": { abilities: { abilities: { resistance: { stats: { modifier: { initialQuality: 9 } } }, wall_slide: { stats: { damage_resistance: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:steadfast_spikes" }
 				type: "item"
 			}]
 			x: 21.625d
@@ -1374,7 +1362,7 @@
 			id: "439E6090019E81BD"
 			tasks: [{
 				id: "5CEC1F637A3DF71C"
-				item: { components: { "relics:data": { abilities: { abilities: { swim: { lock: { breaks: 5 }, points: 0, stats: { air_loss_reduction: { }, evasion: { initialQuality: 1 }, speed: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:flippers" }
+				item: { components: { "relics:data": { abilities: { abilities: { swim: { stats: { air_loss_reduction: { }, evasion: { initialQuality: 1 }, speed: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:flippers" }
 				type: "item"
 			}]
 			x: 26.125d
@@ -1385,7 +1373,7 @@
 			id: "3FCBEC1ACEE004AC"
 			tasks: [{
 				id: "59E43149290E2518"
-				item: { components: { "relics:data": { abilities: { abilities: { devouring: { lock: { breaks: 5 }, points: 0, stats: { cooldown: { initialQuality: 1 }, fertilizer_interval: { initialQuality: 9 }, healing: { initialQuality: 1 }, hunger_restore: { initialQuality: 7 }, restoration_delay: { initialQuality: 9 }, saturation_restore: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:rooted_boots" }
+				item: { components: { "relics:data": { abilities: { abilities: { devouring: { stats: { cooldown: { initialQuality: 1 }, fertilizer_interval: { initialQuality: 9 }, healing: { initialQuality: 1 }, hunger_restore: { initialQuality: 7 }, restoration_delay: { initialQuality: 9 }, saturation_restore: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:rooted_boots" }
 				type: "item"
 			}]
 			x: 27.625d
@@ -1396,7 +1384,7 @@
 			id: "121171EAE82FD4B8"
 			tasks: [{
 				id: "626A0AF5648F421E"
-				item: { components: { "relics:data": { abilities: { abilities: { lava_stride: { lock: { breaks: 5 }, points: 0, stats: { jump_bonus: { initialQuality: 8 }, recovery_time: { initialQuality: 2 }, speed_penalty: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:strider_shoes" }
+				item: { components: { "relics:data": { abilities: { abilities: { lava_stride: { stats: { jump_bonus: { initialQuality: 8 }, recovery_time: { initialQuality: 2 }, speed_penalty: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:strider_shoes" }
 				type: "item"
 			}]
 			x: 21.625d
@@ -1407,7 +1395,7 @@
 			id: "2B66A819A1864A2D"
 			tasks: [{
 				id: "6D67B8EF19601AF1"
-				item: { components: { "relics:data": { abilities: { abilities: { push: { lock: { breaks: 5 }, points: 0, stats: { chance: { initialQuality: 2 }, cloud_spawn_chance: { initialQuality: 8 }, cooldown: { initialQuality: 6 }, distance: { initialQuality: 2 }, paralysis_duration: { initialQuality: 7 }, paralysis_radius: { initialQuality: 5 }, retaliation_chance: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:whoopee_cushion" }
+				item: { components: { "relics:data": { abilities: { abilities: { push: { stats: { chance: { initialQuality: 2 }, cloud_spawn_chance: { initialQuality: 8 }, cooldown: { initialQuality: 6 }, distance: { initialQuality: 2 }, paralysis_duration: { initialQuality: 7 }, paralysis_radius: { initialQuality: 5 }, retaliation_chance: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:whoopee_cushion" }
 				type: "item"
 			}]
 			x: 20.125d

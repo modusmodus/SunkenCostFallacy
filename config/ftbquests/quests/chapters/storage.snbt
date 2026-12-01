@@ -722,19 +722,6 @@
 			y: -0.5d
 		}
 		{
-			icon: {
-				id: "minecraft:enchanted_book"
-			}
-			id: "7EF57BBEAA4B6B08"
-			min_width: 300
-			tasks: [{
-				id: "21FBC4E0F668347C"
-				type: "checkmark"
-			}]
-			x: 2.0d
-			y: 0.0d
-		}
-		{
 			dependencies: ["5E4BC0F59C90433A"]
 			id: "1FE17B1C7C639F88"
 			shape: "gear"

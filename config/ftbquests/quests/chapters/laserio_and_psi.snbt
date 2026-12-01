@@ -8,20 +8,9 @@
 	}
 	id: "1F806326851C30FE"
 	images: [ ]
-	order_index: 5
+	order_index: 2
 	quest_links: [ ]
 	quests: [
-		{
-			id: "6CD18B1F830DB2E5"
-			shape: "gear"
-			size: 1.5d
-			tasks: [{
-				id: "77CF213D7C07AE9D"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 0.0d
-		}
 		{
 			id: "0B25EF0531B7208F"
 			tasks: [{
@@ -38,24 +27,6 @@
 				type: "checkmark"
 			}]
 			x: -4.5d
-			y: -1.5d
-		}
-		{
-			id: "7E2A8537FC696B4A"
-			tasks: [{
-				id: "0FE9E09571CEBF55"
-				type: "checkmark"
-			}]
-			x: 2.5d
-			y: -1.5d
-		}
-		{
-			id: "2D312FE100D35FA1"
-			tasks: [{
-				id: "0639151D60CCFC30"
-				type: "checkmark"
-			}]
-			x: 4.5d
 			y: -1.5d
 		}
 	]
