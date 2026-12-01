@@ -1508,7 +1508,7 @@ metafile = true
 
 [[files]]
 file = "mods/more-relics.pw.toml"
-hash = "38532eb3c93387c42cf03fc3f1b21c3c2f0b4fbdcfd76fd327e95b48e799f414"
+hash = "19b734d6dfc2a22b5ecebf175df3de73336e13bff8110a159a0c151595553885"
 metafile = true
 
 [[files]]
