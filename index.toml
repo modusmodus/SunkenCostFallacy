@@ -2146,7 +2146,3 @@ metafile = true
 file = "mods/zfastnoise.pw.toml"
 hash = "b24c213b8727e80ca559670e97971c735c4dc4be1d1a4bd637c41450e7654c1e"
 metafile = true
-
-[[files]]
-file = "xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
-hash = "b305871cc6d3ca7dc579f6eec4b051cd6d71d2c89ecc4cb076a0bf6b22121138"
