@@ -18,8 +18,8 @@
     "displayNameWhenIconFails": true,
     "entityNumber": 1000.0,
     "alwaysDisplayNametags": false,
-    "dotSize": 2.0,
     "startFadingAt": 0.0,
+    "dotSize": 2.0,
     "renderOverMinimapFrame": 1.0,
     "icons": 1.0,
     "heightLimit": 20.0,
@@ -53,6 +53,7 @@
           "settingOverrides": {
             "renderOrder": 6.0,
             "color": 15.0,
+            "icons": 2.0,
             "heightLimit": 2050.0
           },
           "subCategories": [
@@ -141,9 +142,7 @@
           "excludeList": [],
           "name": "gui.xaero_entity_category_friendly",
           "protection": true,
-          "settingOverrides": {
-            "icons": 0.0
-          },
+          "settingOverrides": {},
           "subCategories": [
             {
               "hardInclude": "tamed",
