@@ -485,6 +485,18 @@ file = "config/wwoo/config.json5"
 hash = "d11370ac44b7af777dbe81ce47654b3c6db52387438d23489c8c0ecfece3acac"
 
 [[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "d46dfe4bfd416bfcdd2b757d33744b4e4595f489b6507eae3c62f5389b11a7c1"
+
+[[files]]
+file = "config/xaero/minimap/common.cfg"
+hash = "3d797674c3b040f73ddfc00926f0e00fbee0fd8ce310b36a5623b858210f70d3"
+
+[[files]]
+file = "config/xaero/world-map/common.cfg"
+hash = "e9bc7f87e112872f3d9043a8094c2dbed47ce5adcc0f7fb9d70aebd361e2e131"
+
+[[files]]
 file = "configureddefaults/config/DistantHorizons.toml"
 hash = "f69904e14ded39523ecd390ad6a9f31341c5187097ace5ced18a2e44038fc58e"
 
@@ -539,6 +551,26 @@ hash = "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
 [[files]]
 file = "configureddefaults/config/vanillabackport-client.toml"
 hash = "de00b7f83a5a5345e1a26373eb02c63ce9f9465f3ed2389fc38c1d593a05361c"
+
+[[files]]
+file = "configureddefaults/config/xaero/minimap/client.cfg"
+hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
+
+[[files]]
+file = "configureddefaults/config/xaero/minimap/profiles/default.cfg"
+hash = "a83290e824433e04f82dcae6a3cea2c7149e7dbdcc14bd18dc1fb8b8fe833fac"
+
+[[files]]
+file = "configureddefaults/config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
+hash = "b305871cc6d3ca7dc579f6eec4b051cd6d71d2c89ecc4cb076a0bf6b22121138"
+
+[[files]]
+file = "configureddefaults/config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
+
+[[files]]
+file = "configureddefaults/config/xaero/world-map/client.cfg"
+hash = "33bcf15d5706daf090323b03c16e357c44bdb8e5f29a2f65ef839316b6e94c5f"
 
 [[files]]
 file = "mods/ConstructionSticks-1.21.1-1.5.0.jar"
@@ -2110,3 +2142,7 @@ metafile = true
 file = "mods/zfastnoise.pw.toml"
 hash = "b24c213b8727e80ca559670e97971c735c4dc4be1d1a4bd637c41450e7654c1e"
 metafile = true
+
+[[files]]
+file = "xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
+hash = "b305871cc6d3ca7dc579f6eec4b051cd6d71d2c89ecc4cb076a0bf6b22121138"
