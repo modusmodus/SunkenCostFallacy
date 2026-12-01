@@ -607,7 +607,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "744d3eb6a404b2275db0b688ccc302c21d043679f06d4bbb35e34f49b429d4aa"
+hash = "6d87dd5fc4ef39953e7cf437a0ae0ddc929bd9cb98dd81fd97ed82ed9924a6c3"
 metafile = true
 
 [[files]]
@@ -1298,7 +1298,7 @@ metafile = true
 
 [[files]]
 file = "mods/industrial-foregoing.pw.toml"
-hash = "7f8fdc1a570000b9e4fb07a77447b5579266848b7486f6b8992ac4506d8e2524"
+hash = "ba23075f690dafeee159499714c2810736e37f362e509763fcf3a838027181d0"
 metafile = true
 
 [[files]]
@@ -1684,7 +1684,7 @@ metafile = true
 
 [[files]]
 file = "mods/reliquified-artifacts.pw.toml"
-hash = "f5632c144898b229e06271e32bc7393f506c1e743fd84cd4300a1045e9cbc421"
+hash = "27e03e10eca04d8cf82a0e873aafcf38fa1f623b1491be5b8a4111016fe03b8a"
 metafile = true
 
 [[files]]
