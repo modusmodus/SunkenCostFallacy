@@ -28,7 +28,7 @@ Custom exploration, RPG, boss progression, and tech modpack built for multiplaye
 ## **Guides to Pack Mods**
 
 ### Tech, Automation & Magic
-* [Applied Energistics 2 (AE2) Guide](https://guide.appliedenergistics.org/) — ME networks, channels, autocrafting (ExtendedAE, Advanced AE, MEGA Cells, AppliedFlux, ME Requester), and alternative BadMeteoroid Certus progression.
+* [Applied Energistics 2 (AE2) Guide](https://guide.appliedenergistics.org/1.21.1/) — ME networks, channels, autocrafting (ExtendedAE, Advanced AE, MEGA Cells, AppliedFlux, ME Requester), and alternative BadMeteoroid Certus progression.
 * [Powah! Rearchitected Guide](https://://minecraft-guides.compowah-rearchitected/) — Power generation tiers (Starter to Nitro), reactors, and wireless Ender cells.
 * [Industrial Foregoing Guide](https://://minecraft-guides.comindustrial-foregoing/) — Latex, plastic, machine frames, automated farming, and Soul Surge (Industrial Foregoing Souls) processing.
 * [LaserIO Wiki & Guide](https://://minecraft-guides.comlaserio/) — Wireless laser nodes, item/fluid/energy/redstone cards, filters, overclockers, and cross-dimensional connectors.
