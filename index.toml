@@ -533,6 +533,10 @@ file = "configureddefaults/config/entityculling.json"
 hash = "9b3a73bf854c3a2531ace74b8e14a2c4215ee9a802be387101d52f7b6b3aca7e"
 
 [[files]]
+file = "configureddefaults/config/ftblibrary-client.snbt"
+hash = "620e080dfd6851a2077bfb558c65c50ad77bc8a83e0485f0bba1b15d1fc8f5df"
+
+[[files]]
 file = "configureddefaults/config/ftbultimine-client.snbt"
 hash = "450678a613fe3fab00b70481cfdc79c76695eda11804226e43b196153bed2359"
 
