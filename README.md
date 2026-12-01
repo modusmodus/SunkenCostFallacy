@@ -64,7 +64,7 @@ Custom exploration, RPG, boss progression, and tech modpack built for multiplaye
 
 ### Relics, Gear & Enchanting
 * [Apotheosis Guide & Wiki](https://://minecraft-guides.comapotheosis/wiki/) — World tiers, affix gear, gem socketing, enchanting, and spawner modifiers.
-* [Relics & Reliquified Mechanics Guide](https://://minecraft-guides.comrelics/wiki/how-relics-work/) — Relic leveling, stat rerolling, constellations, and Mimics (Relics, Artifacts, More Relics, Reliquified).
+* [Relics & Reliquified Mechanics Guide](https://://minecraft-guides.comrelics/wiki/how-relics-work/) — Relic leveling, stat rerolling, constellations, and Mimics (Relics, Artifacts, Reliquified).
 * [Simply Swords Guide](https://://minecraft-guides.comsimply-swords/) — Weapon archetypes, Runic powers, and awakening Unique weapons (Simply Swords + Simply More).
 
 ### Genetics, Trees & Bees
