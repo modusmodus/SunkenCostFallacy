@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Reverts WWOO 2.6.7 sculk mushroom_fields override back to vanilla Mooshroom Island"
+  }
+}

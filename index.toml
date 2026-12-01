@@ -409,6 +409,14 @@ file = "config/paxi/datapacks/wda_airship_balance/pack.mcmeta"
 hash = "d52d2a31ee7e52397b6a1c37c29d625f05234de9026d90744ab5d3241fd1470d"
 
 [[files]]
+file = "config/paxi/datapacks/wwoo_mushroom_fix/data/minecraft/worldgen/biome/mushroom_fields.json"
+hash = "0c0be7773435d38d02316c6870042c5eda2e27c372e18fddb4e568a326c33b67"
+
+[[files]]
+file = "config/paxi/datapacks/wwoo_mushroom_fix/pack.mcmeta"
+hash = "2e2969fa06f39962b644193154bf7876db41a9bfcac0896b4ef174b3aa37d481"
+
+[[files]]
 file = "config/paxi/resourcepack_load_order.json"
 hash = "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293"
 
@@ -458,7 +466,7 @@ hash = "0655c4034f7e6517bf2866f14ba0b580402b53360bf8e11baccad4adf80587f2"
 
 [[files]]
 file = "config/sparsestructures.json5"
-hash = "bedc8a641aea5fe665865dbc46ab8cb5f168f31e513e8d3925a916c96adb27a7"
+hash = "64de05e192c529a7ddaf3ef752de08159e6b3605b4b830b00de8c6087a500774"
 
 [[files]]
 file = "config/stonezone-hazardous.toml"
