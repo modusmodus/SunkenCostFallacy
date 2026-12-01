@@ -20,12 +20,11 @@ Custom exploration, RPG, boss progression, and tech modpack built for multiplaye
 
 ## Pack Progression Highlights
 * **Early & Dedicated Flight (Early Elytra + Elytra Slot + Better Flight):** Craft an **Early Elytra** before reaching the End and equip any Elytra in your dedicated Curios **Back** slot alongside a chestplate.
-* **Boss Persistence Buffs (Deus Ex Machina):** Drink a **Bottle of Ambrosia** to enable adaptive boss scaling—each death to a boss grants stacking resistance and bonus damage against that boss until you defeat it.
 * **Varied Diet & Fishing (Spice of Life: Lime Pie Edition + Aquaculture 2):** Eat a variety of cooked meals to unlock permanent heart and nutrition bonuses, and upgrade fishing rods/hooks for rare catch progression.
 
 ---
 
-## **Guides to Pack Mods**
+## **Individual Mod Guides**
 
 ### Bosses & Combat
 * [L'Ender's Cataclysm Wiki](https://://minecraft-guides.comcataclysm/) — Boss summoning, arena mechanics, and endgame weapons/armor.
@@ -36,7 +35,6 @@ Custom exploration, RPG, boss progression, and tech modpack built for multiplaye
 * [Aquamirae Wiki](https://://minecraft-guides.comaquamirae/wiki/) — Deep Frozen Ocean Ice Maze, Captain Cornelia (Shell Horn), and Terrible/Abyssal gear.
 * [Gateways to Eternity Guide](https://://minecraft-guides.comgateways-to-eternity/) — Crafting Gate Pearls and surviving wave-based combat challenges.
 * [Qliphoth Awakening Overview](https://://curseforge.comqliphoth-awakening) — Endgame boss encounters, dimensions, and corrupted equipment.
-* [Deus Ex Machina Overview](https://://curseforge.comdeus-ex-machina-reborn) — Bottle of Ambrosia mechanic for stacking boss-death resistance and damage buffs.
 
 ### Storage, Building & Villagers
 * [Sophisticated Storage Guide](https://://minecraft-guides.comsophisticated-storage/) — Upgradeable barrels, chests, Limited Barrels, Storage Controllers, and stack/compacting upgrades.
