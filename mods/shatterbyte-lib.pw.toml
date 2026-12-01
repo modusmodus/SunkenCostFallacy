@@ -1,13 +1,13 @@
 name = "ShatterLib | OctoLib"
-filename = "OctoLib-NEOFORGE-0.6.3.3-1.21.jar"
+filename = "OctoLib-NEOFORGE-0.6.3.3+1.21.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "13f9804713b57daf4b1f3a519dabd3225c51ef67"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/RH2KUdKJ/versions/aIleBDMN/OctoLib-NEOFORGE-0.6.3.3%2B1.21.jar"
+hash-format = "sha512"
+hash = "f7b2b16890a5c4cc361f2b8352643d29a7608c57099136f27b3320bed0b90ec8013bc2a1ae20a165cf207f980b32557c7f770007fce44ea1cdae50b679478a8e"
 
 [update]
-[update.curseforge]
-file-id = 9809320
-project-id = 916747
+[update.modrinth]
+mod-id = "RH2KUdKJ"
+version = "aIleBDMN"
