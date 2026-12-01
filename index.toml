@@ -1544,7 +1544,7 @@ hash = "242267afa324352130adb2263a5667e421c6f4c573ad0dfe0565971255ea5a1e"
 
 [[files]]
 file = "mods/open-parties-and-claims.pw.toml"
-hash = "7ca184ae30153e0128135b28491c4b7da04133ebf8222ab82133cdb2d9d155da"
+hash = "9bc581a73855a1dbd2b40147e8259eec7e863b0586aee5d3f9be5dba98a19967"
 metafile = true
 
 [[files]]
@@ -1904,7 +1904,7 @@ metafile = true
 
 [[files]]
 file = "mods/the-bumblezone.pw.toml"
-hash = "3deed888cf26a81cae292ff4c54af7968f7414705414c18df171035faf42137b"
+hash = "4035465bf59f3f412efc649487c5d0021796b2e801788a701df24bdc100fb660"
 metafile = true
 
 [[files]]
@@ -1919,7 +1919,7 @@ metafile = true
 
 [[files]]
 file = "mods/titanium.pw.toml"
-hash = "01fa889082fbcae62d6dd07d4220032a1d4018edbcd82a28c54e44a8556157b2"
+hash = "fdf9bff65f31ef5756146b0043bddca021e62fa973e1db1d4e2b722d2e8c4b68"
 metafile = true
 
 [[files]]
