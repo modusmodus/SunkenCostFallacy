@@ -1431,8 +1431,8 @@ hash = "bc3e79ec7c82f0e4b752ba7f41709e1e87e25169cf96b7c38dafefeaf876a80f"
 metafile = true
 
 [[files]]
-file = "mods/openmodularturrets-4.0.1-mc1.21.11-neoforge.jar"
-hash = "458168cf64b0c8ed36cba7417802482c434cfd1c1d769522c944cd87a806879d"
+file = "mods/openmodularturrets-4.0.1-mc1.21.1-neoforge.jar"
+hash = "c07bf9582ec95aa8e2941bd0f9d5f11711f72bc2c1e9182e7aac0da07ddd4145"
 
 [[files]]
 file = "mods/overflowing-bars.pw.toml"
