@@ -113,6 +113,10 @@ file = "config/lootr-common.toml"
 hash = "4fa249b66311dc80df8d14cfee3dcf60401fb04099067c806d18f376d5038dc8"
 
 [[files]]
+file = "config/modernfix-mixins.properties"
+hash = "b2747e9a38e5966f07f62445cdc192bdc48778ac1ea7da99a58d4a244bfd7b97"
+
+[[files]]
 file = "config/naturalist-server.toml"
 hash = "bef42c48a6b19821cac09b59f3b02a714a76e2a50a1dd3908c414522864222df"
 
