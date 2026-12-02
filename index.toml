@@ -1421,11 +1421,6 @@ file = "mods/netherportalfix-neoforge-1.21.1-21.1.1.jar"
 hash = "242267afa324352130adb2263a5667e421c6f4c573ad0dfe0565971255ea5a1e"
 
 [[files]]
-file = "mods/omt.pw.toml"
-hash = "577cb665bfbd3db166a43cbbc3cb97a50af6f8879e698cef5b1a87cce24d9e7d"
-metafile = true
-
-[[files]]
 file = "mods/open-parties-and-claims.pw.toml"
 hash = "9bc581a73855a1dbd2b40147e8259eec7e863b0586aee5d3f9be5dba98a19967"
 metafile = true
@@ -1434,6 +1429,10 @@ metafile = true
 file = "mods/openblocks-elevator.pw.toml"
 hash = "bc3e79ec7c82f0e4b752ba7f41709e1e87e25169cf96b7c38dafefeaf876a80f"
 metafile = true
+
+[[files]]
+file = "mods/openmodularturrets-4.0.1-mc1.21.11-neoforge.jar"
+hash = "458168cf64b0c8ed36cba7417802482c434cfd1c1d769522c944cd87a806879d"
 
 [[files]]
 file = "mods/overflowing-bars.pw.toml"
