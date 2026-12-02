@@ -1421,6 +1421,11 @@ file = "mods/netherportalfix-neoforge-1.21.1-21.1.1.jar"
 hash = "242267afa324352130adb2263a5667e421c6f4c573ad0dfe0565971255ea5a1e"
 
 [[files]]
+file = "mods/omt.pw.toml"
+hash = "577cb665bfbd3db166a43cbbc3cb97a50af6f8879e698cef5b1a87cce24d9e7d"
+metafile = true
+
+[[files]]
 file = "mods/open-parties-and-claims.pw.toml"
 hash = "9bc581a73855a1dbd2b40147e8259eec7e863b0586aee5d3f9be5dba98a19967"
 metafile = true
