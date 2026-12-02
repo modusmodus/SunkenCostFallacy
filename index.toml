@@ -708,11 +708,6 @@ hash = "992b0dca9683f225fc774d779762d18a009f2d82b9d051e7c0b55a33a95d9238"
 metafile = true
 
 [[files]]
-file = "mods/carpet-neoforged.pw.toml"
-hash = "051ccc462f0b63e5942fbc73c91ef81295974676f53ece61d4b79a46f7514ed3"
-metafile = true
-
-[[files]]
 file = "mods/carry-on.pw.toml"
 hash = "98250d952145b18c452883997e7e675d445bfce33e9afb35bf372040c429a179"
 metafile = true
