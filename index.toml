@@ -13,6 +13,10 @@ file = "config/artifacts/items.toml"
 hash = "aa3b993a1b660e64c75261883ac0b16d60ed1c841ad3f2507c4b322298f7a5b0"
 
 [[files]]
+file = "config/betterflight-common.properties"
+hash = "71db65e86d71d28751d1a75cdb80480573b73bed77fd0b52e6458b1fb3574217"
+
+[[files]]
 file = "config/block_factorys_bosses-server.toml"
 hash = "f824a7030b4ee227a9a733452f35d8936ba274d2fd587715ea6eba894a4b628f"
 
@@ -923,6 +927,10 @@ metafile = true
 file = "mods/elytra-slot.pw.toml"
 hash = "9e2b351f3cabb1252259f5383e6f2fec3e3d90534dbecddef4ed183eba42f35a"
 metafile = true
+
+[[files]]
+file = "mods/elytra_progression-1.0.0.jar"
+hash = "34e2e06428b391126599789809cc23d1589420dfe980def5c4e7bd8affbd4e69"
 
 [[files]]
 file = "mods/emi.pw.toml"
