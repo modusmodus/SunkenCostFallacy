@@ -1043,11 +1043,6 @@ hash = "b25c015f0712b7c4dc6f9ed486e277633e00e0f53bc23fed3aa17860d9d726ac"
 metafile = true
 
 [[files]]
-file = "mods/dirigo.pw.toml"
-hash = "3b7d1c116ded559e7d206c757f9a82318fa51480b13c9d15e98e54cbca3b99dd"
-metafile = true
-
-[[files]]
 file = "mods/disconnect-packet-fix.pw.toml"
 hash = "70badf39e96140d99e37b03dd65b999e19106f24e10352758e5d043668500cd5"
 metafile = true
@@ -1851,11 +1846,6 @@ metafile = true
 [[files]]
 file = "mods/simplymore.pw.toml"
 hash = "5ac1c21b88d19ae5b2f021a9aeaaf8f2761e5aac9f1f7a6b6fa59059b65a5e52"
-metafile = true
-
-[[files]]
-file = "mods/smart-feeding-troughs.pw.toml"
-hash = "992fdf2cf77d4a588d77ead4baf9c2b2ae1b470556bc96c12050d533f2c53ae1"
 metafile = true
 
 [[files]]
