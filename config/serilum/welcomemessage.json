@@ -26,7 +26,7 @@
 	},
 	"messageTwoText": {
 		"//": "The second message a player will receive when joining the world. Can be left empty.",
-		"value": "For now, use minecraft-guides wiki for mod info. Quests 'soon'"
+		"value": "In-game quests soon™ o 3 o"
 	},
 	"messageTwoColourIndex": {
 		"//": "0: black, 1: dark_blue, 2: dark_green, 3: dark_aqua, 4: dark_red, 5: dark_purple, 6: gold, 7: gray, 8: dark_gray, 9: blue, 10: green, 11: aqua, 12: red, 13: light_purple, 14: yellow, 15: white min: 0, max: 15",
@@ -34,18 +34,18 @@
 	},
 	"messageTwoOptionalURL": {
 		"//": "If a link is entered here, the complete message will be clickable.",
-		"value": "https://www.minecraft-guides.com/mods/"
+		"value": ""
 	},
 	"messageThreeText": {
 		"//": "The third message a player will receive when joining the world. Can be left empty.",
-		"value": "o 3 o"
+		"value": "For now, click HERE for a link to various mod guides"
 	},
 	"messageThreeColourIndex": {
 		"//": "0: black, 1: dark_blue, 2: dark_green, 3: dark_aqua, 4: dark_red, 5: dark_purple, 6: gold, 7: gray, 8: dark_gray, 9: blue, 10: green, 11: aqua, 12: red, 13: light_purple, 14: yellow, 15: white min: 0, max: 15",
-		"value": 15
+		"value": 12
 	},
 	"messageThreeOptionalURL": {
 		"//": "If a link is entered here, the complete message will be clickable.",
-		"value": ""
+		"value": "https://github.com/modusmodus/SunkenCostFallacy"
 	}
 }
