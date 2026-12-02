@@ -41,10 +41,6 @@ file = "config/consolefilternext-common.toml"
 hash = "1f522ff2a9b213d51171f384013eeb843e0b7467b632a87f91b927893ec2f7a7"
 
 [[files]]
-file = "config/defaultoptions/keybindings.txt"
-hash = "ed408c81e86cfbbba8546a788f2d6521d8b8533d13fe06d9105b7da6e429bc47"
-
-[[files]]
 file = "config/everycomp-hazardous.toml"
 hash = "5a78d2e49f3364ae8045886541109ea02e72ecf78dd929736564993b37032769"
 
@@ -407,6 +403,10 @@ hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
 [[files]]
 file = "configureddefaults/config/xaero/world-map/client.cfg"
 hash = "33bcf15d5706daf090323b03c16e357c44bdb8e5f29a2f65ef839316b6e94c5f"
+
+[[files]]
+file = "defaultoptions/keybindings.txt"
+hash = "ed408c81e86cfbbba8546a788f2d6521d8b8533d13fe06d9105b7da6e429bc47"
 
 [[files]]
 file = "mods/ConstructionSticks-1.21.1-1.5.0.jar"
