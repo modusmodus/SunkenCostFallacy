@@ -50,7 +50,7 @@ hash = "5a78d2e49f3364ae8045886541109ea02e72ecf78dd929736564993b37032769"
 
 [[files]]
 file = "config/ftbessentials.snbt"
-hash = "08bf2bf6e66eba4185430afacf912951567167dd09d491f1998bfff9690a1c20"
+hash = "cfd755795c46e5b7d513bc5f0d38dc1dfba4a8b225daee4f857550d887c40f13"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -282,7 +282,7 @@ hash = "f811919d476a61ab5c1c84abec958536feecfa07f28b25d5442abbb841d014d9"
 
 [[files]]
 file = "config/serilum/welcomemessage.json"
-hash = "d754041fb6d3b3872f0c2e4a86b7ac02921a1b51bb890bba160d4a0109e44842"
+hash = "bcf914f525801a1188c544ce27266192e018bb6d854e3e45edead856edfaa878"
 
 [[files]]
 file = "config/servercore/config.yml"
@@ -475,7 +475,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "6d87dd5fc4ef39953e7cf437a0ae0ddc929bd9cb98dd81fd97ed82ed9924a6c3"
+hash = "80f6aecc630d4554e066dfbc61f1db0f599bb5f5d322dc6d7064c7711b39b47c"
 metafile = true
 
 [[files]]

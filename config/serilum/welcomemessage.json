@@ -14,7 +14,7 @@
 	},
 	"messageOneText": {
 		"//": "The first message a player will receive when joining the world. Can be left empty.",
-		"value": "Welcome to the server!"
+		"value": "Welcome §l§eo 3 o§r"
 	},
 	"messageOneColourIndex": {
 		"//": "0: black, 1: dark_blue, 2: dark_green, 3: dark_aqua, 4: dark_red, 5: dark_purple, 6: gold, 7: gray, 8: dark_gray, 9: blue, 10: green, 11: aqua, 12: red, 13: light_purple, 14: yellow, 15: white min: 0, max: 15",
@@ -26,19 +26,19 @@
 	},
 	"messageTwoText": {
 		"//": "The second message a player will receive when joining the world. Can be left empty.",
-		"value": "In-game quests soon™ o 3 o"
+		"value": "Click §n§6>>HERE<<§r for a link to various mod guides"
 	},
 	"messageTwoColourIndex": {
 		"//": "0: black, 1: dark_blue, 2: dark_green, 3: dark_aqua, 4: dark_red, 5: dark_purple, 6: gold, 7: gray, 8: dark_gray, 9: blue, 10: green, 11: aqua, 12: red, 13: light_purple, 14: yellow, 15: white min: 0, max: 15",
-		"value": 14
+		"value": 12
 	},
 	"messageTwoOptionalURL": {
 		"//": "If a link is entered here, the complete message will be clickable.",
-		"value": ""
+		"value": "https://github.com/modusmodus/SunkenCostFallacy"
 	},
 	"messageThreeText": {
 		"//": "The third message a player will receive when joining the world. Can be left empty.",
-		"value": "For now, click HERE for a link to various mod guides"
+		"value": " "
 	},
 	"messageThreeColourIndex": {
 		"//": "0: black, 1: dark_blue, 2: dark_green, 3: dark_aqua, 4: dark_red, 5: dark_purple, 6: gold, 7: gray, 8: dark_gray, 9: blue, 10: green, 11: aqua, 12: red, 13: light_purple, 14: yellow, 15: white min: 0, max: 15",
@@ -46,6 +46,6 @@
 	},
 	"messageThreeOptionalURL": {
 		"//": "If a link is entered here, the complete message will be clickable.",
-		"value": "https://github.com/modusmodus/SunkenCostFallacy"
+		"value": ""
 	}
 }
