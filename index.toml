@@ -930,7 +930,7 @@ metafile = true
 
 [[files]]
 file = "mods/elytra_progression-1.0.0.jar"
-hash = "2f9346293dfed9a44389c8f17bc7d99918b123fe24b4325d197f63fb5a1d7e5d"
+hash = "48e2434e456b77d937d871db459bd874542eb01e1246a44e45564ca6d8d05ee8"
 
 [[files]]
 file = "mods/emi.pw.toml"
