@@ -426,7 +426,7 @@ hash = "9e080008273cddd89352a0ae1c65c449a30a48468e047b5470ca8b057abfbab6"
 
 [[files]]
 file = "mods/aaron.pw.toml"
-hash = "4e48cb8b823a4d1ceb589885dbba38a0a35ed380df96d782af76b0d369a15ece"
+hash = "08fd216271da296687050e35d778572511cff9bb1fd1e0f256acf02a9b9cb259"
 metafile = true
 
 [[files]]
@@ -817,7 +817,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "616036c38fafbcaf00c0720d947ec39f571d885a014f0c81b5eeeb4193784e0e"
+hash = "6e7519fda96ab9b7d199cd9ba7d8c4098a60d2294445566383608ad85664d3be"
 metafile = true
 
 [[files]]
@@ -971,12 +971,12 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "22185ae1ecd5e0540b49c1ce5cabd8011b0296e8fb4024b18a13ea1308fe6d75"
+hash = "d2c851d1df8e16e6a5ccf759c4170b774ab6c7e99830d5bd345fa75a78642108"
 metafile = true
 
 [[files]]
 file = "mods/entity-texture-features-fabric.pw.toml"
-hash = "f21ae0a73994e8531bb2a79e4809530e2759e4c79a3eea3d7781acf29e0b7230"
+hash = "ce383f372c69927eaa2a38dd076ab55f5fe202ef9f29b3ff0b961ca5ffc9802d"
 metafile = true
 
 [[files]]
@@ -1046,7 +1046,7 @@ metafile = true
 
 [[files]]
 file = "mods/fragmentum-neoforge.pw.toml"
-hash = "49e92bbcb8d8705b053dcf0d3be39b5224a411c8d2d38fff8643e402b56aa52d"
+hash = "59d115ad7ac689d4c3f62ab8c68c1606fb4c684232abe22dc8f1af95a8861dc5"
 metafile = true
 
 [[files]]
@@ -1111,7 +1111,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "92ab1abd1a15ddb0055a0f6a55ddba287a82dcb559b7f31775e4f969d2f996e8"
+hash = "196cf656ac9680b747d4059ac3d5124800088a6e2bcbc2c5118b22d41e7d21fd"
 metafile = true
 
 [[files]]
@@ -1126,7 +1126,7 @@ metafile = true
 
 [[files]]
 file = "mods/glassential-renewed.pw.toml"
-hash = "2502e532408b21edfb6866309dd067a574311c1a3565a889fe6302e68bc1afd4"
+hash = "d0e6ea5d386abde0c44b94dc24d58e1fd5a0ec6b976304bb553033c2fe9d62a3"
 metafile = true
 
 [[files]]
@@ -1206,7 +1206,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "fcc3fff9a6746be213164292a8a83f2e37c465589b76504245f5ae74df91192c"
+hash = "f48b5057963a403c67fc1a3b4545e01ecc4b77ee9977de4b7ad0d20f4f7eb2bd"
 metafile = true
 
 [[files]]
@@ -1369,7 +1369,7 @@ metafile = true
 
 [[files]]
 file = "mods/more-relics.pw.toml"
-hash = "2274efa72c1cfd2c57068dc8a0780ecda9ac1dae941c230d7c4689927a28c61a"
+hash = "c1504cefff3aa7d26c1f6a8094dd77300388131b177384da4108259c27da632a"
 metafile = true
 
 [[files]]
@@ -1566,12 +1566,12 @@ metafile = true
 
 [[files]]
 file = "mods/reliquified-artifacts.pw.toml"
-hash = "27e03e10eca04d8cf82a0e873aafcf38fa1f623b1491be5b8a4111016fe03b8a"
+hash = "2e73f2341a22c41bf6f536663fee383515c26ba2e64fd94265ee0886a93e90b5"
 metafile = true
 
 [[files]]
 file = "mods/reliquified-l-ender-s-cataclysm-new-relics-fix.pw.toml"
-hash = "7e994dc78e8ffe8447522f7afe4112e33ad35e1d600eb655022c8f646ebbef8a"
+hash = "6f91f86c490428177a43b56604416620666c37d197390cbdc1ad52963317b623"
 metafile = true
 
 [[files]]
@@ -1696,7 +1696,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "7def5310fc0e0a05419a690301a07c5348619295968f674fc0943a3b3f715da2"
+hash = "edf64836e3ce63b748f04fd236f8f6af99aa03c3c87d14bfb1dfd53656789aad"
 metafile = true
 
 [[files]]
@@ -1846,7 +1846,7 @@ metafile = true
 
 [[files]]
 file = "mods/utilitarian.pw.toml"
-hash = "273085ae95f4c7f12c96b54a25c385220b88172a1ccf85ae95c5765b049c06bc"
+hash = "ac557c41c6b412524fb265e5a08f2349c9146e5e84353584bbfe1dc7a8970c21"
 metafile = true
 
 [[files]]
@@ -1866,7 +1866,7 @@ metafile = true
 
 [[files]]
 file = "mods/vb-compat.pw.toml"
-hash = "19305224fb7e261381a1fbbd32e4a00cf8d9f13f151208006b7b4adbfcd195aa"
+hash = "5e33fbf3bf6648685aaf04b416f33fade22ba486a299b4bb49d0c1ea94e2a08d"
 metafile = true
 
 [[files]]

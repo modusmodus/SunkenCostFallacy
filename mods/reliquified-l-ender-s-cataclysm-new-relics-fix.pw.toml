@@ -1,13 +1,13 @@
 name = "Reliquified L_Ender 's Cataclysm new relics fix"
-filename = "reliquified-lenders-cataclysm-new-relics-fix-1.0.3.jar"
+filename = "reliquified-lenders-cataclysm-new-relics-fix-1.1.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "76ccc4c17c3649f3fa335e904b7496fc68a919ff"
+hash = "ef9f85f2727b27d1160e5c88a78ac0dceefc4f63"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8936348
+file-id = 9954702
 project-id = 1665965
