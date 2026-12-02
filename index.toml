@@ -1631,7 +1631,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "6741d44ca22aa760867e35817cd95df5c551032c7bac44387e49dedbf8e09e5d"
+hash = "a4d6b61389e05875c705cd983145a9283bbbe3dff51265312f70dec77a3e3763"
 metafile = true
 
 [[files]]
