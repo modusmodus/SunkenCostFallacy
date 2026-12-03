@@ -10,7 +10,7 @@
 		giant_isopod_removed = false
 		great_white_shark_removed = false
 		jellyfish_removed = false
-		piranha_removed = false
+		piranha_removed = true
 		ray_removed = false
 		starfish_removed = false
 		whale_removed = false
