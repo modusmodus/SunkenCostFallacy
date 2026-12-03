@@ -8,18 +8,16 @@ Custom exploration, RPG, boss progression, and tech modpack built for multiplaye
 3. Connect to the server from the multiplayer list.
 
 ## Server Balance & Customizations
-* **Rebalanced Apotheosis (Atrophy + Apotheosis Balance Configurator):** Apotheosis affix scaling, gem stats, and enchanting caps have been tuned down so endgame bosses and modded weapons remain meaningful—and standalone Apotheosis worldgen towers are removed (Remove Apotheosis Towers) to prevent trivialized early loot.
+* **Rebalanced Apotheosis (Atrophy):** Affix scaling, gem stats, and enchanting caps tuned down to prevent trivialized content.
 * **Custom Datapack & Progression Tweaks:**
-  * **Alternative AE2 Certus (BadMeteoroid):** Surface sky-stone meteors are disabled; obtain Skystone, Budding Certus Quartz, and Inscriber Presses underground and via BadMeteoroid recipes.
-  * **Genetics & Bees:** Genetics: Resequenced gene effects are rebalanced (NerfGeneticsResequenced), Improved Genetics items are craftable (CraftableImprovedGenetics), and the Complicated Bees guidebook won't clutter your inventory on first spawn (craftable with 1 Book + 1 Comb or accessible in your **Eccentric Tome**).
-  * **Worldgen, Spawns & Boss Arenas:** Born in Chaos mini-bosses (Lifestealer, Missioner) are day-gated (Day 20+) with tiered stats; Naturalist wildlife spawns are toned down; When Dungeons Arise airships are spaced out with a village buffer; and **24 major boss arenas** automatically reset 96 hours after inactivity (Respawning Structures).
+  * **Alternative AE2 Certus (BadMeteoroid):** Surface sky-stone meteors are disabled; obtain Skystone, Budding Certus Quartz, and Inscriber Presses underground and via [alternative recipes](https://modrinth.com/mod/badmeteoroid).
+  * **Genetics & Bees:** Genetics: Resequenced gene effects rebalanced.
+  * **Worldgen, Spawns & 24 Boss Arenas:** Automatically reset 96 hours after inactivity (Respawning Structures).
 * **Using the Eccentric Tome (All-in-One Guidebook):**
   * **Open a mod manual:** Right-click with the **Eccentric Tome** in hand and click any mod's book icon to morph the tome into that guide.
   * **Switch back:** Left-click in the air (or press Sneak + Q / drop key while holding the morphed book) to revert it back into the **Eccentric Tome** without losing it.
   * **Add new books:** Craft the **Eccentric Tome** together with any standalone mod guidebook in a crafting grid to absorb it into the tome.
-
-## Pack Progression Highlights
-* **Early & Dedicated Flight (Early Elytra + Elytra Slot + Better Flight):** Craft an **Early Elytra** before reaching the End and equip any Elytra in your dedicated Curios **Back** slot alongside a chestplate.
+  * **Early Elytra & Better Flight:** Craftable Elytra (Double Durability) before reaching the End.  Indestructible End Lootable Elytra.  Elytras fit in Curios **Back** slot.
 ---
 
 ## **Individual Mod Guides**
