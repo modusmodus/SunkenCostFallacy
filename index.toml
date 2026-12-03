@@ -54,7 +54,7 @@ hash = "5a78d2e49f3364ae8045886541109ea02e72ecf78dd929736564993b37032769"
 
 [[files]]
 file = "config/ftbessentials.snbt"
-hash = "5343fb654ab8d97a7e37eee7fb5219cbbce82555ec1da688cb695fe48f571d18"
+hash = "fce94d0983f65177c37e2f63f1365306f7ce6aaf719add91d802cde04b998c28"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
