@@ -338,7 +338,7 @@ hash = "e9bc7f87e112872f3d9043a8094c2dbed47ce5adcc0f7fb9d70aebd361e2e131"
 
 [[files]]
 file = "configureddefaults/config/DistantHorizons.toml"
-hash = "f69904e14ded39523ecd390ad6a9f31341c5187097ace5ced18a2e44038fc58e"
+hash = "a69ff34c2078130bd5c50363f1a0f654175b86ffa16a5b2a22878f98717b12dd"
 
 [[files]]
 file = "configureddefaults/config/bettercombat/client.json5"
