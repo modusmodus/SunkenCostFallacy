@@ -47,6 +47,7 @@ Custom exploration, RPG, boss progression, and tech modpack built for multiplaye
 * [Simply Swords](https://www.minecraft-guides.com/mod/simply-swords/) — Weapon archetypes, Runic powers, and Unique weapons (Simply Swords + Simply More).
 
 ### Dimensions & Exploration
+* **William Wythers' Overhauled Overworld** worldgen, among other structure mods spanning overworld, nether, and end.
 * [Deeper and Darker](https://www.minecraft-guides.com/mod/deeper-and-darker/) — Otherside portal, Warden/Resonarium gear, and Soul Elytra.
 * [Dimensional Dungeons](https://github.com/AllenSeitz/DimDungeons/wiki) — Building dungeon portals, key tiers, and puzzle-combat runs.
 * [Waystones Guide](https://www.minecraft-guides.com/mod/waystones/) — Crafting waystones, warp stones, and bound scrolls for fast travel.
