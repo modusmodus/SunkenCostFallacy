@@ -18,7 +18,8 @@ Custom exploration, RPG, boss progression, and tech modpack built for multiplaye
   * **Open a mod manual:** Right-click with the **Eccentric Tome** in hand and click any mod's book icon to morph the tome into that guide.
   * **Switch back:** Left-click in the air (or press Sneak + Q / drop key while holding the morphed book) to revert it back into the **Eccentric Tome** without losing it.
   * **Add new books:** Craft the **Eccentric Tome** together with any standalone mod guidebook in a crafting grid to absorb it into the tome.
-  * **Early Elytra & Better Flight:** Craftable Elytra (Double Durability) before reaching the End.  Indestructible End Lootable Elytra.  Elytras fit in Curios **Back** slot.
+  * Can claim additional books from FTBQuests menu
+* **Early Elytra & Better Flight:** Craftable Elytra (Double Durability) before reaching the End.  Indestructible End Lootable Elytra.  Elytras fit in Curios **Back** slot.
 ---
 
 ## **Individual Mod Guides**
