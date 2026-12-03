@@ -1986,6 +1986,10 @@ hash = "cd321f6365bc3938e0671450aadcd40c8e03af5cb24d0a545fb07c890b4793ac"
 metafile = true
 
 [[files]]
+file = "mods/zero_hp_fix-1.0.0.jar"
+hash = "a822aafdf71b19c6e6e2f50123b8f141cfd40087eda74dc50362b11f94e71761"
+
+[[files]]
 file = "mods/zfastnoise.pw.toml"
 hash = "b24c213b8727e80ca559670e97971c735c4dc4be1d1a4bd637c41450e7654c1e"
 metafile = true
