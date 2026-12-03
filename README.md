@@ -1,6 +1,6 @@
 # Sunken Cost Fallacy (NeoForge 1.21.1)
 
-Custom exploration, RPG, boss progression, and tech modpack built for multiplayer.
+Custom exploration, RPG, boss progression, construction and tech modpack built for multiplayer.
 
 ## How to Join
 1. Ask modus for distributable instance .zip & Install Prism Launcher
