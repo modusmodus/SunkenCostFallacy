@@ -302,7 +302,7 @@ hash = "0655c4034f7e6517bf2866f14ba0b580402b53360bf8e11baccad4adf80587f2"
 
 [[files]]
 file = "config/sparsestructures.json5"
-hash = "4dff6545a900d04a2655fb6cb875eee467b11ecdd2f2855d3600c019cb534408"
+hash = "b4974efefa39e19c5c03c4e73585c764d30cc3fe3ce789c2ee94a2cc729c4c60"
 
 [[files]]
 file = "config/stonezone-hazardous.toml"
@@ -627,6 +627,11 @@ hash = "944d2325a242f59b1dc6fe29d291d9f8ce54be056d082126ffdc883e5c5ef928"
 metafile = true
 
 [[files]]
+file = "mods/beautify-decorate.pw.toml"
+hash = "54f70c24912210d007d2640268704364c1464fec1fc11172c5a1c7cf62ffb609"
+metafile = true
+
+[[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "9009bd5cdcdbc6bc47a7fbb203844d9a551accdd796877bdba5233ac14bbd513"
 metafile = true
@@ -796,6 +801,11 @@ metafile = true
 [[files]]
 file = "mods/combat-roll.pw.toml"
 hash = "e52e14c05ec085330effde5efdcb0de43afa65cca73e045f5a13516fdfea54eb"
+metafile = true
+
+[[files]]
+file = "mods/comforts.pw.toml"
+hash = "b66c76dd9148686b0bccc5166839892b2442197504510bd9cca1306755a18ad1"
 metafile = true
 
 [[files]]

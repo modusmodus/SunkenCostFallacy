@@ -15,9 +15,9 @@
     { "structure": "block_factorys_bosses:yeti_hideout", "factor": 2.0 },
 
     // --- When Dungeons Arise & Seven Seas (1.0x when paired with DungeonsAriseVillageBuffer.zip spacing: 24 / separation: 16) ---
-    { "structure": "dungeons_arise:major_structures", "factor": 1.25 },
-	{ "structure": "dungeons_arise:heavenly_airships", "factor": 1.3 },	
-	{ "structure": "dungeons_arise:minor_structures", "factor": 1.0 },
+    { "structure": "dungeons_arise:major_structures", "factor": 1.4 },
+	{ "structure": "dungeons_arise:heavenly_airships", "factor": 1.5 },	
+	{ "structure": "dungeons_arise:minor_structures", "factor": 1.2 },
     { "structure": "dungeons_arise_seven_seas:minor_structures", "factor": 1.0 },
 
     // --- Born in Chaos (Dark Towers only - 1.5x so Supreme Bonescaller towers don't crowd the skyline) ---
