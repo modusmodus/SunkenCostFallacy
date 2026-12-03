@@ -302,7 +302,7 @@ hash = "0655c4034f7e6517bf2866f14ba0b580402b53360bf8e11baccad4adf80587f2"
 
 [[files]]
 file = "config/sparsestructures.json5"
-hash = "67d2cd6d4ab7fcde985498a313abe571255c49aab2b06afd502ea30a82bcf7c3"
+hash = "4dff6545a900d04a2655fb6cb875eee467b11ecdd2f2855d3600c019cb534408"
 
 [[files]]
 file = "config/stonezone-hazardous.toml"
