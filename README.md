@@ -44,19 +44,20 @@ Custom exploration, RPG, boss progression, and tech modpack built for multiplaye
 ### Relics, Gear & Enchanting
 * [Apotheosis](https://www.minecraft-guides.com/mod/apotheosis/) — **In-game Book** — World tiers, affix gear, gem socketing, enchanting. Manually Nerfed For Balance
 * [Relics & Artifacts](https://www.minecraft-guides.com/wiki/relics/) — Curio Relic leveling. Relics, Artifacts, Cataclysm, More Relics installed.
-* [Simply Swords](https://www.minecraft-guides.com/mod/simply-swords/) — Weapon archetypes, Runic powers, and awakening Unique weapons (Simply Swords + Simply More).
+* [Simply Swords](https://www.minecraft-guides.com/mod/simply-swords/) — Weapon archetypes, Runic powers, and Unique weapons (Simply Swords + Simply More).
 
 ### Dimensions & Exploration
-* [Deeper and Darker](https://www.minecraft-guides.com/mod/deeper-and-darker/) — Opening the Otherside portal, Warden/Resonarium gear, and Soul Elytra.
+* [Deeper and Darker](https://www.minecraft-guides.com/mod/deeper-and-darker/) — Otherside portal, Warden/Resonarium gear, and Soul Elytra.
 * [Dimensional Dungeons](https://github.com/AllenSeitz/DimDungeons/wiki) — Building dungeon portals, key tiers, and puzzle-combat runs.
 * [Waystones Guide](https://www.minecraft-guides.com/mod/waystones/) — Crafting waystones, warp stones, and bound scrolls for fast travel.
+* Explorer's Compass, Nature compass & other random 'secret' stuff
 
 ### Farming, Fishing & Cooking
 * [Farmer's Delight Guide](https://www.minecraft-guides.com/mod/farmers-delight/wiki/) — Wild crops, knives/straw, Cutting Board, Cooking Pot, Rich Soil, and Nourishment meals.
-* [Cooking for Blockheads](https://www.minecraft-guides.com/mod/cooking-for-blockheads/) — Multi-block kitchen setup, Cow in a Jar, Fridge/Oven upgrades, and Farmer's Delight integration.
-* [Farming for Blockheads](https://www.minecraft-guides.com/mod/farming-for-blockheads/) — Seed Merch, Feeding troughs, Fertilizers.
+* [Cooking for Blockheads](https://www.minecraft-guides.com/mod/cooking-for-blockheads/) — Multi-block kitchens, Cow in a Jar, Fridge/Oven upgrades.
+* [Farming for Blockheads](https://www.minecraft-guides.com/mod/farming-for-blockheads/) — Seed Merchant, Feeding troughs, Fertilizers.
 * [Aquaculture 2](https://www.minecraft-guides.com/mod/aquaculture-2/) — Biome-specific fish, custom rods, hooks, bait, and Neptunium gear.
-* [Spice of Life: Lime Pie](https://www.curseforge.com/minecraft/mc-mods/spice-of-life-lime-pie-edition) — Eat a varied diet of cooked meals to earn heart and nutrition buffs.
+* [Spice of Life: Lime Pie](https://www.curseforge.com/minecraft/mc-mods/spice-of-life-lime-pie-edition) — Using varied foods earn heart and nutrition buffs.
 
 ### Genetics, Trees & Bees
 * [Genetics: Resequenced](https://moddedmc.wiki/en/project/geneticsresequenced/latest) — Mob gene scraping, splicing, and player/pet infusions (+ Improved Genetics).
@@ -65,10 +66,10 @@ Custom exploration, RPG, boss progression, and tech modpack built for multiplaye
 * [Crop Genetics: Microscope](https://www.curseforge.com/minecraft/mc-mods/crop-genetics-microscope) — Analyzing and crossbreeding crop traits for higher yields.
 
 ### Tech, Automation & Magic
-* [Applied Energistics 2 (AE2)](https://guide.appliedenergistics.org/1.21.1/) — ME networks, channels, autocrafting (ExtendedAE, Advanced AE, MEGA Cells, AppliedFlux, ME Requester), and alternative BadMeteoroid Certus progression.
-* [Powah! Rearchitected](https://www.minecraft-guides.com/mod/powah-rearchitected/) — Power generation tiers (Starter to Nitro), reactors, and wireless Ender cells.
-* [Industrial Foregoing](https://www.minecraft-guides.com/mod/industrial-foregoing/) — Latex, plastic, machine frames, automated farming, and Soul Surge (Industrial Foregoing Souls) processing.
-* [LaserIO](https://www.minecraft-guides.com/mod/laserio/) — Wireless laser nodes, item/fluid/energy/redstone cards, filters, overclockers, and cross-dimensional connectors.
-* [Modular Routers](https://www.minecraft-guides.com/mod/modular-routers/) — Single-block item, fluid, and energy logistics with modules and upgrades.
-* [Ultimate Transport System](https://www.curseforge.com/minecraft/mc-mods/ultimate-transport-system) — Multi-cargo cables (energy, fluid, item, chemical, and universal) with per-face filters and tiered upgrades.
-* [Compact Machines](https://www.minecraft-guides.com/mod/compact-machines/) — Pocket-dimension rooms for lag-free factory builds.
+* [Applied Energistics 2 (AE2)](https://guide.appliedenergistics.org/1.21.1/) — Massive & Wireless Storage. [BadMeteoroid](https://modrinth.com/mod/badmeteoroid) resource recipes in lieu of world meteorites.
+* [Powah! Rearchitected](https://www.minecraft-guides.com/mod/powah-rearchitected/) — Power generation, reactors, and wireless Ender cells.
+* [Industrial Foregoing](https://www.minecraft-guides.com/mod/industrial-foregoing/) — Latex, plastic, machines frames, automated farming.
+* [LaserIO](https://www.minecraft-guides.com/mod/laserio/) — Wireless connectivity, filters, and cross-dimensional connectors.
+* [Modular Routers](https://www.minecraft-guides.com/mod/modular-routers/) — Single-block item, fluid, and energy logistics.
+* [Ultimate Transport System](https://www.curseforge.com/minecraft/mc-mods/ultimate-transport-system) — Multi cables (energy, fluid, item, chemical, and universal).
+* [Compact Machines](https://www.minecraft-guides.com/mod/compact-machines/) — Single block pocket-dimension rooms.
