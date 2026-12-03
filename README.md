@@ -3,9 +3,10 @@
 Custom exploration, RPG, boss progression, and tech modpack built for multiplayer.
 
 ## How to Join
-1. Import the Prism Launcher instance .zip (Add Instance -> Import).
-2. Launch the instance — packwiz will automatically download and update all mods and configs.
-3. Connect to the server from the multiplayer list.
+1. Ask modus for distributable instance .zip & Install Prism Launcher
+2. Import the Prism Launcher instance .zip (Add Instance -> Import).
+3. Launch the instance — packwiz will automatically download and update all mods and configs.
+4. Server already loaded into multiplayer list.
 
 ## Server Balance & Customizations
 * **Rebalanced Apotheosis (Atrophy):** Affix scaling, gem stats, and enchanting caps tuned down to prevent trivialized content.
