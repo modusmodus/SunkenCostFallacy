@@ -85,11 +85,11 @@
 		admins_exempt_dimension_blacklists: true
 		
 		back: {
-			cooldown: 300
+			cooldown: 60
 			enabled: true
 			max: 1
 			only_on_death: true
-			warmup: 5
+			warmup: 3
 		}
 		
 		blacklists: {
@@ -98,11 +98,11 @@
 		}
 		
 		home: {
-			cooldown: 300
+			cooldown: 60
 			enabled: true
 			home_min_y: -2147483648
 			max: 1
-			warmup: 5
+			warmup: 3
 		}
 		
 		jump: {
@@ -110,9 +110,9 @@
 		}
 		
 		playerspawn: {
-			cooldown: 300
+			cooldown: 60
 			enabled: true
-			warmup: 5
+			warmup: 3
 		}
 		
 		rtp: {
@@ -129,15 +129,15 @@
 		}
 		
 		spawn: {
-			cooldown: 300
+			cooldown: 60
 			enabled: true
-			warmup: 5
+			warmup: 3
 		}
 		
 		tpa: {
-			cooldown: 300
+			cooldown: 60
 			enabled: true
-			warmup: 5
+			warmup: 3
 		}
 		
 		tpl: {
