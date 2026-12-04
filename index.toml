@@ -54,7 +54,7 @@ hash = "47659f2e55acb4a8b214c384973e37c71fde59d630afb9f24c5bfe99b4d3d537"
 
 [[files]]
 file = "config/everycomp-hazardous.toml"
-hash = "5a78d2e49f3364ae8045886541109ea02e72ecf78dd929736564993b37032769"
+hash = "2db842b59b637f5332170220e906bf7ea606a51b9e44ada15f2c2179beb567dd"
 
 [[files]]
 file = "config/ftbessentials.snbt"

@@ -6,12 +6,12 @@
 	#        "biomesoplenty:redwood"		COMMENT: exclude redwood from Wood Mod for any module
 	#    ]
 	#
-	blacklist = ["productivetrees:.*", "regions_unexplored:.*", "chipped:.*", "rechiseled:.*", "deeperdarker:.*"]
+	blacklist = ["productivetrees:.*", "regions_unexplored:.*", "chipped:.*", "rechiseled:.*", "deeperdarker:.*", "cluttered:.*"]
 
 [leavestype]
 	#Exclude LeavesType from all of Modules
 	#	The example is same as WoodType's
-	blacklist = ["productivetrees:.*", "regions_unexplored:.*", "chipped:.*", "rechiseled:.*", "deeperdarker:.*"]
+	blacklist = ["productivetrees:.*", "regions_unexplored:.*", "chipped:.*", "rechiseled:.*", "deeperdarker:.*", "cluttered:.*"]
 
 [block]
 	#Exclude a specific WoodType/LeavesType block
