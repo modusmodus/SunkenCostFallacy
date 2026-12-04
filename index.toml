@@ -1399,6 +1399,11 @@ hash = "f978224776c543bba4eda79ab3352f00b9eafd72e24167474775e2c130527313"
 metafile = true
 
 [[files]]
+file = "mods/more-relics.pw.toml"
+hash = "8debc599e387b9d8e931cb0d026d5898fce82bbb94e632bca7f45b6118434695"
+metafile = true
+
+[[files]]
 file = "mods/morph-o-tool.pw.toml"
 hash = "fa016a32853dc3a277090576e5271200713a937a174cc80c6fa17f097295bbf2"
 metafile = true
