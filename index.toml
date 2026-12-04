@@ -1200,7 +1200,7 @@ metafile = true
 
 [[files]]
 file = "mods/in-control.pw.toml"
-hash = "1d29132b5ab008c93c8ede5a5b5fb84a5eace32c8f356ed16a66a23cb00d7f28"
+hash = "accb3104876bae233243d28eba4a5c2966a5bf78c9e5eb17ecffbc2d014257a2"
 metafile = true
 
 [[files]]
