@@ -49,6 +49,10 @@ file = "config/defaultoptions/keybindings.txt"
 hash = "ed408c81e86cfbbba8546a788f2d6521d8b8533d13fe06d9105b7da6e429bc47"
 
 [[files]]
+file = "config/everycomp-entries.toml"
+hash = "47659f2e55acb4a8b214c384973e37c71fde59d630afb9f24c5bfe99b4d3d537"
+
+[[files]]
 file = "config/everycomp-hazardous.toml"
 hash = "5a78d2e49f3364ae8045886541109ea02e72ecf78dd929736564993b37032769"
 
