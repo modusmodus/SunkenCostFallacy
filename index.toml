@@ -42,7 +42,7 @@ hash = "a1491c5709b28c269cf38e09d4d3302e13a16c0ded28bd2c468ee1712c07e507"
 
 [[files]]
 file = "config/consolefilternext-common.toml"
-hash = "ed7c23c09c14092f71f604a68957667cf8b2e57965d1eef8f535b231b0866c58"
+hash = "7e75f3966f0c249f6b64f2c2d587572af40268498cf261723ed37ffc0bc7abe6"
 
 [[files]]
 file = "config/curios-common.toml"

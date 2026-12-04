@@ -64,16 +64,7 @@
     "Storage thread Thread[#",
     "Chunky is not loaded."
 ]
-	regexFilters = [
-    "Loading animation: fdbosses:",
-    "Loading model: fdbosses:",
-    "Loaded Separated Leaves file",
-    "Loading overlays for world:",
-    "No existing overlay save file found",
-    "Loaded 0 overlays for dimension",
-    "Storage thread Thread[#",
-    "Chunky is not loaded."
-] Missing (GLM|entry factories|number converters|trade item listings|value tooltips|data component type tooltips|enum translations).*"
+	regexFilters = [] Missing (GLM|entry factories|number converters|trade item listings|value tooltips|data component type tooltips|enum translations).*"
 	]
 
 	[profiles.debug]
@@ -137,16 +128,7 @@
     "Storage thread Thread[#",
     "Chunky is not loaded."
 ]
-		regexFilters = [
-    "Loading animation: fdbosses:",
-    "Loading model: fdbosses:",
-    "Loaded Separated Leaves file",
-    "Loading overlays for world:",
-    "No existing overlay save file found",
-    "Loaded 0 overlays for dimension",
-    "Storage thread Thread[#",
-    "Chunky is not loaded."
-]
+		regexFilters = []
 
 	[profiles.production]
 		modIdFilters = [
@@ -209,13 +191,4 @@
     "Storage thread Thread[#",
     "Chunky is not loaded."
 ]
-		regexFilters = [
-    "Loading animation: fdbosses:",
-    "Loading model: fdbosses:",
-    "Loaded Separated Leaves file",
-    "Loading overlays for world:",
-    "No existing overlay save file found",
-    "Loaded 0 overlays for dimension",
-    "Storage thread Thread[#",
-    "Chunky is not loaded."
-]
+		regexFilters = []
