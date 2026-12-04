@@ -758,7 +758,7 @@ metafile = true
 
 [[files]]
 file = "mods/catalogue.pw.toml"
-hash = "d0af80a62f96d2ac0cdb344757673103c63704bd6786c0f31818b16a4194341e"
+hash = "6b3286c50bb7cca2208bac7d656fac815db7112337593708fccbc2ed2b13a45b"
 metafile = true
 
 [[files]]
@@ -848,6 +848,11 @@ metafile = true
 [[files]]
 file = "mods/configured-defaults.pw.toml"
 hash = "48e86845338e9e6127ff6bb6e3c34563717d7a883719b82824720ff1c5948464"
+metafile = true
+
+[[files]]
+file = "mods/configured.pw.toml"
+hash = "4bcecba49ae856e7f1e85a0adb3761797e2456d03d9d5a6e9a87b4f8ffc7c027"
 metafile = true
 
 [[files]]
