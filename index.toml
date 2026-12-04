@@ -1289,6 +1289,11 @@ hash = "bd114056cae862d01c64874f9e87e8e2dcb999222169172c81b8644a7865b3b5"
 metafile = true
 
 [[files]]
+file = "mods/kambrik.pw.toml"
+hash = "8a5e76693f22343bb2306011ad8018337971256a6f3b25cb03680b1d7d7470c1"
+metafile = true
+
+[[files]]
 file = "mods/keep-my-soil-tilled.pw.toml"
 hash = "ce17cf664dd8e1a6413b2037706566d1e416eb6cd5fc64b5d8d5bcedfdffd576"
 metafile = true
@@ -1493,6 +1498,11 @@ metafile = true
 [[files]]
 file = "mods/natures-compass.pw.toml"
 hash = "2e9a8daaa0e0cc9cdfb67422e0f928f2db6a1f2984b8636eb2b5091c5fb23e29"
+metafile = true
+
+[[files]]
+file = "mods/neoforge-carpet.pw.toml"
+hash = "7513ef48054b3d2d72aace3d3f39440c6b533ba518ea8d4cfaf1fb6d30dd9e7d"
 metafile = true
 
 [[files]]
