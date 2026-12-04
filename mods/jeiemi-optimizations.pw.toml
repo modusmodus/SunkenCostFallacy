@@ -1,0 +1,13 @@
+name = "JEI/EMI Optimizations"
+filename = "jeioptimizations-1.0.5-1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "bc1976388da956275d75a54efb145289affe2e87"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9672669
+project-id = 1755877

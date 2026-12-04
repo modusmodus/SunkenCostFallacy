@@ -973,6 +973,11 @@ file = "mods/elytra_progression-1.0.0.jar"
 hash = "9c360c0cbc70af6528ba85ad6ce5dbbc3672d6b4d759a905581eb464316fc2d5"
 
 [[files]]
+file = "mods/emi-quickindex.pw.toml"
+hash = "9a03511a89572ff936de93cadf7de86b8fce1c3b88b353ef0c9e5cb8ddf1aa98"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "e1c5c80dacbbb218af03ad9cd76b2430e0e85763b6a7c867ee500630c998ce8e"
 metafile = true
@@ -1255,6 +1260,11 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "f48b5057963a403c67fc1a3b4545e01ecc4b77ee9977de4b7ad0d20f4f7eb2bd"
+metafile = true
+
+[[files]]
+file = "mods/jeiemi-optimizations.pw.toml"
+hash = "fccf6fca781e1b0d39ddf9165ce3150ed19cff83172ff67b33236aaac8268f41"
 metafile = true
 
 [[files]]
