@@ -1893,11 +1893,6 @@ hash = "de4baeea541da736247e11bb8a90c66cee56e29e0b999af5ecb9fd82391c166f"
 metafile = true
 
 [[files]]
-file = "mods/trade-cycling.pw.toml"
-hash = "4c2ebca514c1361d66b449611059a1d4024be6cf5cc33ca3ed274bc355109dae"
-metafile = true
-
-[[files]]
 file = "mods/trash-cans.pw.toml"
 hash = "d7c58f2875722afafadd5770053534f232786b6527bd1c67003a611907e05ee8"
 metafile = true
