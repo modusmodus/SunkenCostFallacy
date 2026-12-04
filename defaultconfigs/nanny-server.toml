@@ -1,0 +1,4 @@
+# NaNny server configuration
+doHeal = true
+health = 0.05
+log = true

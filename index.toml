@@ -429,6 +429,10 @@ file = "configureddefaults/config/xaero/world-map/client.cfg"
 hash = "33bcf15d5706daf090323b03c16e357c44bdb8e5f29a2f65ef839316b6e94c5f"
 
 [[files]]
+file = "defaultconfigs/nanny-server.toml"
+hash = "9405a8a1d5023bb3ea7b9a3cdd245c61e2230ecf77aa628e59bede78b49cb8a5"
+
+[[files]]
 file = "mods/ConstructionSticks-1.21.1-1.5.0.jar"
 hash = "b226f8b4c31d65f1aba7af22a6f840abda7ef1d3ba38706fb793606c6d00ee19"
 
@@ -1451,8 +1455,8 @@ file = "mods/namecolors-2.0.1-neoforge.jar"
 hash = "5b4225f819852bbdf86bcf89e31f2cc32e7c084b375a77f9366b24a62ed5a6fa"
 
 [[files]]
-file = "mods/nan-health-fix-neo.pw.toml"
-hash = "885f0e68c0bcd4db551ae4c46e778a6f2521ca16ce6157d3d0c85800d646e09d"
+file = "mods/nanny.pw.toml"
+hash = "6cc0b4f7848405ec1eeab1df639aab3952273c7d0c2b47cc8056b0ea7dd0ff97"
 metafile = true
 
 [[files]]
