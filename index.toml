@@ -1204,7 +1204,7 @@ metafile = true
 
 [[files]]
 file = "mods/in-control.pw.toml"
-hash = "accb3104876bae233243d28eba4a5c2966a5bf78c9e5eb17ecffbc2d014257a2"
+hash = "1d29132b5ab008c93c8ede5a5b5fb84a5eace32c8f356ed16a66a23cb00d7f28"
 metafile = true
 
 [[files]]
@@ -1834,7 +1834,7 @@ hash = "04bf0c80070fdcafd4dfc2f8a259d32ec7abc7c31b7667e00d01d67e77d5c7f0"
 
 [[files]]
 file = "mods/td-elytra-slot-compat.pw.toml"
-hash = "7471d68bb4a90a97296e385ba65989d7a5c8d660fe135eeef06e34be13db9871"
+hash = "09ae5aefb5999a2a54998ee0184626ab32efef05e111ccc8908079e0c6db6a6e"
 metafile = true
 
 [[files]]
