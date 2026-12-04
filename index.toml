@@ -430,7 +430,7 @@ hash = "33bcf15d5706daf090323b03c16e357c44bdb8e5f29a2f65ef839316b6e94c5f"
 
 [[files]]
 file = "defaultconfigs/nanny-server.toml"
-hash = "9405a8a1d5023bb3ea7b9a3cdd245c61e2230ecf77aa628e59bede78b49cb8a5"
+hash = "1bc0a2b11d2fb23a4115a38f818f507cbcf1b2290c73895e4964ae154577127c"
 
 [[files]]
 file = "mods/ConstructionSticks-1.21.1-1.5.0.jar"
@@ -1831,6 +1831,11 @@ metafile = true
 [[files]]
 file = "mods/supplementaries-1.21.1-4.1.4-neoforge.jar"
 hash = "04bf0c80070fdcafd4dfc2f8a259d32ec7abc7c31b7667e00d01d67e77d5c7f0"
+
+[[files]]
+file = "mods/td-elytra-slot-compat.pw.toml"
+hash = "7471d68bb4a90a97296e385ba65989d7a5c8d660fe135eeef06e34be13db9871"
+metafile = true
 
 [[files]]
 file = "mods/tesseract.pw.toml"

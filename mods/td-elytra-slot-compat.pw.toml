@@ -1,0 +1,13 @@
+name = "TD Elytra Slot Compat"
+filename = "tdelytraslotcompat-1.0.0.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "db5c88b8e14c09c4f8b44e4bfdb4f5561d8bd1b1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8849116
+project-id = 1689451
