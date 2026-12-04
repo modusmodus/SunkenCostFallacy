@@ -1451,6 +1451,11 @@ file = "mods/namecolors-2.0.1-neoforge.jar"
 hash = "5b4225f819852bbdf86bcf89e31f2cc32e7c084b375a77f9366b24a62ed5a6fa"
 
 [[files]]
+file = "mods/nan-health-fix-neo.pw.toml"
+hash = "885f0e68c0bcd4db551ae4c46e778a6f2521ca16ce6157d3d0c85800d646e09d"
+metafile = true
+
+[[files]]
 file = "mods/naturalist.pw.toml"
 hash = "fcf8e593f59e1b5817b32acd30fadec790bddae904d1c9ce361bf2459f0dd3a3"
 metafile = true
@@ -2026,10 +2031,6 @@ metafile = true
 file = "mods/yungs-extras-neoforge.pw.toml"
 hash = "cd321f6365bc3938e0671450aadcd40c8e03af5cb24d0a545fb07c890b4793ac"
 metafile = true
-
-[[files]]
-file = "mods/zero_hp_fix-1.0.0.jar"
-hash = "77e95d2b0d6d0d700c5d55bc85bd224869a52bc9597107eab9e143706e9be2ad"
 
 [[files]]
 file = "mods/zfastnoise.pw.toml"

@@ -1,0 +1,13 @@
+name = "NaN Health Fix Neo"
+filename = "nanhealthfixerneo-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BPGFndJd/versions/p9vK3IJL/nanhealthfixerneo-1.0.0.jar"
+hash-format = "sha512"
+hash = "67072cd26130881c67bbf5389cda254b60ca1fc3dbac743a914577689406784397b75424122c95419d1cf8d391823fa443b6687b91e2acd491c288f759d62b6d"
+
+[update]
+[update.modrinth]
+mod-id = "BPGFndJd"
+version = "p9vK3IJL"
