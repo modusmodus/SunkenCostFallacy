@@ -2029,7 +2029,7 @@ metafile = true
 
 [[files]]
 file = "mods/zero_hp_fix-1.0.0.jar"
-hash = "10e566ec8b86d2a3db485caa2b396ca3da5c7f1c3ac5e492e828e3db8d3e79f8"
+hash = "b3fd0e4be0a4150b63fc2c2b9a0172f92397d2ebe87c664e3a9f3392d8f76f4e"
 
 [[files]]
 file = "mods/zfastnoise.pw.toml"
