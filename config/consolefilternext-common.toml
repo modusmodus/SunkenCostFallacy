@@ -1,46 +1,221 @@
 [general]
 	skipMessagesWithStackTrace = false
-	modIdFilters = []
+	modIdFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
 	activeProfile = "default"
 	whitelistMode = false
-	sourceFilters = []
+	sourceFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
 	ignoreCase = false
 	filterLatestLog = true
-	loggerFilters = []
+	loggerFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
 	basicFilters = [
-		"Ignoring unknown attribute 'forge:entity_gravity'",
-		"Ignoring unknown attribute 'forge:step_height_addition'",
-		"Ignoring unknown attribute 'forge:swim_speed'",
-		"Failed to get Road Sign Block Entity during generation.",
-		"Underlying Exception:",
-		"Loot Category must not be apotheosis:none",
-		"Items without a valid loot category are not permitted."
-	]
-	levelFilters = []
-	threadFilters = []
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
+	levelFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
+	threadFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
 	regexFilters = [
-		".*Reference map '.*' for .* could not be read\\..*",
-		".*Failed parsing (enchanting_stats|gear_sets|affixes|affix_loot_entries|rarity_override) file.*",
-		".*Codec failure for type (enchanting_stats|gear_sets|affixes|affix_loot_entries|rarity_override).*",
-		".*Parsing error loading recipe (eidolon_repraised|atrophy|modonomicon|croaks):.*",
-		".*Object with ID (alexscaves|alexsmobs|undergarden|twilightforest|landsoficaria):.* specified in data map.*",
-		".*\\[ali\\] Missing (GLM|entry factories|number converters|trade item listings|value tooltips|data component type tooltips|enum translations).*"
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+] Missing (GLM|entry factories|number converters|trade item listings|value tooltips|data component type tooltips|enum translations).*"
 	]
 
 	[profiles.debug]
-		modIdFilters = []
-		sourceFilters = []
-		loggerFilters = []
-		basicFilters = []
-		levelFilters = []
-		threadFilters = []
-		regexFilters = []
+		modIdFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
+		sourceFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
+		loggerFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
+		basicFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
+		levelFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
+		threadFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
+		regexFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
 
 	[profiles.production]
-		modIdFilters = []
-		sourceFilters = []
-		loggerFilters = []
-		basicFilters = []
-		levelFilters = []
-		threadFilters = []
-		regexFilters = []
+		modIdFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
+		sourceFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
+		loggerFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
+		basicFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
+		levelFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
+		threadFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
+		regexFilters = [
+    "Loading animation: fdbosses:",
+    "Loading model: fdbosses:",
+    "Loaded Separated Leaves file",
+    "Loading overlays for world:",
+    "No existing overlay save file found",
+    "Loaded 0 overlays for dimension",
+    "Storage thread Thread[#",
+    "Chunky is not loaded."
+]
