@@ -41,10 +41,6 @@ file = "config/combat_roll/server.json5"
 hash = "a1491c5709b28c269cf38e09d4d3302e13a16c0ded28bd2c468ee1712c07e507"
 
 [[files]]
-file = "config/consolefilternext-common.toml"
-hash = "7e75f3966f0c249f6b64f2c2d587572af40268498cf261723ed37ffc0bc7abe6"
-
-[[files]]
 file = "config/curios-common.toml"
 hash = "80d63c850463cedffc602de796607d22f17f9b5226145e5bb882c576d7b08116"
 
