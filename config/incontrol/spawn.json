@@ -1,0 +1,21 @@
+[
+  {
+    "mob": [
+      "born_in_chaos_v1:missioner",
+      "born_in_chaos_v1:missionary_raider",
+      "born_in_chaos_v1:nightmare_stalker"
+    ],
+    "dimension": "minecraft:overworld",
+    "minheight": 35,
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "born_in_chaos_v1:missioner",
+      "born_in_chaos_v1:missionary_raider"
+    ],
+    "healthset": 100,
+    "damageset": 6.5,
+    "armorset": 6.0
+  }
+]
