@@ -1682,6 +1682,11 @@ hash = "6a15d3998cad44c9459241f7054a5162dcfbf2965f085f8e14e7f519d1668640"
 metafile = true
 
 [[files]]
+file = "mods/simple-magnets.pw.toml"
+hash = "04bd0d7668e9a435a0ca553ad247636d74f3641a7542a170de6111cea852dea6"
+metafile = true
+
+[[files]]
 file = "mods/simply-bows.pw.toml"
 hash = "c9a418dad2dc8b6cdf4a0c976db0135f31bffa2a9d2cb09786e2a5a4bf516767"
 metafile = true
