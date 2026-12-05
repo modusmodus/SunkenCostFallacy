@@ -1,0 +1,1 @@
+attribute @s minecraft:player.entity_interaction_range modifier add reach_boost:global_bonus 1.0 add_value

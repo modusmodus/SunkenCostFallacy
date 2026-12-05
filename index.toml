@@ -17,6 +17,10 @@ file = "config/artifacts/items.toml"
 hash = "b2e644bdd110cbd0dc3b85549d0b9ab7b1324bca2e329d44c79e6f77562fc5ca"
 
 [[files]]
+file = "config/bettercombat/server.json5"
+hash = "e162a21e3067f4f0f7c7e74f994753254eeec4d6afbc5e22b48adc9d5d389388"
+
+[[files]]
 file = "config/block_factorys_bosses-server.toml"
 hash = "f824a7030b4ee227a9a733452f35d8936ba274d2fd587715ea6eba894a4b628f"
 
@@ -299,6 +303,18 @@ hash = "b56c02f6a035c84c349986df06f77f7233e5e9d080ad431e24f8f32df8ba3a26"
 [[files]]
 file = "config/paxi/datapacks/nether portal coords v1.1.15 (MC 1.21-1.21.11).zip"
 hash = "8c6ce6ed3913373d281c837e1406e2caa086bccd5807b28c2dc783364b1d25d9"
+
+[[files]]
+file = "config/paxi/datapacks/reach_boost/data/reach_boost/advancement/apply_reach.json"
+hash = "a79f2d460bc44ae644408b022c8d535ce9a5a8ed2e893aeff55834587e383c7a"
+
+[[files]]
+file = "config/paxi/datapacks/reach_boost/data/reach_boost/function/add_reach.mcfunction"
+hash = "54dfc3aee2787b906596f5f1ccf49879144fc0c013dfbe9600b5e0f575d8abd7"
+
+[[files]]
+file = "config/paxi/datapacks/reach_boost/pack.mcmeta"
+hash = "9c27cf8afd502cb9b86035fee689125aa533e1170857599a7c91b8cee2fe8c91"
 
 [[files]]
 file = "config/paxi/datapacks/silence mobs v1.2.9 (MC 1.21-1.21.11).zip"
