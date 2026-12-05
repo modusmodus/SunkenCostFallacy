@@ -190,7 +190,7 @@ hash = "9213ebd5d10ed0d428e0466299f57aa7fe09470d5770d4b99be1eebe61294ab5"
 
 [[files]]
 file = "config/lootr-common.toml"
-hash = "4fa249b66311dc80df8d14cfee3dcf60401fb04099067c806d18f376d5038dc8"
+hash = "5e9344a66e2cea62bcbca5073b7cc207bec7afff28f9de6a7703a32708ed6327"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
