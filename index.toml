@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/.gitkeep"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
 file = "config/alltheleaks.json"
 hash = "3f5716a1770f73e70b69d5fed1b31d69cc811b45254bcf98d2bfcef2789495f2"
 
@@ -2017,6 +2021,11 @@ metafile = true
 [[files]]
 file = "mods/wits.pw.toml"
 hash = "47768fb5ae0d0df1dba7d0cce3dfe9b2143142b0e8eda2317ade440d3246944c"
+metafile = true
+
+[[files]]
+file = "mods/worldedit.pw.toml"
+hash = "de999f6cc4c2f344e324b4f331fa9767844c31463c6e8066fcd67b613338ab8c"
 metafile = true
 
 [[files]]
