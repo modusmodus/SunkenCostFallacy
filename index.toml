@@ -954,6 +954,14 @@ hash = "9f6b261565c185ab137b1f4ceceec488e4d6d262b14ef3349c4a88afdac958ae"
 metafile = true
 
 [[files]]
+file = "mods/easy-farmers-delight-1.21.1-1.5.1.jar"
+hash = "1bc46af247172d86bab53628cc43681c368d05d84ae238df80f3a8297da804a0"
+
+[[files]]
+file = "mods/easy-nether-farmers-1.1.0-neoforge-1.21.1.jar"
+hash = "df49f01bf970bf3159b1672b6eb45ae7665aa8134411721c0064fe04ffff5bd1"
+
+[[files]]
 file = "mods/easy-shulker-boxes.pw.toml"
 hash = "89eab7f9d24b2d49f191847fc35f347e71eb4d9006a2a0e1a8fb3ee3ba7bbf58"
 metafile = true
