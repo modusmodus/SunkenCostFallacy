@@ -740,11 +740,6 @@ hash = "f75f946469a16f1640622c2bdecbd8a6dafa0876bf7f1000332abd1328e15ef5"
 metafile = true
 
 [[files]]
-file = "mods/better-flight-revived.pw.toml"
-hash = "4b9520421a4e7bb301bf1e71a068a79b0c7b7b2130aa3e941884888ae8a9439f"
-metafile = true
-
-[[files]]
 file = "mods/bigger-better-end-cities.pw.toml"
 hash = "d0a07b012df4e7f500bb5def80e2f90ce17ab9925561aeaa7d422cbb77ddf8a3"
 metafile = true
