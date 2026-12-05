@@ -17,10 +17,6 @@ file = "config/artifacts/items.toml"
 hash = "b2e644bdd110cbd0dc3b85549d0b9ab7b1324bca2e329d44c79e6f77562fc5ca"
 
 [[files]]
-file = "config/betterflight-common.properties"
-hash = "71db65e86d71d28751d1a75cdb80480573b73bed77fd0b52e6458b1fb3574217"
-
-[[files]]
 file = "config/block_factorys_bosses-server.toml"
 hash = "f824a7030b4ee227a9a733452f35d8936ba274d2fd587715ea6eba894a4b628f"
 
@@ -66,7 +62,43 @@ hash = "fce94d0983f65177c37e2f63f1365306f7ce6aaf719add91d802cde04b998c28"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "f6854ca1c77d1ecfa99cdf1bf955a8fc8e2ebcd12ea7a410349f685f74c09dcc"
+hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/applied_energistics_2.snbt"
+hash = "68c0080422b26364febd139fb5ffbfd40688183faac93327d4cab99a8183e16f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bumblezone.snbt"
+hash = "5b29e9645c763c4fb38a49052ebda27c5582e367369d89ee3fb761bf5ebc1c98"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/deeper_and_darker.snbt"
+hash = "9dac6f689fc92781398450d863351b8b8d6c0d36e6f273ca5e4f644e563bf64f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/extended__advanced_ae.snbt"
+hash = "c5cd7d6c5f1458b8491f4a33cdaa2c591c23bae563d1dd8fb5d013d529114dbf"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hostile_neural_networks.snbt"
+hash = "05826a8c713bd07915497fa65d48c5765b250a59da002eb7391c14cc81bb2aa8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/industrial_foregoing.snbt"
+hash = "1c6e1861059077a31649c7aa8c960ba3c66e5dc9cde8925d185776bf9b7ec923"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/modular_router.snbt"
+hash = "62863f7aed982a681a576a96640c86d6d937823f395fed2c65d88fd608e503dc"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/powah.snbt"
+hash = "6dce8d42b305ea203a30149d7ba78d5e171a9f281cddbd1a0622b2b61cfeb392"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/productive_trees.snbt"
+hash = "0ba1e066c084596018264bb0796f048207eebe1dac0c353d99233ec9860725ab"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -78,7 +110,7 @@ hash = "29d47ae6d733546ee2443b53597cb260bc70327d34cc7ef8491e66d3cb5500e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8b81c85dc08c45cc1b32bcd418e8bf5fa9656ef087421081913040fbda847eb9"
+hash = "e840a32339b43cfbc81f84656b7171c2ef64e9679396c6708932e73aaa0b5e3e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter.snbt"
@@ -87,6 +119,42 @@ hash = "630a35fed0d22e5b4d367ed20b47fc5886dbe5e6e890aad22c5ea320ceddbd2a"
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter_group.snbt"
 hash = "ebcb21f28d539548b230846d12c5c0f142f6ee6922c0ee94ec972d0a9879f19b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/applied_energistics_2.snbt_merged"
+hash = "3d065ace89dbbb337c8b67cc46b8b7d4104e2acfa3d987b062904cedb951a001"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/bumblezone.snbt_merged"
+hash = "154017840077a294df5509ad46a689dd3ba898d8e59515d3610d17c9f419e026"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/deeper_and_darker.snbt_merged"
+hash = "3d73f404634ecece6ba03a89dd4b1aea378aed8d16074da7232bb8e0a96fcecd"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/extended__advanced_ae.snbt_merged"
+hash = "7d37df42a027bf68649fb3f93ce8ce86ab4f10432bbea3b9113bbf0bb8a3351f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/hostile_neural_networks.snbt_merged"
+hash = "6206940ac81d15c7a55e1647cddb398790f0a9f158247eea7be0158425846c40"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/industrial_foregoing.snbt_merged"
+hash = "ecfcfee546395bcd42893e53c9e41202aeec22e56f923700bcb5cb08e4a07f2f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/modular_router.snbt_merged"
+hash = "df4a9f0baf04fb1fb76ac0e04842ded2121461f353a09fef13a5c441e48c0b94"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/powah.snbt_merged"
+hash = "32fc56c4497f50211ff011104e2ffc22e4bc519cecb8b3526514e1158c0bad2c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/productive_trees.snbt_merged"
+hash = "078374ae05c5b6bd9c5e9787830802d5024b61e2f0722d07d624b5192ccb4a26"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/welcome.snbt"
@@ -955,6 +1023,11 @@ metafile = true
 [[files]]
 file = "mods/dungeon-crawl.pw.toml"
 hash = "9f6b261565c185ab137b1f4ceceec488e4d6d262b14ef3349c4a88afdac958ae"
+metafile = true
+
+[[files]]
+file = "mods/easy-elytra-takeoff.pw.toml"
+hash = "0c589f497d0457008a2963e4caaa3fb243adff8b5079fe299ac441374bd408cc"
 metafile = true
 
 [[files]]

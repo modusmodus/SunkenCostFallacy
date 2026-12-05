@@ -4,6 +4,7 @@
 	chapter.05E614FDA677D85E.title: "Food and Farming"
 	chapter.07210DDF872160BA.title: "Applied Energistics 2"
 	chapter.0731FA8830F28280.title: "Apotheosis Gear"
+	chapter.0A52D0932DA3F809.title: "Hostile Neural Networks"
 	chapter.0AB4F9AED808DE48.title: "Modular Routers"
 	chapter.12AD9789D962B179.title: "Apothic Enchanting"
 	chapter.13B172FA69904D9F.title: "Deeper and Darker"
@@ -36,13 +37,9 @@
 	chapter.70FFEE37C7ABD690.title: "Applied Energistics 2"
 	chapter.76051502AE7EC000.title: "LaserIO  Psi"
 	chapter_group.02FE661031A105D8.title: "Magic"
-	chapter_group.07A79347BA55DCA4.title: "Misc"
-	chapter_group.129B0A096F43E312.title: "Apotheosis"
 	chapter_group.15E5B587D291A4AA.title: "Tools and Gear"
 	chapter_group.1AC60211DE7427FC.title: "Storage"
-	chapter_group.1E6319EAFEDA132A.title: "Adventuring"
 	chapter_group.2084F3F6FB861C5B.title: "Main Questline"
-	chapter_group.217844D20DCA968C.title: "Technology"
 	chapter_group.22FB35B0FEF1343D.title: "Tools and Weapons"
 	chapter_group.295BE417292024EC.title: "Modern Industrialization"
 	chapter_group.2B51AC12041E3F89.title: "Tech"
@@ -1043,8 +1040,6 @@
 	quest.3311B79A8F6C6ADD.quest_desc: ["The &6&lEnchanting Table of the Raven&r is a powerful upgrade to the &5Enchanting Table&r, allowing you to customize the &aEterna&r, &cQuanta&r, and &5Arcana&r values of the &5Table&r, without the need for shelves.\\n\\nThis can allow you to achieve any &d&lInfusion&r with ease.\\n\\nGems of the Royal Family can be obtained in the Overworld."]
 	quest.3311B79A8F6C6ADD.quest_subtitle: "Quoth the Raven \"Nevermore\""
 	quest.3311B79A8F6C6ADD.title: "&6&lEnchanting Table of the Raven"
-	quest.332A3C7BA261DBFC.quest_desc: ["Using a &eDowsing Rod&r from &dArs Nouveau&r will help you find the exact location of a &eMeteorite&r once you've used the &eMeteorite Compass&r to find its general location."]
-	quest.332A3C7BA261DBFC.quest_subtitle: "For more accuracy"
 	quest.3347CB6478F486C6.quest_subtitle: "Cell Workbench Wherever You Go"
 	quest.33532408B21A5378.quest_desc: ["The Pitiful Generator generates a small amount of FE using burnable fuels like Coal."]
 	quest.3365017C9B24C0A9.quest_desc: ["Use Bows or Crossbows to shoot 32 Stingers. \\n\\nYes, you can do that!"]
@@ -1163,7 +1158,7 @@
 	quest.36FB694262102CFD.quest_subtitle: "The Sink but in cell form"
 	quest.36FB694262102CFD.title: "More Resources than you ever need: Infinity Cells"
 	quest.3707C3EDA1C5A0B2.quest_subtitle: "Firecracker + Flickering Sun"
-	quest.3708A4780ACEB34E.quest_desc: ["In this modpack, quests are optional. Mods are not gated behind completing any quests!\\n\\nA lot of the individual questlines outside of the Main questline are meant to serve as mod guides. If you want to follow the progression, make sure to check out the Main Questline!"]
+	quest.3708A4780ACEB34E.quest_desc: ["In this modpack, quests are meant as mod guides.  For now they have been ripped out of other modpacks, but there's a chance something more cohesive will be put together in the future."]
 	quest.371A382CF1DDF2B2.quest_desc: ["The &bCapacity Card&f allows a bus upgraded with it to carry a larger filter. Import and Export buses upgraded with capacity cards can go from supporting only one filtered item each to their maximum nine-slot filter, while Storage buses will go from 18 slots to a maximum of 63."]
 	quest.377A41499D8218C9.quest_desc: ["The 1st &lWorld Tier&r is &l&9Haven&r! It being the first makes it the easiest to explore with and easiest to obtain. \\n\\nTo get it you just need to hold an &eAffixed Item&r in your Hand! It will automatically be set when unlocked. \\n\\nThe &lWorld Tier: &9Haven&r has highest chances for &8Common&r &aGear&r &fand &aGems&r. It can also have &aUncommon&r and very rarely, &9Rare&r.\\n\\nYour &aMax Eterna&r is also set to &a30&r on this &lWorld Tier&r.\\n\\nThis is also the only &lWorld Tier&r where &4Invaders&r cannot spawn naturally."]
 	quest.377A41499D8218C9.title: "&lWorld Tier: &9Haven"
@@ -1611,9 +1606,13 @@
 	]
 	quest.50C9CB8FB16E453D.title: "&bBurning Arena&r: Home of the &b&lIgnis&r"
 	quest.511562EA5811306B.title: "Diamond Fishing Rod"
-	quest.51236544BFEF487B.quest_desc: ["It is time to find &eMeteorites&r that contain &bSky Stone&r. They are found buried underground, typically near the surface, and contain a &bMysterious Cube&f in its center.\\n\\nThis cube contains all of the different &ePresses&r used in the Inscriber to make AE2's special crafting components.\\n\\nThe easiest way to locate a meteorite is by crafting a &eMeteorite Compass&r by placing a compass inside of a Charger."]
+	quest.51236544BFEF487B.quest_desc: [
+		"To avoid tearing up the landscape &eMeteorites&r have been disabled.  Instead, Certus Quartz, Sky Dust, Mysterious Cubes are available via recipes."
+		""
+		"and To that contain &bSky Stone&r. They are found buried underground, typically near the surface, and contain a &bMysterious Cube&f in its center.\\n\\nMysterious cubes contain all of the different &ePresses&r used in the Inscriber to make AE2's special crafting components."
+	]
 	quest.51236544BFEF487B.quest_subtitle: "'COMIC #42: shearching 4 bobby [Fischer]'"
-	quest.51236544BFEF487B.title: "Meteorite hunting"
+	quest.51236544BFEF487B.title: "Meteorites Removed"
 	quest.513060836057E5B7.quest_desc: [
 		"&e&lPollinated Fields&r are... ACHEW... like the Plains Biome but full of &ePollen&r! ACHEW... &ePollen&r places like layered Snow, it... ACHEW... stacks on top of other &ePollen&r and falls with Gravity... ACHEW. It will slow you down when walking through it, similar to... ACHEW... Powdered Snow.\\n"
 		"{image:atm:textures/questpics/bumblezone/bumble_pollenfields.png width:200 height:100 align:center}"
