@@ -1,0 +1,13 @@
+name = "Just Core"
+filename = "justcore-0.2.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/L4xvbt4v/versions/YzimBT8G/justcore-0.2.0.jar"
+hash-format = "sha512"
+hash = "eb0ed3f3d5867fc24a757260d12c924252ac48d126a7d6eb53e6db139d32fae8a81c1183c1c04c33fed97307875f8a4bd1bfb1ad64103473d6a433f9b78488d2"
+
+[update]
+[update.modrinth]
+mod-id = "L4xvbt4v"
+version = "YzimBT8G"

@@ -1394,6 +1394,16 @@ hash = "bd114056cae862d01c64874f9e87e8e2dcb999222169172c81b8644a7865b3b5"
 metafile = true
 
 [[files]]
+file = "mods/just-core.pw.toml"
+hash = "f91f140e118a8dbcb8faf70866213bc9aaf57cdc88185134b0fa4e38eea78ab3"
+metafile = true
+
+[[files]]
+file = "mods/just-vanish.pw.toml"
+hash = "d6ccf998275fba25b4f3b3e3752e3a5da40350798c4fbd169c26e2d37f47689d"
+metafile = true
+
+[[files]]
 file = "mods/kambrik.pw.toml"
 hash = "8a5e76693f22343bb2306011ad8018337971256a6f3b25cb03680b1d7d7470c1"
 metafile = true
@@ -2066,11 +2076,6 @@ metafile = true
 [[files]]
 file = "mods/vanillabackport.pw.toml"
 hash = "0cca3b8902efba386b8883fba95f87f336b2dd85a69bc9230cdd8c7eaae999f3"
-metafile = true
-
-[[files]]
-file = "mods/vanishmod.pw.toml"
-hash = "fe0f8dfe8a5a30d8abd980d42b2af53a1c62274f3781ca72159ea9f3c67c7d22"
 metafile = true
 
 [[files]]
