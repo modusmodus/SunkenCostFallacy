@@ -6,11 +6,11 @@ hash = "3f5716a1770f73e70b69d5fed1b31d69cc811b45254bcf98d2bfcef2789495f2"
 
 [[files]]
 file = "config/artifacts/general.toml"
-hash = "b3d20e9e5607e484357d4eaa267dd056e26443704a4ad5ffd06771f305b122fe"
+hash = "97766ea133a7d8022b88c1cfa1a324ef56b7e76dcbc11e3e84ca07a8992863fc"
 
 [[files]]
 file = "config/artifacts/items.toml"
-hash = "aa3b993a1b660e64c75261883ac0b16d60ed1c841ad3f2507c4b322298f7a5b0"
+hash = "b2e644bdd110cbd0dc3b85549d0b9ab7b1324bca2e329d44c79e6f77562fc5ca"
 
 [[files]]
 file = "config/betterflight-common.properties"
@@ -286,7 +286,7 @@ hash = "a99ad6248bf0f596bd577b3c02135889b7421ce1f6872180df6ed627e43cb2aa"
 
 [[files]]
 file = "config/relics/loot.yaml"
-hash = "140c4163b9397e00a6eac090a173e53b05f0d551a317f982476865391649e4c6"
+hash = "39273f313254b6d912b5c631501d377facbf4127a0979424497e9a24ff00134b"
 
 [[files]]
 file = "config/respawningstructures.json"
@@ -703,6 +703,11 @@ hash = "41679608577cd9aadf512999bdeb4690bce62393bdab682ec9c5cc306650c947"
 metafile = true
 
 [[files]]
+file = "mods/bountiful.pw.toml"
+hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
+metafile = true
+
+[[files]]
 file = "mods/brutal-bosses-dungeon.pw.toml"
 hash = "c031b6404ac0ab822a0432d52371d21fff58dc71f89a7b7387b56e98c70dfb3f"
 metafile = true
@@ -1004,6 +1009,11 @@ hash = "1af21888262232d36c38cc6571edfbbfa5e75222d6d634fb68d4ac01338460f2"
 metafile = true
 
 [[files]]
+file = "mods/enderio.pw.toml"
+hash = "f0482bc4672da66931ed8b0ddcf734461f85066c4fc85d2a787594efd8756d41"
+metafile = true
+
+[[files]]
 file = "mods/energymeter.pw.toml"
 hash = "e7da97d1acbe4f127c819ac887aac30eef2c5868bd4ae1b801581867d4bff0c8"
 metafile = true
@@ -1191,6 +1201,11 @@ metafile = true
 [[files]]
 file = "mods/hardcore-revival.pw.toml"
 hash = "e3cf2df4cb0d6b4a300e2ab0ddaff23ba8d9df8f33c279e21243843f53f623e0"
+metafile = true
+
+[[files]]
+file = "mods/hostile-neural-networks.pw.toml"
+hash = "534542ea5df1738d5a0a4690fda61afd9c1bc04a2d7b35903218eb972b2d64ff"
 metafile = true
 
 [[files]]
@@ -1827,6 +1842,11 @@ metafile = true
 [[files]]
 file = "mods/subsurface.pw.toml"
 hash = "a9ce0518bc6aaa80a3e2ca78e3182aac465c4ca0583ed2efe41cc7a52b2f5c1f"
+metafile = true
+
+[[files]]
+file = "mods/summoningrituals.pw.toml"
+hash = "f7df3726be296dfedbf3921c55060c1f98d4bb30801bd9ce4c17cdb8e3ae15ec"
 metafile = true
 
 [[files]]
