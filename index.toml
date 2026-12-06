@@ -181,6 +181,10 @@ file = "config/paxi/datapacks/bat membranes v1.0.16 (MC 1.21-1.21.11).zip"
 hash = "b7390196958180b8aab987bdcf3fa62d48d865f31c9d7e42ce5daf28d351b23e"
 
 [[files]]
+file = "config/paxi/datapacks/bctoggle_datapack.zip"
+hash = "adffe1aeb6045e5131617ed198cf52479d629884e88530d4c8cf41c1df1b1052"
+
+[[files]]
 file = "config/paxi/datapacks/disable_complicated_bees_book/data/complicated_bees/advancement/grant_book_on_first.json"
 hash = "001a6cab91fd318e7d76ca59deef22bd117eeee797da8c8d286246f751caaffe"
 
