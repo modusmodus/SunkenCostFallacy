@@ -245,10 +245,6 @@ file = "config/paxi/datapacks/NerfGeneticsResequenced.zip"
 hash = "22868682e534f7267764512a57ccfdfafca7a086e5adb268102f480833187410"
 
 [[files]]
-file = "config/paxi/datapacks/PK_Items_Filter_V.3.1.1_MC_1.21.zip"
-hash = "1b5ef23f92a099e58ed695b42817ff6d0be59d0fe071a0c3914f12ebd1e38dbd"
-
-[[files]]
 file = "config/paxi/datapacks/RemoveApotheosisTowers - 1.21.1.zip"
 hash = "e4998290b30a78797e1cc8fa7136b59b26a4822fe490245bc1377f63e5a5800e"
 
@@ -271,10 +267,6 @@ hash = "73045f689513d5d0be238f94571d52a46bd8d30f15ea41358065889dfe9c8203"
 [[files]]
 file = "config/paxi/datapacks/ender chest always drops v1.0.7 (MC 1.21-1.21.11).zip"
 hash = "fe4eed626016185edd118bc7592612a4595275aeca101bf5770adea624de668e"
-
-[[files]]
-file = "config/paxi/datapacks/husks drop sand v1.0.8 (MC 1.21-1.21.11).zip"
-hash = "666be50324f6311a9eacada9ddc84e1b72aebe491fbc40796742e4dbdf3f19b5"
 
 [[files]]
 file = "config/paxi/datapacks/naturalist_spawn_balance/data/naturalist/neoforge/biome_modifier/add_animals.json"
@@ -301,10 +293,6 @@ file = "config/paxi/datapacks/naturalist_spawn_balance/pack.mcmeta"
 hash = "b56c02f6a035c84c349986df06f77f7233e5e9d080ad431e24f8f32df8ba3a26"
 
 [[files]]
-file = "config/paxi/datapacks/nether portal coords v1.1.15 (MC 1.21-1.21.11).zip"
-hash = "8c6ce6ed3913373d281c837e1406e2caa086bccd5807b28c2dc783364b1d25d9"
-
-[[files]]
 file = "config/paxi/datapacks/reach_boost/data/reach_boost/advancement/apply_reach.json"
 hash = "a79f2d460bc44ae644408b022c8d535ce9a5a8ed2e893aeff55834587e383c7a"
 
@@ -315,18 +303,6 @@ hash = "54dfc3aee2787b906596f5f1ccf49879144fc0c013dfbe9600b5e0f575d8abd7"
 [[files]]
 file = "config/paxi/datapacks/reach_boost/pack.mcmeta"
 hash = "9c27cf8afd502cb9b86035fee689125aa533e1170857599a7c91b8cee2fe8c91"
-
-[[files]]
-file = "config/paxi/datapacks/silence mobs v1.2.9 (MC 1.21-1.21.11).zip"
-hash = "9de9ce581bd81c0f8fe7a54e70d3380a6c020bf3e3aed44a295f5c754428b82d"
-
-[[files]]
-file = "config/paxi/datapacks/villager workstation highlights v1.1.15 (MC 1.21-1.21.11).zip"
-hash = "246cec4936d7e485d54f0d341e890b3f7ef2e905b1071f2b553da0aecbf988c3"
-
-[[files]]
-file = "config/paxi/datapacks/wandering trader announcements v1.0.8 (MC 1.21-1.21.11).zip"
-hash = "39c21a6e179173f7e66af1614f41f65f04264f8615d7d60fc4ac9124c47a38e3"
 
 [[files]]
 file = "config/paxi/datapacks/wda_airship_balance/data/dungeons_arise/worldgen/structure_set/heavenly_airships.json"
