@@ -558,6 +558,11 @@ hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
 metafile = true
 
 [[files]]
+file = "mods/almanac.pw.toml"
+hash = "251d6b4f85e9436a0a5a978e35666788065c4352974f01071130107f8812e620"
+metafile = true
+
+[[files]]
 file = "mods/amendments.pw.toml"
 hash = "80f6aecc630d4554e066dfbc61f1db0f599bb5f5d322dc6d7064c7711b39b47c"
 metafile = true
@@ -1166,6 +1171,11 @@ hash = "963fcd6045fa12baa20194e6097e7ede8114da021966f2b29addf72776966b52"
 metafile = true
 
 [[files]]
+file = "mods/fastsuite.pw.toml"
+hash = "336456ba2dae48ef86917e5777d8ca24a174dd6def2a8631853afe7c1b468baa"
+metafile = true
+
+[[files]]
 file = "mods/fdlib.pw.toml"
 hash = "a85ef8504d5bd6fca464cfa59df51af343a5194f5b71ed127197751280d904a6"
 metafile = true
@@ -1418,6 +1428,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "93f98a3019a5ce1bda97af2c3e937aaa2adbe4e4dce46e74b130d32cbfdc80a2"
+metafile = true
+
+[[files]]
+file = "mods/lmd.pw.toml"
+hash = "80da9a0429682809b417e1f706aa43d6345b73e3581afe7be50b95b2aa7f2297"
 metafile = true
 
 [[files]]
