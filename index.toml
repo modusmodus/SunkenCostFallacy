@@ -577,10 +577,6 @@ hash = "502acfe0719dba9efca4a46b725c92201ce4ddfb07769dfd732e3afb0b197e66"
 metafile = true
 
 [[files]]
-file = "mods/allay_upgrades-2.3.jar"
-hash = "4ba0bb9fb30f70ff33b319923223ec7741d645b85879813a70626adbc329569d"
-
-[[files]]
 file = "mods/alltheleaks.pw.toml"
 hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
 metafile = true
