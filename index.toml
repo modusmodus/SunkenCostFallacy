@@ -394,7 +394,7 @@ hash = "bcf914f525801a1188c544ce27266192e018bb6d854e3e45edead856edfaa878"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "52285e481f2533b7d031c1b79054371287a5bc63a1a8ddc2d67cdfeca1560ec9"
+hash = "df62ac0cd11f7487c52c72b0b16e71b2c8c57d8be34517eb36d076b43a8d0155"
 
 [[files]]
 file = "config/sollimepie-server.toml"
@@ -2082,10 +2082,6 @@ metafile = true
 file = "mods/vb-compat.pw.toml"
 hash = "5e33fbf3bf6648685aaf04b416f33fade22ba486a299b4bb49d0c1ea94e2a08d"
 metafile = true
-
-[[files]]
-file = "mods/void-totem-3.jar"
-hash = "529bc6016cedcea187a8bae8392a9998d94c114074413b88e745a9c237e330c8"
 
 [[files]]
 file = "mods/waystones.pw.toml"

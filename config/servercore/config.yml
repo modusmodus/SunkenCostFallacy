@@ -42,7 +42,7 @@ dynamic:
   # ► interval = The amount of seconds between each check to increase or decrease.
   dynamic-settings:
     - setting: 'CHUNK_TICK_DISTANCE'
-      max: 10
+      max: 8
       min: 6
       increment: 1
       interval: 15
@@ -54,7 +54,7 @@ dynamic:
       interval: 15
 
     - setting: 'SIMULATION_DISTANCE'
-      max: 10
+      max: 8
       min: 6
       increment: 1
       interval: 15
