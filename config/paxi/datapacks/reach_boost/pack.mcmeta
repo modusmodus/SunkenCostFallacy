@@ -1,6 +1,6 @@
 {
   "pack": {
     "pack_format": 48,
-    "description": "Adds +1.0 entity interaction range to all players"
+    "description": "Adds +1.0 entity interaction reach on join and respawn"
   }
 }

@@ -293,16 +293,16 @@ file = "config/paxi/datapacks/naturalist_spawn_balance/pack.mcmeta"
 hash = "b56c02f6a035c84c349986df06f77f7233e5e9d080ad431e24f8f32df8ba3a26"
 
 [[files]]
-file = "config/paxi/datapacks/reach_boost/data/reach_boost/advancement/apply_reach.json"
-hash = "a79f2d460bc44ae644408b022c8d535ce9a5a8ed2e893aeff55834587e383c7a"
+file = "config/paxi/datapacks/reach_boost/data/reach_boost/advancement/grant_reach.json"
+hash = "fde5a5eaaf9fa9c777c4b2e4d84c93b2fde9b617d98855be3f1b1264d5640d58"
 
 [[files]]
 file = "config/paxi/datapacks/reach_boost/data/reach_boost/function/add_reach.mcfunction"
-hash = "54dfc3aee2787b906596f5f1ccf49879144fc0c013dfbe9600b5e0f575d8abd7"
+hash = "97553a3a10dba1ae246dfa1a800fbe3a66facf318aa951d9228081d6e67eff9a"
 
 [[files]]
 file = "config/paxi/datapacks/reach_boost/pack.mcmeta"
-hash = "9c27cf8afd502cb9b86035fee689125aa533e1170857599a7c91b8cee2fe8c91"
+hash = "badf6853bf6d0d7fb75d0226dd6a1e9cfce2c4659490a5264fc5e38024a13c44"
 
 [[files]]
 file = "config/paxi/datapacks/wda_airship_balance/data/dungeons_arise/worldgen/structure_set/heavenly_airships.json"
