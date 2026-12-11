@@ -1878,11 +1878,6 @@ hash = "c9a418dad2dc8b6cdf4a0c976db0135f31bffa2a9d2cb09786e2a5a4bf516767"
 metafile = true
 
 [[files]]
-file = "mods/simply-entity-equipment.pw.toml"
-hash = "809b5c55dc1c6f1831a403565b016801b5d58902fcd1752d9b240b7a24cf4938"
-metafile = true
-
-[[files]]
 file = "mods/simply-light.pw.toml"
 hash = "64faee9ca0fb7655cf90fde3e5abc93f38f43faf4fb3c6dd328ca90ce764c247"
 metafile = true
