@@ -241,6 +241,18 @@ file = "config/paxi/datapacks/Farmer's Delight Cutting Compat 1.0.zip"
 hash = "e7444cde0a4df808545b1b89daab457516ff6d879ee969a98957c00c5f1923a3"
 
 [[files]]
+file = "config/paxi/datapacks/HellishTrialsEndersCataclysmCompat-1.21.1-1.0.1.zip"
+hash = "c67e471d74ac7add7df2af69b4baddc63e262ff71c1ea436ef2d0abdde39df47"
+
+[[files]]
+file = "config/paxi/datapacks/HellishTrialsGardensOfTheDeadCompat-1.21.1-1.0.1.zip"
+hash = "9a8fd8fd33e58ab09cde44fde5d30adb59cf5152339b6205537620edfbccbeaa"
+
+[[files]]
+file = "config/paxi/datapacks/HellishTrialsMowziesMobsCompat-1.21.1-1.0.1.zip"
+hash = "968094db92e4936275c0b00ddbb05522a92c995b5fe6d803e1114f6811dd3073"
+
+[[files]]
 file = "config/paxi/datapacks/NerfGeneticsResequenced.zip"
 hash = "22868682e534f7267764512a57ccfdfafca7a086e5adb268102f480833187410"
 
