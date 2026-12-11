@@ -390,7 +390,7 @@ hash = "bcf914f525801a1188c544ce27266192e018bb6d854e3e45edead856edfaa878"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "a527ba5cce3c6c55b4f4d5a9255c6aa676ecf10d730436bfb9febee5797b4de3"
+hash = "1a23d9bde1457f4bc3450e17a1a9d57233227667680c07bfb46b3413460b634c"
 
 [[files]]
 file = "config/sollimepie-server.toml"
