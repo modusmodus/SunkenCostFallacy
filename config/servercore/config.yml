@@ -47,16 +47,16 @@ dynamic:
       increment: 1
       interval: 15
 
-    - setting: 'MOBCAP_PERCENTAGE'
-      max: 100
-      min: 50
-      increment: 10
-      interval: 15
-
     - setting: 'SIMULATION_DISTANCE'
       max: 8
       min: 6
       increment: 1
+      interval: 15
+
+    - setting: 'MOBCAP_PERCENTAGE'
+      max: 45
+      min: 35
+      increment: 10
       interval: 15
 
     - setting: 'CHUNK_TICK_DISTANCE'
@@ -66,8 +66,8 @@ dynamic:
       interval: 15
 
     - setting: 'MOBCAP_PERCENTAGE'
-      max: 50
-      min: 30
+      max: 35
+      min: 25
       increment: 10
       interval: 15
 
@@ -139,8 +139,8 @@ mob-spawning:
   # ► despawn-distance = The distance in blocks from players where non-persistent mobs of this category will immediately despawn.
   categories:
     - category: 'MONSTER'
-      mobcap: 70
-      spawn-interval: 1
+      mobcap: 45
+      spawn-interval: 3
       despawn-distance: 128
 
     - category: 'CREATURE'
@@ -150,7 +150,7 @@ mob-spawning:
 
     - category: 'AMBIENT'
       mobcap: 15
-      spawn-interval: 1
+      spawn-interval: 30
       despawn-distance: 128
 
     - category: 'AXOLOTLS'

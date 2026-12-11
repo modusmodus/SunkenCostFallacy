@@ -370,7 +370,7 @@ hash = "bcf914f525801a1188c544ce27266192e018bb6d854e3e45edead856edfaa878"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "df62ac0cd11f7487c52c72b0b16e71b2c8c57d8be34517eb36d076b43a8d0155"
+hash = "a527ba5cce3c6c55b4f4d5a9255c6aa676ecf10d730436bfb9febee5797b4de3"
 
 [[files]]
 file = "config/sollimepie-server.toml"
@@ -1288,6 +1288,11 @@ metafile = true
 [[files]]
 file = "mods/hardcore-revival.pw.toml"
 hash = "e3cf2df4cb0d6b4a300e2ab0ddaff23ba8d9df8f33c279e21243843f53f623e0"
+metafile = true
+
+[[files]]
+file = "mods/hellish-trials.pw.toml"
+hash = "e8c484c0779b11a86aecdb9897417aadb5a0ee3536fb918999b192c58322779a"
 metafile = true
 
 [[files]]
