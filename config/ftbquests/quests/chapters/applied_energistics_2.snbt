@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "applied_energistics_2"
-	group: ""
+	group: "1697A18010706B17"
 	icon: {
 		components: {
 			"ftbquests:icon": "ae2:block/controller_lights"
@@ -11,7 +11,7 @@
 	}
 	id: "07210DDF872160BA"
 	images: [ ]
-	order_index: 1
+	order_index: 0
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -92,20 +92,12 @@
 					xp: 100
 				}
 			]
-			tasks: [
-				{
-					id: "4D57E005D20BEDB9"
-					item: { count: 1, id: "ae2:meteorite_compass" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					advancement: "ae2:main/presses"
-					criterion: ""
-					id: "4D25BF3C4F05025D"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "ae2:main/presses"
+				criterion: ""
+				id: "4D25BF3C4F05025D"
+				type: "advancement"
+			}]
 			x: 3.0d
 			y: 0.5d
 		}

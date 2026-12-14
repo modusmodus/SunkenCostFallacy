@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: "square"
 	filename: "hostile_neural_networks"
-	group: ""
+	group: "1697A18010706B17"
 	icon: {
 		components: {
 			"hostilenetworks:data_model": "hostilenetworks:zombie"
@@ -39,7 +39,7 @@
 			y: 2.8d
 		}
 	]
-	order_index: 4
+	order_index: 2
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

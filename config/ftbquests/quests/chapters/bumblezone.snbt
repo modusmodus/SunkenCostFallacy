@@ -3,13 +3,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "hexagon"
 	filename: "bumblezone"
-	group: ""
+	group: "0D8F2618177F09E3"
 	icon: {
 		id: "minecraft:bee_nest"
 	}
 	id: "48410B67C276ED1F"
 	images: [ ]
-	order_index: 2
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{

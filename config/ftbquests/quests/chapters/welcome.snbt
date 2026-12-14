@@ -7,7 +7,89 @@
 		id: "ftbquests:book"
 	}
 	id: "5B00676D79306EA2"
-	images: [ ]
+	images: [
+		{
+			height: 1.0d
+			id: "4DC32477D93A5D68"
+			image: "born_in_chaos_v1:item/stophammer"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			id: "3446F3483CE216EA"
+			image: "chipped:item/chisel"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			id: "5FC7C46A68665713"
+			image: "relics:textures/gui/description/research/bulb_glowing.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			id: "7C897770DA615801"
+			image: "minecraft:item/copper_hoe_1"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			id: "001C72898E4C1249"
+			image: "chipped:single_block_button"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			id: "27804BE6A147B8E6"
+			image: "waystones:groups/villages"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			height: 1.0d
+			id: "4AC3F136416F95F6"
+			image: "geneticsresequenced:item/dna_helix"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			height: 1.0d
+			id: "02408541D8EC6375"
+			image: "gag:item/labeling_tool"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			id: "19018B85FA028B52"
+			image: "voxelsprout_common:icon/mark/shipwreck"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: 3.5d
+		}
+	]
 	order_index: 0
 	progression_mode: "flexible"
 	quest_links: [ ]
@@ -134,8 +216,8 @@
 				id: "33218EFDD498E9DB"
 				type: "dimension"
 			}]
-			x: 0.0d
-			y: -0.49642857142856656d
+			x: 0.25d
+			y: -0.25d
 		}
 		{
 			icon: {
@@ -143,14 +225,14 @@
 			}
 			id: "3708A4780ACEB34E"
 			min_width: 250
-			shape: "rsquare"
+			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
 				id: "52BB142F044075B4"
 				type: "checkmark"
 			}]
 			x: 2.5d
-			y: -0.5d
+			y: -0.25d
 		}
 		{
 			icon: {
@@ -161,14 +243,14 @@
 			}
 			id: "7658C1C663394E85"
 			min_width: 350
-			shape: "rsquare"
+			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
 				id: "10A16F89D4AD238D"
 				type: "checkmark"
 			}]
-			x: -2.5d
-			y: -0.5d
+			x: -2.0d
+			y: -0.25d
 		}
 		{
 			can_repeat: true
@@ -293,8 +375,463 @@
 				id: "595A39EBD651A515"
 				type: "checkmark"
 			}]
-			x: 0.5d
+			x: 0.28571428571424917d
+			y: 0.9107142857142918d
+		}
+		{
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "56D0E46487E85D5A"
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "1612CF35E0B816A8"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "simplyswords:emberblade"
+			}
+			id: "0CEC8C69FE2A9D2D"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0370546A87A1873F"
+				type: "checkmark"
+			}]
+			x: 1.75d
+			y: 1.25d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "fdbosses:item/justice_core"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "32FDBFBC576B01FD"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0255BC6A53C82550"
+				type: "checkmark"
+			}]
+			x: 0.25d
+			y: -2.5d
+		}
+		{
+			id: "134E9FD4417848D9"
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0F08B783F051FA42"
+					item: { count: 1, id: "constructionstick:wooden_stick" }
+					type: "item"
+				}
+				{
+					id: "58B2C89441206FC6"
+					item: { count: 1, id: "constructionstick:copper_stick" }
+					type: "item"
+				}
+				{
+					id: "3507FEC4320672E3"
+					item: { count: 1, id: "constructionstick:iron_stick" }
+					type: "item"
+				}
+				{
+					id: "0EB4B989BA64CDDD"
+					item: { count: 1, id: "constructionstick:diamond_stick" }
+					type: "item"
+				}
+				{
+					id: "1CFF46FA01F06B8C"
+					item: { count: 1, id: "constructionstick:netherite_stick" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			id: "5866AB958E786542"
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6FC5FBBC56F0757D"
+					item: { count: 1, id: "buildinggadgets2:gadget_building" }
+					type: "item"
+				}
+				{
+					id: "40CBE1EE9F776D43"
+					item: { count: 1, id: "buildinggadgets2:gadget_exchanging" }
+					type: "item"
+				}
+				{
+					id: "266FE434C56168F4"
+					item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }
+					type: "item"
+				}
+				{
+					id: "08400ABE56622074"
+					item: { components: { "buildinggadgets2:paste_replace_toggle": 1b }, count: 1, id: "buildinggadgets2:gadget_cut_paste" }
+					type: "item"
+				}
+				{
+					id: "00BCFE38F9DB9448"
+					item: { count: 1, id: "buildinggadgets2:gadget_destruction" }
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -4.5d
+		}
+		{
+			id: "34366ED10A289393"
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "786AC3E8259566A1"
+				item: { count: 1, id: "compactmachines:personal_shrinking_device" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			id: "2E36892C4EA937F0"
+			shape: "rsquare"
+			tasks: [{
+				id: "744D431B1BA7BB01"
+				item: { count: 1, id: "framedblocks:framed_cube" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.5d
+		}
+		{
+			id: "0816285733AE2BD2"
+			shape: "rsquare"
+			tasks: [{
+				id: "0AA31538EF40E641"
+				item: { count: 1, id: "rechiseled:chisel" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -3.5d
+		}
+		{
+			id: "02E7EB75533E0CDE"
+			shape: "rsquare"
+			tasks: [{
+				id: "00B8C32EC1C2D322"
+				item: { count: 1, id: "chipped:botanist_workbench" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -3.5d
+		}
+		{
+			id: "368FE7601AC6582E"
+			shape: "rsquare"
+			tasks: [{
+				id: "3128A7DE3AC251EC"
+				item: { count: 1, id: "simplylight:illuminant_light_gray_block_on" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			id: "3DC947E022EDFF2B"
+			shape: "rsquare"
+			tasks: [{
+				id: "3841124B0690A14A"
+				item: { count: 1, id: "torchmaster:megatorch" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			id: "2E7F2B7E71E21663"
+			shape: "rsquare"
+			tasks: [{
+				id: "7CF23A43C529AF53"
+				item: { count: 1, id: "farmersdelight:bacon_and_eggs" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			id: "7074A1EFE2846929"
+			shape: "rsquare"
+			tasks: [{
+				id: "450C9B22FFF4CB4E"
+				item: { count: 1, id: "cookingforblockheads:white_sink" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			id: "644E321C5BEC8C84"
+			shape: "rsquare"
+			tasks: [{
+				id: "1A5F051AA1C74D20"
+				item: { count: 1, id: "farmingforblockheads:market" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			id: "3019C8F94C40FB9C"
+			shape: "rsquare"
+			tasks: [{
+				id: "502D1FDA39C0ED47"
+				item: { count: 1, id: "productivetrees:sequoia_sapling" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			id: "1B59BC96BE07E192"
+			shape: "rsquare"
+			tasks: [{
+				id: "73AFA324985133F8"
+				item: { count: 1, id: "glassential:glass_ethereal" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -0.5d
+		}
+		{
+			id: "502766CC3099F2B5"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "jei:icons/history_button_enabled"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "2ECA1F26CA768E78"
+				type: "custom"
+			}]
+			x: 0.25d
+			y: 2.0d
+		}
+		{
+			id: "48DD343A9114C28F"
+			shape: "rsquare"
+			tasks: [{
+				icon: {
+					id: "cluttered:armchair_starry"
+				}
+				id: "60B7A4BF1785285D"
+				item: { count: 1, id: "minecraft:stone" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			id: "49CFFE2F70416CF1"
+			shape: "rsquare"
+			tasks: [{
+				id: "1BD6C3847D1E237F"
+				item: { count: 1, id: "easy_villagers:breeder" }
+				type: "item"
+			}]
+			x: 6.0d
 			y: 0.5d
+		}
+		{
+			id: "3BA1E5F4CC14B874"
+			shape: "rsquare"
+			tasks: [{
+				id: "7C3C00257FBE3AFB"
+				item: { count: 1, id: "easyfarmersdelightcompat:rich_farmer" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.5d
+		}
+		{
+			id: "57DEE78D7F762FD7"
+			shape: "rsquare"
+			tasks: [{
+				id: "4DF42B084FBD7853"
+				item: { count: 1, id: "easynetherfarmers:nether_farmer" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			id: "4EDF390F1878185D"
+			shape: "rsquare"
+			tasks: [{
+				id: "7FB98D2C47A60892"
+				item: { count: 1, id: "sollimepie:food_book" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			id: "373004E00FA661C2"
+			tasks: [{
+				id: "14E34F4CB9EAFBB8"
+				item: { count: 1, id: "toolbelt:belt" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			id: "495C79B1FF55516F"
+			tasks: [{
+				id: "6B3E497BD454EF13"
+				item: { count: 1, id: "morphtool:tool" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			id: "7B63E83F6B2258E2"
+			tasks: [{
+				id: "122980D154D18BFD"
+				item: { count: 1, id: "geneticsresequenced:metal_syringe" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			id: "08FE2852E7B2D3FC"
+			tasks: [{
+				id: "5431B517AE2B040F"
+				item: { count: 1, id: "improved_genetics:pasteur_pipette" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			id: "3A67BBCE2E454826"
+			tasks: [{
+				id: "30A1F68589664362"
+				item: { count: 1, id: "cropgenetics_microscope:microscope" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			id: "3646DD836AFFC3A8"
+			tasks: [{
+				id: "1A15CDDE06CA994D"
+				item: { components: { "complicated_bees:bee": { age: 0.0f, analyzed: 1b, chromosomes: { primary: { "complicated_bees:active_time": { data: "cathemeral", dominant: 1b }, "complicated_bees:cave_dwelling": { data: 1b, dominant: 1b }, "complicated_bees:effect": { data: "complicated_bees:spectral", dominant: 1b }, "complicated_bees:fertility": { data: 1, dominant: 1b }, "complicated_bees:flower": { data: "complicated_bees:nether", dominant: 1b }, "complicated_bees:humidity": { data: "normal", dominant: 1b, tolerance: "NONE" }, "complicated_bees:lifespan": { data: "short", dominant: 0b }, "complicated_bees:productivity": { data: "faster", dominant: 0b }, "complicated_bees:species": { data: "complicated_bees:spectral", dominant: 0b }, "complicated_bees:temperature": { data: "hellish", dominant: 1b, tolerance: "DOWN_1" }, "complicated_bees:territory": { data: [I; 4, 2 ], dominant: 1b }, "complicated_bees:weatherproof": { data: 1b, dominant: 1b } }, secondary: { "complicated_bees:active_time": { data: "cathemeral", dominant: 1b }, "complicated_bees:cave_dwelling": { data: 1b, dominant: 1b }, "complicated_bees:effect": { data: "complicated_bees:spectral", dominant: 1b }, "complicated_bees:fertility": { data: 1, dominant: 1b }, "complicated_bees:flower": { data: "complicated_bees:nether", dominant: 1b }, "complicated_bees:humidity": { data: "normal", dominant: 1b, tolerance: "NONE" }, "complicated_bees:lifespan": { data: "short", dominant: 0b }, "complicated_bees:productivity": { data: "faster", dominant: 0b }, "complicated_bees:species": { data: "complicated_bees:spectral", dominant: 0b }, "complicated_bees:temperature": { data: "hellish", dominant: 1b, tolerance: "DOWN_1" }, "complicated_bees:territory": { data: [I; 4, 2 ], dominant: 1b }, "complicated_bees:weatherproof": { data: 1b, dominant: 1b } } }, generation: 0, mate: { primary: { }, secondary: { } }, species: "complicated_bees:spectral" } }, count: 1, id: "complicated_bees:queen" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			id: "1F888957355D25E2"
+			tasks: [{
+				id: "1FD94E43B62770CD"
+				item: { count: 1, id: "minecraft:redstone" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			id: "2F30B47640E56ABE"
+			tasks: [{
+				id: "48129DA79F047EB3"
+				item: { count: 1, id: "simplemagnets:basicmagnet" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			id: "0E2737E234494257"
+			shape: "rsquare"
+			tasks: [{
+				id: "585BC0C6F743BE42"
+				item: { count: 1, id: "waystones:waystone" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			id: "000311BB7AACE45A"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "04D1FFC608401067"
+					item: { count: 1, id: "explorerscompass:explorerscompass" }
+					type: "item"
+				}
+				{
+					id: "193FD363510DFAE4"
+					item: { count: 1, id: "naturescompass:naturescompass" }
+					type: "item"
+				}
+			]
+			x: -1.25d
+			y: 1.25d
+		}
+		{
+			id: "00F5E91441260475"
+			shape: "rsquare"
+			tasks: [{
+				id: "3EA74F1E7458730A"
+				item: { count: 1, id: "elevatorid:elevator_orange" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			id: "12372C0C0EBDE5AB"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1C68D961920FE16F"
+				item: { count: 1, id: "rottencreatures:treasure_chest" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: -2.5d
+		}
+		{
+			id: "715E48B280F3E55B"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4D69AF8B37292639"
+				item: { count: 1, id: "dragonloot:dragon_pickaxe" }
+				type: "item"
+			}]
+			x: -1.25d
+			y: -2.5d
 		}
 	]
 }

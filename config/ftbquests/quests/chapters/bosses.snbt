@@ -1,0 +1,479 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bosses"
+	group: ""
+	id: "1A00000000000001"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1A00000000000010"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "1A00000000000011"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A00000000000010"]
+			id: "1A00000000000100"
+			shape: "diamond"
+			size: 1.3d
+			tasks: [{
+				id: "1A00000000000101"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["1A00000000000100"]
+			id: "1A00000000000110"
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				id: "1A00000000000111"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.25d
+			y: -9.5d
+		}
+		{
+			dependencies: ["1A00000000000100"]
+			id: "1A00000000000112"
+			tasks: [{
+				entity: "cataclysm:ignis"
+				id: "1A00000000000113"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.75d
+			y: -10.5d
+		}
+		{
+			dependencies: ["1A00000000000100"]
+			id: "1A00000000000114"
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				id: "1A00000000000115"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.25d
+			y: -11.25d
+		}
+		{
+			dependencies: ["1A00000000000100"]
+			id: "1A00000000000116"
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				id: "1A00000000000117"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.75d
+			y: -11.5d
+		}
+		{
+			dependencies: ["1A00000000000100"]
+			id: "1A00000000000118"
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				id: "1A00000000000119"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.75d
+			y: -11.5d
+		}
+		{
+			dependencies: ["1A00000000000100"]
+			id: "1A00000000000120"
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				id: "1A00000000000121"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.25d
+			y: -11.25d
+		}
+		{
+			dependencies: ["1A00000000000100"]
+			id: "1A00000000000122"
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				id: "1A00000000000123"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.75d
+			y: -10.5d
+		}
+		{
+			dependencies: ["1A00000000000100"]
+			id: "1A00000000000124"
+			tasks: [{
+				entity: "cataclysm:scylla"
+				id: "1A00000000000125"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.25d
+			y: -9.5d
+		}
+		{
+			dependencies: ["1A00000000000010"]
+			id: "1A00000000000200"
+			shape: "diamond"
+			size: 1.3d
+			tasks: [{
+				id: "1A00000000000201"
+				type: "checkmark"
+			}]
+			x: 4.6d
+			y: -4.6d
+		}
+		{
+			dependencies: ["1A00000000000200"]
+			id: "1A00000000000210"
+			tasks: [{
+				entity: "born_in_chaos_v1:sir_pumpkinhead"
+				id: "1A00000000000211"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["1A00000000000200"]
+			id: "1A00000000000212"
+			tasks: [{
+				entity: "born_in_chaos_v1:lord_pumpkinhead"
+				id: "1A00000000000213"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.75d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1A00000000000200"]
+			id: "1A00000000000214"
+			tasks: [{
+				entity: "born_in_chaos_v1:missioner"
+				id: "1A00000000000215"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.75d
+			y: -6.25d
+		}
+		{
+			dependencies: ["1A00000000000200"]
+			id: "1A00000000000216"
+			tasks: [{
+				entity: "born_in_chaos_v1:krampus"
+				id: "1A00000000000217"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.25d
+			y: -4.75d
+		}
+		{
+			dependencies: ["1A00000000000200"]
+			id: "1A00000000000218"
+			tasks: [{
+				entity: "born_in_chaos_v1:lifestealer"
+				id: "1A00000000000219"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.5d
+			y: -3.25d
+		}
+		{
+			dependencies: ["1A00000000000010"]
+			id: "1A00000000000300"
+			shape: "diamond"
+			size: 1.3d
+			tasks: [{
+				id: "1A00000000000301"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A00000000000300"]
+			id: "1A00000000000310"
+			tasks: [{
+				entity: "mowziesmobs:ferrous_wroughtnaut"
+				id: "1A00000000000311"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["1A00000000000300"]
+			id: "1A00000000000312"
+			tasks: [{
+				entity: "mowziesmobs:frostmaw"
+				id: "1A00000000000313"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["1A00000000000300"]
+			id: "1A00000000000314"
+			tasks: [{
+				entity: "mowziesmobs:umvuthi"
+				id: "1A00000000000315"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["1A00000000000300"]
+			id: "1A00000000000316"
+			tasks: [{
+				entity: "mowziesmobs:sculptor"
+				id: "1A00000000000317"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["1A00000000000010"]
+			id: "1A00000000000400"
+			shape: "diamond"
+			size: 1.3d
+			tasks: [{
+				id: "1A00000000000401"
+				type: "checkmark"
+			}]
+			x: 4.6d
+			y: 4.6d
+		}
+		{
+			dependencies: ["1A00000000000400"]
+			id: "1A00000000000410"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:void_blossom"
+				id: "1A00000000000411"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.25d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1A00000000000400"]
+			id: "1A00000000000412"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:lich"
+				id: "1A00000000000413"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.75d
+			y: 5.75d
+		}
+		{
+			dependencies: ["1A00000000000400"]
+			id: "1A00000000000414"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:gauntlet"
+				id: "1A00000000000415"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["1A00000000000400"]
+			id: "1A00000000000416"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:obsidilith"
+				id: "1A00000000000417"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 8.25d
+		}
+		{
+			dependencies: ["1A00000000000010"]
+			id: "1A00000000000500"
+			shape: "diamond"
+			size: 1.3d
+			tasks: [{
+				id: "1A00000000000501"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1A00000000000500"]
+			id: "1A00000000000510"
+			tasks: [{
+				entity: "fdbosses:malkuth"
+				id: "1A00000000000511"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.25d
+			y: 10.25d
+		}
+		{
+			dependencies: ["1A00000000000500"]
+			id: "1A00000000000512"
+			tasks: [{
+				entity: "fdbosses:chesed"
+				id: "1A00000000000513"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.25d
+			y: 10.25d
+		}
+		{
+			dependencies: ["1A00000000000010"]
+			id: "1A00000000000600"
+			shape: "diamond"
+			size: 1.3d
+			tasks: [{
+				id: "1A00000000000601"
+				type: "checkmark"
+			}]
+			x: -4.6d
+			y: 4.6d
+		}
+		{
+			dependencies: ["1A00000000000600"]
+			id: "1A00000000000610"
+			tasks: [{
+				entity: "deeperdarker:stalker"
+				id: "1A00000000000611"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.25d
+			y: 8.25d
+		}
+		{
+			dependencies: ["1A00000000000600"]
+			id: "1A00000000000612"
+			tasks: [{
+				entity: "deeperdarker:shattered"
+				id: "1A00000000000613"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.75d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1A00000000000600"]
+			id: "1A00000000000614"
+			tasks: [{
+				entity: "deeperdarker:shriek_worm"
+				id: "1A00000000000615"
+				type: "kill"
+				value: 1L
+			}]
+			x: -9.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1A00000000000010"]
+			id: "1A00000000000700"
+			shape: "diamond"
+			size: 1.3d
+			tasks: [{
+				id: "1A00000000000701"
+				type: "checkmark"
+			}]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A00000000000700"]
+			id: "1A00000000000710"
+			tasks: [{
+				entity: "aquamirae:captain_cornelia"
+				id: "1A00000000000711"
+				type: "kill"
+				value: 1L
+			}]
+			x: -10.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1A00000000000700"]
+			id: "1A00000000000712"
+			tasks: [{
+				entity: "aquamirae:eel"
+				id: "1A00000000000713"
+				type: "kill"
+				value: 1L
+			}]
+			x: -10.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1A00000000000010"]
+			id: "1A00000000000800"
+			shape: "diamond"
+			size: 1.3d
+			tasks: [{
+				id: "1A00000000000801"
+				type: "checkmark"
+			}]
+			x: -4.6d
+			y: -4.6d
+		}
+		{
+			dependencies: ["1A00000000000800"]
+			id: "1A00000000000810"
+			tasks: [{
+				entity: "the_bumblezone:beehemoth"
+				id: "1A00000000000811"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.75d
+			y: -5.5d
+		}
+		{
+			dependencies: ["1A00000000000800"]
+			id: "1A00000000000812"
+			tasks: [{
+				entity: "the_bumblezone:cosmic_crystal_entity"
+				id: "1A00000000000813"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.5d
+			y: -7.25d
+		}
+	]
+}

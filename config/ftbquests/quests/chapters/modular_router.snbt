@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: "square"
 	filename: "modular_router"
-	group: ""
+	group: "1697A18010706B17"
 	icon: {
 		id: "modularrouters:modular_router"
 	}
@@ -81,7 +81,7 @@
 			y: 1.0d
 		}
 	]
-	order_index: 5
+	order_index: 3
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

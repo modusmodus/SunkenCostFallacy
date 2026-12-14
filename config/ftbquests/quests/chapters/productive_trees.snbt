@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "productive_trees"
-	group: ""
+	group: "4A1FC7143CEAEAC5"
 	icon: {
 		id: "minecraft:oak_sapling"
 	}
@@ -28,7 +28,7 @@
 			y: 0.9000000000000004d
 		}
 	]
-	order_index: 9
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{

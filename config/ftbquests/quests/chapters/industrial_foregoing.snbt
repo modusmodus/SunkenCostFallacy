@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "industrial_foregoing"
-	group: ""
+	group: "1697A18010706B17"
 	icon: {
 		id: "industrialforegoing:dryrubber"
 	}
@@ -266,7 +266,7 @@
 			y: 5.9d
 		}
 	]
-	order_index: 8
+	order_index: 4
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
