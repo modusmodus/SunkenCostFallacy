@@ -1,0 +1,13 @@
+name = "Applied EMI"
+filename = "applied_emi-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "31a09f23ca180d78013c6a8d73b4e26aa430560f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8807376
+project-id = 1681639

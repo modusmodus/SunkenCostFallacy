@@ -586,8 +586,18 @@ hash = "361a6afe298a1a3265be267647ce95ae1743306a9b9e416c71887ca33ea14838"
 metafile = true
 
 [[files]]
+file = "mods/ae2-import-export-card.pw.toml"
+hash = "f1f8075f8429887c1aa182a4d3f1e8cf2b662d04b95260e48374f52ab05ae591"
+metafile = true
+
+[[files]]
 file = "mods/ae2-network-analyser.pw.toml"
 hash = "d3f70105c53fea2eff787d2cd7c3adcfbc99019104a6ed1454a3ae715613730e"
+metafile = true
+
+[[files]]
+file = "mods/ae2-qol-recipes.pw.toml"
+hash = "0bd11ad5856e558c44060185154083447a3e940b06be350625d862749b9409a0"
 metafile = true
 
 [[files]]
@@ -678,6 +688,11 @@ metafile = true
 [[files]]
 file = "mods/applied-construction-sticks.pw.toml"
 hash = "4491f84408617cadf0e125b2d3caf805c81d07232922e8b14f59c44534259dcc"
+metafile = true
+
+[[files]]
+file = "mods/applied-emi.pw.toml"
+hash = "f770e3c0a8a82df0d56417180c7ca53d853a680c84612878f396328084a5b14c"
 metafile = true
 
 [[files]]
