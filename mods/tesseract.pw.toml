@@ -3,11 +3,11 @@ filename = "tesseract-1.0.40-neoforge-mc1.21.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "bdb692c2773f9a4842d47b0a809a2719c5f8cea6"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/OUhp5O2m/versions/IChJYXyH/tesseract-1.0.40-neoforge-mc1.21.jar"
+hash-format = "sha512"
+hash = "b3cfdfffceb42a4a0e9bcedc07a2c6619849251b0dbd6d1bd6e608dc3c36e31cf3156941da624df37e872052a89136ea27b34185607bf7c1e857e04f7fc8b262"
 
 [update]
-[update.curseforge]
-file-id = 9471967
-project-id = 379232
+[update.modrinth]
+mod-id = "OUhp5O2m"
+version = "IChJYXyH"

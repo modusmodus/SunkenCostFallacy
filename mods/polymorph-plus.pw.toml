@@ -1,13 +1,13 @@
 name = "Polymorph+"
-filename = "polymorph_plus-neoforge-1.5.1-1.21.1.jar"
+filename = "polymorph_plus-neoforge-1.6.0-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e30a4b10c6c0ed1b8325c7b8cadadad0f0e40631"
+hash = "85beb365e7e86f238b0185ac29e93bc98a9a8b3a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9744016
+file-id = 10180748
 project-id = 1586874
