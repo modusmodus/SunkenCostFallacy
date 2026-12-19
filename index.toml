@@ -983,6 +983,11 @@ hash = "4bcecba49ae856e7f1e85a0adb3761797e2456d03d9d5a6e9a87b4f8ffc7c027"
 metafile = true
 
 [[files]]
+file = "mods/connected-glass.pw.toml"
+hash = "376b22883dd4642dee7bf1e727440cb01d87d72293952a1ddf0c2f1c25fa7863"
+metafile = true
+
+[[files]]
 file = "mods/consolefilternext.pw.toml"
 hash = "311f79e67134f34ebc03376624f3ee079893b4cbad5e1d9209513fb56f0bfefc"
 metafile = true
@@ -1346,6 +1351,11 @@ metafile = true
 [[files]]
 file = "mods/glodium.pw.toml"
 hash = "9aafdd83668c1b903caf0245b0bf2de3bb743befaa78d39e74a95c9933d624ac"
+metafile = true
+
+[[files]]
+file = "mods/glow-paste.pw.toml"
+hash = "c119cd85c5a3330dfd231a3138709e9e544b5dcac77439d19d122a7dc26ebdf6"
 metafile = true
 
 [[files]]
@@ -2031,7 +2041,7 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "1cc1604724a4381ac7f8cfc67a313d81cc1fcd561244c0345edb823ed69a98d2"
+hash = "f3a3d49eb4990c8f1b51923ab60767439bba6164e03a3dccfd40fe4d37e3c662"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Glow Paste"
+filename = "glowpaste-1.0.2-neoforge-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Q3EdhNFj/versions/VwlUpzmQ/glowpaste-1.0.2-neoforge-mc1.21.1.jar"
+hash-format = "sha512"
+hash = "a113a9d157392e7b6ba1e286f3c75b1ea0e161cc4ddfb75d71734db2eb11d95532141b7d20093bf9b2b9743007d46869b0dafcfe8d208301fa9f477d959f1dad"
+
+[update]
+[update.modrinth]
+mod-id = "Q3EdhNFj"
+version = "VwlUpzmQ"
