@@ -983,11 +983,6 @@ hash = "4bcecba49ae856e7f1e85a0adb3761797e2456d03d9d5a6e9a87b4f8ffc7c027"
 metafile = true
 
 [[files]]
-file = "mods/connected-glass.pw.toml"
-hash = "376b22883dd4642dee7bf1e727440cb01d87d72293952a1ddf0c2f1c25fa7863"
-metafile = true
-
-[[files]]
 file = "mods/consolefilternext.pw.toml"
 hash = "311f79e67134f34ebc03376624f3ee079893b4cbad5e1d9209513fb56f0bfefc"
 metafile = true
@@ -1019,6 +1014,11 @@ metafile = true
 [[files]]
 file = "mods/crop-genetics-microscope.pw.toml"
 hash = "1db838b590924555a0d2fc78de2846d1ea0a756d817a5a47029c4f5c4516a2f5"
+metafile = true
+
+[[files]]
+file = "mods/crystalix.pw.toml"
+hash = "3046e4f112731f4ead462646a614596cdc1105ace24691ff52670c7c954b8051"
 metafile = true
 
 [[files]]
