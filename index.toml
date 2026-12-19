@@ -1017,11 +1017,6 @@ hash = "1db838b590924555a0d2fc78de2846d1ea0a756d817a5a47029c4f5c4516a2f5"
 metafile = true
 
 [[files]]
-file = "mods/crystalix.pw.toml"
-hash = "3046e4f112731f4ead462646a614596cdc1105ace24691ff52670c7c954b8051"
-metafile = true
-
-[[files]]
 file = "mods/cupboard.pw.toml"
 hash = "55f8f5c6152e6c0ceb79d38ca741910665754d1ce0755234b09318923e586e43"
 metafile = true
