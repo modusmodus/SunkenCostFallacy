@@ -1489,11 +1489,6 @@ hash = "0d7ce37fd00f170025118f0e3fbeef7f4e7147c332b1a5a4e924950eb5e36bc0"
 metafile = true
 
 [[files]]
-file = "mods/last-world-panorama.pw.toml"
-hash = "a5322fceb24b53e40f33e45763e0c005fd4b7941e55249465c879531cc4988ec"
-metafile = true
-
-[[files]]
 file = "mods/lendercataclysm.pw.toml"
 hash = "0f04f325e69159d49ef7ad0593d9fa2caaca3825bc519b3d54c253bfcb0ae435"
 metafile = true
