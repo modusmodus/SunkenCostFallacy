@@ -1047,11 +1047,6 @@ hash = "70badf39e96140d99e37b03dd65b999e19106f24e10352758e5d043668500cd5"
 metafile = true
 
 [[files]]
-file = "mods/distant-horizons.pw.toml"
-hash = "e7abcbd95372e966d4ca91f07718dc2522a8047d36996d50f19859e6e4a97ae6"
-metafile = true
-
-[[files]]
 file = "mods/distraction-free-recipes.pw.toml"
 hash = "925c4770b4707327808b70b4dad5de1e3aff6a5ef7bdc8dec91d6c1456ef79bc"
 metafile = true
