@@ -586,11 +586,6 @@ hash = "361a6afe298a1a3265be267647ce95ae1743306a9b9e416c71887ca33ea14838"
 metafile = true
 
 [[files]]
-file = "mods/ae-lights.pw.toml"
-hash = "f2f53371241582358f5673587aad806549f48e40fcd314c823cef90d0c91e41b"
-metafile = true
-
-[[files]]
 file = "mods/ae2-import-export-card.pw.toml"
 hash = "f1f8075f8429887c1aa182a4d3f1e8cf2b662d04b95260e48374f52ab05ae591"
 metafile = true
@@ -1254,11 +1249,6 @@ hash = "bfedacf2a3bb10b3fd836a1aa66f3a741b0137002522120863c767306be7839f"
 metafile = true
 
 [[files]]
-file = "mods/firecorelib.pw.toml"
-hash = "b6f80ce1593d4e888bc252fdc403fce282859f02cb35e4d243ca175ada2f37e1"
-metafile = true
-
-[[files]]
 file = "mods/fragmentum-neoforge.pw.toml"
 hash = "2430725f707388faf92ac94cd35f6c480ea0f48e4a05980f2241ec30cf235fb2"
 metafile = true
@@ -1411,6 +1401,11 @@ metafile = true
 [[files]]
 file = "mods/industrial-foregoing.pw.toml"
 hash = "ba23075f690dafeee159499714c2810736e37f362e509763fcf3a838027181d0"
+metafile = true
+
+[[files]]
+file = "mods/infusion-table.pw.toml"
+hash = "28ffd4854c726c8a02fdd652af04e5c77766892cc3628bb8d2fbd454ab9b724d"
 metafile = true
 
 [[files]]
