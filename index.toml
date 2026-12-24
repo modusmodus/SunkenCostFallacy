@@ -1399,11 +1399,6 @@ hash = "ba23075f690dafeee159499714c2810736e37f362e509763fcf3a838027181d0"
 metafile = true
 
 [[files]]
-file = "mods/infusion-table.pw.toml"
-hash = "28ffd4854c726c8a02fdd652af04e5c77766892cc3628bb8d2fbd454ab9b724d"
-metafile = true
-
-[[files]]
 file = "mods/inventory-essentials.pw.toml"
 hash = "22c8ee8cf4a728f6f5892e9cc569e4b6fb689ca7af219ed5b56d8b6376730d39"
 metafile = true
