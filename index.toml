@@ -1419,6 +1419,11 @@ hash = "536b76de549036e2dfe6d159d84427eae3a50c7e7466bf181b91deeb21a2ef8f"
 metafile = true
 
 [[files]]
+file = "mods/irons-lib.pw.toml"
+hash = "df73c75604891c191a3ff94525f6aac9d99e306b12c318eaa1bf38cd74c7ed5d"
+metafile = true
+
+[[files]]
 file = "mods/item-collectors.pw.toml"
 hash = "39204787792da3c753c868898f8354d4aa8c73897cda78c178af1d9b2e073abb"
 metafile = true
