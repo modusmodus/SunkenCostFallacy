@@ -1,0 +1,13 @@
+name = "Merchant Orders"
+filename = "MerchantOrders-NeoForge-1.21.1-1.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2f41ff914d5cee70c965152278d6d675a246ad03"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10278071
+project-id = 1753041
