@@ -1,0 +1,13 @@
+name = "AE2 Lights"
+filename = "ae2lights-26.11.0-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "da8216eb6453e138c7b42254436364fd100879e2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9714853
+project-id = 71875

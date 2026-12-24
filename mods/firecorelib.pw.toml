@@ -1,0 +1,13 @@
+name = "FireCoreLib"
+filename = "firecore-neoforge-26.12.5-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d45a0a76faf27998d97f889f08ba4df3091362a6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10523469
+project-id = 1784850
