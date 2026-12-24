@@ -1154,11 +1154,6 @@ hash = "e7da97d1acbe4f127c819ac887aac30eef2c5868bd4ae1b801581867d4bff0c8"
 metafile = true
 
 [[files]]
-file = "mods/enhanced-block-entities-neoforged.pw.toml"
-hash = "ba19e88c2de56b0dbfc1731333e983dfaf0abb900fe36d1893e0cf70077e6ef5"
-metafile = true
-
-[[files]]
 file = "mods/entangled.pw.toml"
 hash = "56ad383a991b92448086a46e85fb4f9d8f9bedaa80ed894d04fcc1232fe6ad75"
 metafile = true
