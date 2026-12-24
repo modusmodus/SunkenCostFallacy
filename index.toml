@@ -1834,6 +1834,11 @@ hash = "14d5554a0b4e285684f984a3701793775a12c9c755dd51d8b51e67559a39aeb5"
 metafile = true
 
 [[files]]
+file = "mods/recursiveae2patternprovider.pw.toml"
+hash = "77d9b051675ff8f5cbaa6eb3a671e9407d389137c5e95deaaa128f22fa2e77ab"
+metafile = true
+
+[[files]]
 file = "mods/redstone-pen.pw.toml"
 hash = "89488342571c0250b7a778c4c232f06e727d2f51a3510f1e1c1d31ae07af15ff"
 metafile = true

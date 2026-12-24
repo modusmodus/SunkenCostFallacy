@@ -1,0 +1,13 @@
+name = "RecursiveAE2PatternProvider"
+filename = "recursiveae2patternprovider-1.0.14.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rAKLX9GM/versions/WWcXNi1U/recursiveae2patternprovider-1.0.14.jar"
+hash-format = "sha512"
+hash = "eda8d126719e8c0e15d96959b350a6b9ac21a283c24d0f837c864e7eab9c16bf1059e337452288406f420dffefdc00f13696fc28aa19ae05c4c250be98a6f54c"
+
+[update]
+[update.modrinth]
+mod-id = "rAKLX9GM"
+version = "WWcXNi1U"
