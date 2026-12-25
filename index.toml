@@ -1700,6 +1700,11 @@ file = "mods/netherportalfix-neoforge-1.21.1-21.1.1.jar"
 hash = "242267afa324352130adb2263a5667e421c6f4c573ad0dfe0565971255ea5a1e"
 
 [[files]]
+file = "mods/obe.pw.toml"
+hash = "b8c9dee31e12d97c6a726f6c82aa2400be8984b9994c9c13b6577c6c79a5e080"
+metafile = true
+
+[[files]]
 file = "mods/offgrid.pw.toml"
 hash = "040765d9054b9e341fd3a82683371faf864c15cab1ece7c6dcf37eb7f725ec49"
 metafile = true
