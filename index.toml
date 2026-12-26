@@ -1204,11 +1204,6 @@ hash = "ce332988cf7bf001e5589d3c42e5f59ba096fad100bff7036b06adae898286a2"
 metafile = true
 
 [[files]]
-file = "mods/fancytabsections.pw.toml"
-hash = "d1a95fb824bfce92cc8a5ca3b0c2511ca9b377ae242b1ad2c0f1e4916b80ee92"
-metafile = true
-
-[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "d9ed9ac8e0db9db29078dafa22bc2d86ac702f10863ae7cb1d5245111c5ea17b"
 metafile = true
@@ -1491,11 +1486,6 @@ metafile = true
 [[files]]
 file = "mods/lendercataclysm.pw.toml"
 hash = "0f04f325e69159d49ef7ad0593d9fa2caaca3825bc519b3d54c253bfcb0ae435"
-metafile = true
-
-[[files]]
-file = "mods/libtooltips.pw.toml"
-hash = "1b7b71907887e49c6e8d330308e15cb3945b3474b96059175a2c86af54de2cb5"
 metafile = true
 
 [[files]]
@@ -2161,11 +2151,6 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "6c957db2b37c08f86ea3d1530858d15e788f66a66dd4b14e57988d7cacc2b885"
-metafile = true
-
-[[files]]
-file = "mods/wds-selling-bin.pw.toml"
-hash = "f36c6ad100a8f3df0fdcb5bd6c11c444054b31be83e2e0db2d030c73840a1a1b"
 metafile = true
 
 [[files]]
