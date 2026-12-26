@@ -2030,11 +2030,6 @@ hash = "1986d4303ca24193e2ccfaa19e3c902872bb69582ede061b270269e3f404f84f"
 metafile = true
 
 [[files]]
-file = "mods/starcatcher.pw.toml"
-hash = "3695c10ac8248f89fb48911193c2f327e5a5391ec95fe6cf35d709498bc57a55"
-metafile = true
-
-[[files]]
 file = "mods/stone-zone.pw.toml"
 hash = "24f9be3555f42260f1263223402e8c1cc53b2faab49edf8df5bbf5ccf6540d87"
 metafile = true
